@@ -515,16 +515,17 @@ RULES = {
     "files": "Both files come from " + HOST + ": the change file changes/<publication number>, and the whole SDN List api/PublicationPreview/exports/SDN.XML. The whole list is used only when it is complete: "
              "its own count of the entries must be right.",
     "listed": "check stores LISTED, or LISTED_CYBER when a program of the entry begins with CYBER, with the names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, "
-              "remarks and identification rows of the entry. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and of a paper its place and "
-              "authority of issue and its dates of issue and expiry.) Only persons and companies (the types Individual and Entity).",
+              "remarks and identification rows (type, number, country) of the entry. Nothing else of the entry is stored: for example not the kind of an alias, such as weak or former; which of several dates, places or "
+              "countries is the main one; and the dates of issue and expiry of a paper. Only persons and companies (the types Individual and Entity).",
     "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
-               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that removed the entry "
-               "earlier than the last one read here, or before the date of a list that still had it here, is refused. So is a list that is older than one already read here, or dated later than tomorrow. (Of a removed record "
-               "the Treasury's marks for how reliable a detail and how good a link is are not stored either.)",
+               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that is "
+               "older than the last one read here for the entry, or of the same day with a lower number, or older than a list that still had the entry here, is refused. So is a list that is older than one already read "
+               "here, or dated later than tomorrow. The removed record is stored in the same form, with its links to other parties. Nothing else of it is stored: for example not whether the Treasury calls a detail confirmed or a "
+               "paper valid, who issued a paper and where, and comments.",
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
-                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the name, as with a name in "
-                  "another alphabet only, or with words of one or two letters only.",
-    "words": "Every name of the removed entry is compared with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out "
+                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the names, as with names in "
+                  "another alphabet only.",
+    "words": "The names of the removed entry are compared with names on the list (which ones: see nearest), word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out "
              "(S.A. is SA). Every other sign divides words. A word that stands in a name twice counts once.",
     "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
                 "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
@@ -532,10 +533,12 @@ RULES = {
     "score": "A word weighs the number of binary digits of (persons and companies on the list) / (those that have the word), rounded down. A word of the removed entry that is not on the list weighs as much as the heaviest "
              "listed word that is like it, or, without one, as much as a word that one entry has. Score of two names = 2 x the sum of (likeness x the smaller weight) of the matched words / (all weights of both names + the weight "
              "of a word that one entry has), rounded down. Every word is matched once, the pair with the largest product first; of equal products, the pair whose word in the removed name, and then in the other name, is later in the alphabet. A name of the removed entry is also tried with two neighbouring words joined, where that gives a "
-             "word of the list, or with one word that is not on the list divided into two that are, of three letters or more. The score of an entry is the best one of all its names.",
-    "nearest": "An entry is looked at when it has a word like the heaviest word of the name (of its words that are like any on the list; the first in the alphabet of equal ones), or any like word that fewer than one in 40 "
-               "persons and companies have. The five with the highest scores are the nearest. With equal scores the lower entry number comes first. When fewer than five are looked at, all others follow, and for them every "
-               "likeness from 1 counts.",
+             "word of the list, or with one word that is not on the list divided into two that are, of three letters or more. Each of these forms counts as one more name of the removed entry.",
+    "nearest": "Each name of the removed entry is compared only with the entries that have a word like the heaviest word of this name (of its words that are like any on the list; the first in the alphabet of equal ones), or "
+               "any word like one of this name that fewer than one in 40 persons and companies have. With such an entry it is compared with all names of that entry. The score of an entry is the best one of these comparisons; a "
+               "name of the removed entry that is not compared with it does not count for it. The five entries with the highest scores are the nearest. With equal scores the lower entry number comes first. When all names "
+               "together lead to fewer than five entries, the nearest of the others fill up the five: for them every name is compared with every entry, and every likeness from 1 counts. A fact shows its neighbours in the order of "
+               "their scores. One that is there for a number, a date or an earlier SAME, and that no name led to, has the score 0.",
     "numbers": "Code looks for the numbers of the identity documents of the removed entry, its digital currency addresses, websites, email addresses and phone numbers, when they have five letters and digits or more, "
                "in all identification fields of the list. Only letters and digits count.",
     "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it, both are persons or both are companies, and the Treasury does not print two "
@@ -546,7 +549,8 @@ RULES = {
              "SAME forbids a release as long as that neighbour is on the list. An answer is final for exactly these two records.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of these; the last reading was made after the "
                "hold was opened and at most 24 hours ago; no neighbour in it is SAME_NUMBER or SAME_NAME_AND_DATE; the model has answered about every one and never SAME; and the person types the entry numbers of all of them.",
-    "payment": "RELEASED only while the release is valid: 24 hours, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have.",
+    "payment": "RELEASED only while the release is valid: 24 hours, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have, or until the person "
+               "keeps the payment on hold.",
     "limits": "One country's list, and only the SDN List. A party that comes back under a name that is not alike, with other numbers, is not found. The five nearest names are not a finding. The model can be wrong, and the "
               "named person decides. A removal can only be read when the Treasury has a change file for it. This is not legal advice."}
 # ==== engine: end ====
