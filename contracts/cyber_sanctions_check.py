@@ -43,7 +43,7 @@ WHY_NOT = {
     "NOT_ON_LIST": "the SDN List has no entry with this number now; that says nothing about any party",
     "OTHER_TYPE": "this entry is a ship or an aircraft; this contract is about persons and companies",
     "NO_FILE": "the Treasury has no change file with this publication number",
-    "NOT_IN_FILE": "this change file does not remove this entry number",
+    "NOT_IN_FILE": "this change file does not remove this entry number, or has it more than once",
     "NOT_SDN": "this change file removes the entry from another list, not from the SDN List",
     "OLD_LIST": "the whole list that was loaded is older than this change file",
     "TOO_FEW": "fewer than five entries on the list have a name with anything in common with this one, so there is nothing to compare",
@@ -515,14 +515,15 @@ RULES = {
     "files": "Both files come from " + HOST + ": the change file changes/<publication number>, and the whole SDN List api/PublicationPreview/exports/SDN.XML. The whole list is used only when it is complete: "
              "its own count of the entries must be right.",
     "listed": "check stores LISTED, or LISTED_CYBER when a program of the entry begins with CYBER, with the names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, "
-              "remarks and identification rows of the entry. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and who issued a paper, and "
-              "when.) Only persons and companies (the types Individual and Entity).",
+              "remarks and identification rows of the entry. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and of a paper its place and "
+              "authority of issue and its dates of issue and expiry.) Only persons and companies (the types Individual and Entity).",
     "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
                "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that removed the entry "
-               "earlier than the last one read here is refused, and so is a list that is older than one already read here, or dated later than tomorrow.",
+               "earlier than the last one read here, or before the date of a list that still had it here, is refused. So is a list that is older than one already read here, or dated later than tomorrow. (Of a removed record "
+               "the Treasury's marks for how reliable a detail and how good a link is are not stored either.)",
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
                   "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the name, as with a name in "
-                  "another alphabet only.",
+                  "another alphabet only, or with words of one or two letters only.",
     "words": "Every name of the removed entry is compared with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out "
              "(S.A. is SA). Every other sign divides words. A word that stands in a name twice counts once.",
     "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
@@ -530,7 +531,7 @@ RULES = {
                 "j as g, and no letter twice in a row. The likeness is the half of both together, rounded down, or only the first when one of the sounds has fewer than two letters. Below 50 it is no likeness.",
     "score": "A word weighs the number of binary digits of (persons and companies on the list) / (those that have the word), rounded down. A word of the removed entry that is not on the list weighs as much as the heaviest "
              "listed word that is like it, or, without one, as much as a word that one entry has. Score of two names = 2 x the sum of (likeness x the smaller weight) of the matched words / (all weights of both names + the weight "
-             "of a word that one entry has), rounded down. Every word is matched once, the pair with the largest product first. A name of the removed entry is also tried with two neighbouring words joined, where that gives a "
+             "of a word that one entry has), rounded down. Every word is matched once, the pair with the largest product first; of equal products, the pair whose word in the removed name, and then in the other name, is later in the alphabet. A name of the removed entry is also tried with two neighbouring words joined, where that gives a "
              "word of the list, or with one word that is not on the list divided into two that are, of three letters or more. The score of an entry is the best one of all its names.",
     "nearest": "An entry is looked at when it has a word like the heaviest word of the name (of its words that are like any on the list; the first in the alphabet of equal ones), or any like word that fewer than one in 40 "
                "persons and companies have. The five with the highest scores are the nearest. With equal scores the lower entry number comes first. When fewer than five are looked at, all others follow, and for them every "
@@ -673,11 +674,13 @@ class CyberSanctionsCheck(gl.Contract):
         self.entries[number] = json.dumps({"listed": {"fact": n, "at": self._now(), "list_date": f["list_date"]}, "first": None, "last": None, "changed": 0, "same": same})
         return {"fact_id": n, "outcome": outcome, "name": f["record"]["names"][0], "programs": f["record"]["programs"], "list_date": f["list_date"]}
 
-    def _compared(self, state: dict) -> list:
-        """The neighbours of the last reading: number, name, score, shared, blocks, key, and the model's answer ('' when it was not asked)."""
+    def _compared(self, state: dict, fact=None) -> list:
+        """The neighbours of the last reading: number, name, score, shared, blocks, key, and the model's answer ('' when it was not asked).
+        fact: that reading, when the caller has it already. No call may read the same stored fact twice: Studio's engine gave back a damaged text for the
+        second reading of some long texts (24 December 2026)."""
         if not state["last"]:
             return []
-        f, out = self._fact(state["last"]["fact"]), []
+        f, out = fact or self._fact(state["last"]["fact"]), []
         for n in f["neighbours"]:
             key = pair_key(f["removed"], n["record"])
             answer = "SAME" if n["number"] in state["same"] else str(self.answers[key]) if key in self.answers else ""
@@ -713,7 +716,7 @@ class CyberSanctionsCheck(gl.Contract):
                                                 "removed": f["removed"], "searched": f["searched"], "neighbours": f["neighbours"]})
         state["last"] = {"fact": n, "at": self._now(), "seconds": seconds_of(self._now()), "publication": publication, "published": f["published"]}
         state["first"] = state["first"] or state["last"]
-        if any(before.get(x["number"]) != x["key"] for x in self._compared(state)):
+        if any(before.get(x["number"]) != x["key"] for x in self._compared(state, f)):
             state["changed"] = n
         self.entries[entry_number] = json.dumps(state)
         return {"fact_id": n, "outcome": "REMOVED", "name": f["removed"]["names"][0], "published": f["published"], "list_date": f["list_date"],
@@ -726,12 +729,12 @@ class CyberSanctionsCheck(gl.Contract):
         state = self._state(entry_number) if number_ok(entry_number, 7) else {"last": None}
         if not state["last"]:
             refuse("this entry number was not read as removed here, or it was read as listed since then")
-        open_ones = [n for n in self._compared(state) if not n["model"] and not n["blocks"]]
+        fact = self._fact(state["last"]["fact"])
+        open_ones = [n for n in self._compared(state, fact) if not n["model"] and not n["blocks"]]
         typed = numbers_in(neighbours) if neighbours != "" else [n["number"] for n in open_ones]
         asked = [n for n in open_ones if n["number"] in typed]
         if not asked or len(asked) != len(typed):
             refuse("type entry numbers of neighbours that have no answer yet and no block, separated by commas" if open_ones else "there is no neighbour left to ask about")
-        fact = self._fact(state["last"]["fact"])
         removed, others = fact["removed"], [n["record"] for n in fact["neighbours"] if n["number"] in typed]
         f = agreed(lambda: ask_about(removed, others))
         if f["state"] != "ANSWERED":

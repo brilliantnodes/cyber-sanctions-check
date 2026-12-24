@@ -277,3 +277,27 @@ def test_views(desk):
     assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "changed": 0, "same": {}}
     r = desk.c.get_rules()
     assert "SAME_NUMBER" in r and "limits" in r
+
+
+def test_no_call_reads_a_stored_text_twice(desk, monkeypatch):
+    """Studio's engine gave back a damaged text for the second reading of some long texts in one call, so ask_model failed for 8397 and 12751 on every send (24 December 2026)."""
+    import json
+    seen, real = [], json.loads
+    monkeypatch.setattr(json, "loads", lambda text, *a, **k: (seen.append(text), real(text, *a, **k))[1])
+
+    def once(call):
+        seen.clear()
+        out = call()
+        stored = [t for t in seen if '"entry_number"' in t]                              # facts and holds
+        assert len(stored) == len(set(stored))
+        return out, len(stored)
+
+    fact = once(lambda: desk.check(LISTED))[0]["fact_id"]
+    hold, n = once(lambda: desk.open(fact))
+    assert n == 1
+    once(lambda: desk.removal(GONE, FILE, at=D24))
+    assert once(lambda: desk.ask())[1] == 1 and once(lambda: desk.removal(GONE, FILE, at="2026-12-25T10:00:00Z"))[1] == 1
+    numbers = desk.near(hold)
+    for call, reads in ((lambda: desk.release(hold, numbers), 2), (lambda: desk.payment(), 1), (lambda: desk.c.hold_file(hold), 2), (lambda: desk.c.history("70001", 0, 50), 4), (lambda: desk.keep(hold), 1), (lambda: desk.c.get_fact(2), 1)):
+        assert once(call)[1] == reads
+    once(lambda: desk.removal(the_list(ORBITAL), FILE))

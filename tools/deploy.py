@@ -20,7 +20,8 @@ CHECKS = [("31212", "LISTED_CYBER"), ("36216", "LISTED_CYBER"), ("49247", "LISTE
 # (entry number, change file, expected, the blocks that must be there)
 REMOVALS = [("36397", "929", "REMOVED", {"24143": ["SAME_NAME_AND_DATE"]}), ("6863", "929", "REMOVED", {}), ("49463", "929", "REMOVED", {"49247": ["SAME_NUMBER"]}), ("19175", "1123", "REMOVED", {}), ("48640", "789", "REMOVED", {}),
             ("54707", "872", "REMOVED", {"57795": ["SAME_NUMBER", "SAME_NAME_AND_DATE"]}), ("24143", "929", "refused: NOT_IN_FILE", {}), ("31212", "930", "refused: NO_FILE", {}), ("9639", "929", "refused: NOT_SDN", {}),
-            ("52327", "929", "refused: OTHER_TYPE", {})]
+            ("52327", "929", "refused: OTHER_TYPE", {}), ("8397", "929", "REMOVED", {}), ("12751", "1116", "REMOVED", {})]          # the last two: see TWICE
+TWICE = ("8397", "12751")                 # the texts of these facts are so long that an earlier build could not ask about them (runs/README.md)
 # Whole releases: (entry number, change file, name, what the model must say SAME about)
 GONE = [("6863", "929", "HIGUERA GUERRERO, Ismael", ""), ("12487", "1116", "RODRIGUEZ OLIVERA, Miguel", ""), ("34558", "884", "SECHIN, Ivan Igorevich", ""), ("40205", "1123", "KIM, Myong Chol", ""),
         ("52293", "929", "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU", "11599"), ("8378", "1046", "JASIM, Latif Nusayyif", "7860")]
@@ -89,7 +90,11 @@ def main():
         look(addr, "payment", [accts["payer"], "invoice 1"], "HOLD", lambda r: r["answer"])
         look(addr, "hold_file", [1], ["NOT_READ_AS_REMOVED"], lambda r: r["missing"])
         facts = {n: step("payer", addr, "read_removal", [n, p], want, None if want != "REMOVED" else lambda g, b=blocks: {x["number"]: x["blocks"] for x in g["neighbours"] if x["blocks"]} == b).get("fact_id", 0) for n, p, want, blocks in REMOVALS}
-        step("person", addr, "ask_model", ["6863", ""], "MODEL_OPEN")
+        for n in ("6863",) + TWICE:
+            step("person", addr, "ask_model", [n, ""], "MODEL_OPEN")
+        for n in TWICE:
+            size = len(json.dumps(studio.view(addr, "get_fact", [facts[n]]), sort_keys=True))
+            log(f"stored text of fact {facts[n]}: {size} characters, {size % 32} more than a multiple of 32")
         step("payer", addr, "open_hold", [facts["6863"], "HIGUERA GUERRERO, Ismael", "invoice 2", accts["person"]], "OPEN")
         h = look(addr, "hold_file", [2], ["NOT_READ_TWICE_24_HOURS_APART", "NOT_READ_SINCE_THE_HOLD"], lambda r: r["missing"])
         step("person", addr, "release", [2, ", ".join(n["number"] for n in h["neighbours"]), "easy case"], "refused: not released: NOT_READ_TWICE_24_HOURS_APART")

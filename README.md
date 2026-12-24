@@ -32,7 +32,7 @@ Anyone can add facts. Nobody can change or remove one, and no fact says that a p
 
 ### `check(entry_number)`
 
-Reads the whole SDN List (`SDN.XML`, about 30 million characters). If it has the entry, the fact stores the date of the list and the entry: its names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, remarks and identification rows. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and who issued a paper, and when.)
+Reads the whole SDN List (`SDN.XML`, about 30 million characters). If it has the entry, the fact stores the date of the list and the entry: its names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, remarks and identification rows. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and of a paper its place and authority of issue and its dates of issue and expiry.)
 
 | Fact | Meaning |
 |---|---|
@@ -50,7 +50,7 @@ If the number is not on the list, nothing is stored. That says nothing about any
 
 If the whole list still has the number, or has it again, the fact is `LISTED` or `LISTED_CYBER` instead, as from `check`. Readings of a removal before such a fact no longer count.
 
-The fact stores the removed record in the same form, and its **neighbours**, each with its record:
+The fact stores the removed record in the same form (the Treasury's marks for how reliable a detail and how good a link is are not stored), and its **neighbours**, each with its record:
 
 - the **five nearest names** among the persons and companies on the list;
 - every one that has a **number** of the removed entry: of an identity document, a digital currency address, an email address, a website or a phone number;
@@ -64,7 +64,7 @@ Two of these forbid a release (`blocks`):
 | `SAME_NUMBER` | The neighbour has a digital currency address of the removed entry. Or it has the number of one of its identity documents, both are persons or both are companies, and the Treasury does not print two different countries for that number. |
 | `SAME_NAME_AND_DATE` | Both are persons or both are companies. The neighbour has a name with the same words (two words or more), and a date of birth or of founding that is printed the same. |
 
-**How near is a name?** Code compares every name of the removed entry with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to 100. It is no probability: 60 can be a stranger and 40 the same party. Entries that share only very common words with the removed one are not looked at, unless there are fewer than five others. With equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `words`, `likeness`, `score` and `nearest`.
+**How near is a name?** Code compares every name of the removed entry with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to nearly 100. Two names that are the very same have 48 (one common word) to 97 (a long name). It is no probability: 60 can be a stranger and 40 the same party. Entries that share only very common words with the removed one are not looked at, unless there are fewer than five others. With equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `words`, `likeness`, `score` and `nearest`.
 
 **What is compared of a number:** all its letters and digits together, when there are five or more. `searched` in the fact lists the numbers that code looked for.
 
@@ -77,7 +77,7 @@ Asks about the neighbours of the last reading: the ones whose entry numbers you 
 | `SAME` | The model said twice that both records are the same party. This forbids a release for as long as that neighbour is on the list. |
 | `OPEN` | It did not. This is not a finding: the named person has to compare them. |
 
-Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date, so code cannot block. In our test on Studio (24 December 2026) every validator that voted said `SAME`.
+Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date, so code cannot block. In all our recorded runs on Studio (24 December 2026) the stored answer was `SAME`.
 
 An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again.
 
@@ -107,7 +107,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 | `RELEASED` | The named person released this payment, and the release is not over. `valid_until` says when it ends. |
 | `NO_HOLD` | No hold was opened. This says nothing about the party. |
 
-The answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a later fact shows the entry as listed (`LISTED_AGAIN`), when the model says `SAME` later (`SAME_SINCE`), when a later reading has a neighbour, or a record, that the reading before it did not have (`NEW_NEIGHBOUR`), or when the person takes the release back (`KEPT`). A `HOLD` never becomes `RELEASED` without a new act of the named person.
+`why` gives the reason. A hold that was never released has `OPEN`. After a release the answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a later fact shows the entry as listed (`LISTED_AGAIN`), when the model says `SAME` later (`SAME_SINCE`), when a later reading has a neighbour, or a record, that the reading before it did not have (`NEW_NEIGHBOUR`), or when the person takes the release back (`KEPT`). A `HOLD` never becomes `RELEASED` without a new act of the named person.
 
 ## Limits
 
@@ -116,7 +116,7 @@ The answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a la
 - A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.
-- Some removals cannot be stored, and then the payment stays on hold: when there are more than 40 neighbours (`TOO_MANY`), and when all names of the entry are in another alphabet (`TOO_FEW`). None of 625 real removals was such a case. A change file that is older than the last one read here for the same entry is refused. So is a whole list that is older than one already read here (`OLD_LIST`), or dated later than tomorrow (`FUTURE_LIST`).
+- Some removals cannot be stored, and then the payment stays on hold: when there are more than 40 neighbours (`TOO_MANY`), and when all names of the entry are in another alphabet or have only words of one or two letters (`TOO_FEW`). None of 625 real removals was such a case. A change file is refused when it is older than the last one read here for the same entry, or older than a whole list that still had the entry here. So is a whole list that is older than one already read here (`OLD_LIST`), or dated later than tomorrow (`FUTURE_LIST`).
 - The contract cannot know who is behind the person's address. The payer must choose someone independent.
 - The Treasury's site refuses readings when it gets too many in a short time. If it changes the form of its files, or if they become too large for the validators, readings fail and the payments stay on hold.
 - The stored time is the transaction's time, not the moment a file was read.
@@ -126,4 +126,4 @@ The answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a la
 
 ## Tests
 
-`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about 56 real removals and 17 made-up pairs. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.
+`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about 96 real removals and 17 made-up cases. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.

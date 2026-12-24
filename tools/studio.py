@@ -1,4 +1,4 @@
-"""Studio plumbing (reused from earlier Brilliant Nodes projects; genlayer-py 0.19). Throwaway Studio accounts are funded from the faucet; their keys are kept in LIVE_KEY_DIR, never printed, never committed. Only test GEN moves."""
+"""Studio plumbing (genlayer-py 0.19). Throwaway Studio accounts are funded from the faucet; their keys are kept in LIVE_KEY_DIR, never printed, never committed. Only test GEN moves."""
 import base64
 import json
 import os
@@ -15,7 +15,7 @@ G = 10**18
 KEY_DIR = Path(os.environ.get("LIVE_KEY_DIR", "keys"))
 PAYOUT_GAS, PAYOUT_GAS_PRICE = 100000, 10**9
 DONE = ("ACCEPTED", "FINALIZED", "UNDETERMINED", "CANCELED", "LEADER_TIMEOUT", "VALIDATORS_TIMEOUT")
-POSTS_MESSAGES = ()  # FigureLock posts no messages; only CovenantGate.withdraw sends a transfer
+POSTS_MESSAGES = ()  # this contract posts no messages
 ACCTS = {}
 
 
@@ -37,8 +37,8 @@ def until(ts):
 
 
 def _keep_key(file_stem, role, a):
-    """Keep the throwaway key outside the repo so a run cut short can be
-    finished by hand (withdrawals need the owner's key). Never printed."""
+    """Keep the throwaway key outside the repo, so that a run cut short can be
+    finished by hand. Never printed."""
     KEY_DIR.mkdir(parents=True, exist_ok=True)
     f = KEY_DIR / f"studio-{file_stem}.json"
     keys = json.loads(f.read_text()) if f.exists() else {}
@@ -48,7 +48,7 @@ def _keep_key(file_stem, role, a):
 
 
 def load_account(file_stem, role):
-    """An account kept by an earlier run (for deploy_try's manager)."""
+    """An account kept by an earlier run."""
     f = KEY_DIR / f"studio-{file_stem}.json"
     keys = json.loads(f.read_text())
     a = create_account(keys[role])
