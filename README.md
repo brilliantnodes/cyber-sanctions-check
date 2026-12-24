@@ -21,7 +21,7 @@ These examples were true on 24 December 2026. The Treasury can change its list a
 ## Who decides what
 
 - **Code** reads every number, date, name and field from the Treasury's own fields, compares names and numbers, and checks every condition of a release.
-- **The model** compares the removed record with each neighbour of the same kind (person or company), side by side. `SAME` forbids the release. The model can not release anything, and it can be wrong.
+- **The model** compares the removed record with each neighbour of the same kind (person or company) that code has not blocked, side by side. `SAME` forbids the release. The model can not release anything, and it can be wrong.
 - **A named person** compares the payee with every neighbour and decides. The payer names that person when the hold is opened. It cannot be the payer's own account, and it cannot be changed afterwards.
 
 Every validator loads the files itself, does the whole comparison itself, and asks the model itself. It agrees only if its result is the same as the leader's in every field. A fact is stored when the majority agrees. There is no owner and no administrator.
@@ -82,7 +82,7 @@ Asks about the neighbours of the last reading: the ones whose entry numbers you 
 
 Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date that is printed the same, so code cannot block. In all our recorded runs on Studio (24 December 2026) the stored answer was `SAME`.
 
-The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` when none is. An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again. One doubtful neighbour is enough for that, so it can help to ask about the neighbours one by one. It happened in one of our recorded runs, with five neighbours.
+The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` when none is. An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again. One doubtful neighbour is enough for that, so it can help to ask about the neighbours one by one. It happened in one of our recorded runs, with five neighbours. In these runs an answer about five neighbours took one to four minutes.
 
 ## Holding and releasing a payment
 
