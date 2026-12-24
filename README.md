@@ -64,7 +64,7 @@ Two of these forbid a release (`blocks`):
 | `SAME_NUMBER` | The neighbour has a digital currency address of the removed entry. Or it has the number of one of its identity documents, both are persons or both are companies, and the Treasury does not print two different countries for that number. |
 | `SAME_NAME_AND_DATE` | Both are persons or both are companies. They have the same name, of two words or more, and a date of birth or of founding that is printed the same. |
 
-**What is a name?** Everywhere in this contract a name is the set of its words. The order of the words does not count, and a word that stands in it twice counts once: "MOHAMED, Mire Mohamed" and "MIRE, Mohamed" are the same name. Capitals and accents do not count, and `Ł`, `Ø` and `Đ` are L, O and D. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words.
+**What is a name?** Everywhere in this contract a name is the set of its words. The order of the words does not count, and a word that stands in it twice counts once: "MOHAMED, Mire Mohamed" and "MIRE, Mohamed" are the same name. Capitals and accents do not count, `Ł`, `Ø` and `Đ` are L, O and D, and an i without a dot is an i. Apostrophes and signs that look like one, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words.
 
 **How near is a name?** Code compares every name of the removed entry with every name of every person and company on the list. The best of these comparisons is the score of the entry. A rare word counts much and a common one, such as `LIMITED`, little: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to nearly 100. Two names that are the same have 48 (one common word) to 97 (a long name). It is no probability: 60 can be a stranger and 40 the same party. The neighbours stand in the order of their scores, and with equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `name`, `likeness`, `score` and `nearest`.
 
@@ -85,7 +85,7 @@ An answer is final for exactly these two records. When one of them changes, an `
 
 ## Holding and releasing a payment
 
-`open_hold(fact_id, name, payment_ref, person)` needs a `LISTED`, `LISTED_CYBER` or `REMOVED` fact about the payee, and one of the names in it, so that a mistyped number is noticed. Capitals, accents, signs and spaces do not matter there. An account can use each `payment_ref` once. It has 1 to 80 plain keyboard characters, with no space at either end.
+`open_hold(fact_id, name, payment_ref, person)` needs a `LISTED`, `LISTED_CYBER` or `REMOVED` fact about the payee, and one of the names in it, so that a mistyped number is noticed. It is one of these names when it has the same words (see "What is a name?"). An account can use each `payment_ref` once. It has 1 to 80 plain keyboard characters, with no space at either end.
 
 `release(hold_id, neighbours, note)` works only for the person named in the hold, and only if all of this is true:
 
@@ -114,7 +114,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 ## Limits
 
 - One country, and only its SDN List. Ships and aircraft are not compared.
-- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 600 pairs of very alike spellings of one party, taken from the list itself, 6 were not among the five (`tools/spellings.py`). The list prints names in Latin letters only, so a name in another alphabet finds nothing. A name that is one word in one record and two words in the other, gets a lower score, and can be missed: AL QAIDA is not among the five nearest names of ALQAIDA.
+- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 600 pairs of very alike spellings of one party, taken from the list itself, 6 were not among the five (`tools/spellings.py`). The list prints names in Latin letters only, so a name in another alphabet finds nothing. A name that is one word in one record and two words in the other gets a lower score, and can be missed: AL QAIDA is not among the five nearest names of ALQAIDA.
 - A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.

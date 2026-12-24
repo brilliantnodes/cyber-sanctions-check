@@ -229,7 +229,7 @@ def test_ask_model(desk):
 
 def test_open_hold(desk):
     fact = desk.check(LISTED)["fact_id"]
-    for name in ("ORBITAL QUARTZ", "", "...", "ORBITAL QUARTZ TRADING LTD", None, 5, "QUARTZ ORBITAL TRADING", "x" * 400):
+    for name in ("ORBITAL QUARTZ", "", "...", "ORBITAL QUARTZ TRADING LTD", None, 5, "ORBITALQUARTZ TRADING", "x" * 400):
         refused(lambda: desk.open(fact, name=name), "not one of the names")
     refused(lambda: desk.open(fact, person=desk.payer), "another account")
     for bad in ("0x0", "0x" + "0" * 40, "", "0x" + "g" * 40):
@@ -239,9 +239,10 @@ def test_open_hold(desk):
     for bad in (0, 2, -1, True, "1"):
         refused(lambda: desk.open(bad), "no fact with this number")
     company = desk.check(the_list(ORBITAL.but(number="70005", name="UNIVISA S.A.", aka=("AL-TURKI O'NEIL",)), date="12/21/2026"), "70005")["fact_id"]
-    for i, name in enumerate(("UNIVISA SA", "univisa s.a.", "Univisa, S. A.", "ALTURKI ONEIL", "AL TURKI O NEIL")):
+    for i, name in enumerate(("UNIVISA SA", "univisa s.a.", "S.A. Univisa", "AL TURKI ONEIL", "O'Neil Al-Turki, Al")):
         desk.open(company, f"other {i}", name=name)
-    refused(lambda: desk.open(company, name="UNIVISA"), "not one of the names")
+    for name in ("UNIVISA", "ALTURKI ONEIL", "UNIVISA S A"):
+        refused(lambda: desk.open(company, name=name), "not one of the names")
     hold = desk.open(fact, name="  orbital quartz ltd. ")
     assert desk.c.get_hold(hold)["name"] == "ORBITAL QUARTZ LTD" and desk.payment() == ("HOLD", "OPEN") and desk.payment("invoice 2") == ("NO_HOLD", "NO_HOLD")
     refused(lambda: desk.open(fact), "used this payment_ref before")

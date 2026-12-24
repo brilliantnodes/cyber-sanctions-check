@@ -513,7 +513,7 @@ RULES = {
                "paper valid, who issued a paper and where, and comments.",
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
                   "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored when there would be more than 40 neighbours, or when fewer than five entries have a score above 0.",
-    "name": "In all these rules a name is the set of its words. Their order does not count, and a word that stands in it twice counts once. Capitals and accents do not count. The crossed letters \u0141, \u00d8 and \u0110 are L, O and D. Apostrophes, "
+    "name": "In all these rules a name is the set of its words. Their order does not count, and a word that stands in it twice counts once. Capitals and accents do not count. The crossed letters \u0141, \u00d8 and \u0110 are L, O and D, and an i without a dot is an i. Apostrophes and signs that look like one, "
             "and a point between two single letters, are left out (S.A. is SA). Every other sign divides words. Two names are the same when they have the same words.",
     "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
                 "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
@@ -746,8 +746,8 @@ class CyberSanctionsCheck(gl.Contract):
         """Hold one payment. fact_id: a LISTED, LISTED_CYBER or REMOVED fact about the payee. name: one of the names in that fact. person: the only account that can end the hold."""
         f = self._fact(fact_id)
         record = f.get("record") or f.get("removed") or refuse("a hold needs a LISTED, LISTED_CYBER or REMOVED fact")
-        typed = words(name) if isinstance(name, str) and len(name) <= MAX_NAME else ()
-        known = next((x for x in record["names"] if typed and "".join(words(x)) == "".join(typed)), "") or refuse("this is not one of the names in that fact")
+        typed = form(name) if isinstance(name, str) and len(name) <= MAX_NAME else ()
+        known = next((x for x in record["names"] if typed and form(x) == typed), "") or refuse("this is not one of the names in that fact")
         me, who = self._me(), self._address(person)
         if who == me:
             refuse("the person who decides must be another account than the one that opens the hold")
