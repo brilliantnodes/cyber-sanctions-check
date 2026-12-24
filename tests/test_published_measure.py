@@ -64,15 +64,15 @@ def test_the_published_measure_gives_every_stored_score(E):
     seen = more = 0
     for publication in ("789", "872", "884", "929", "1039", "1046", "1116", "1123"):
         for number in re.findall(r'<entity id="(\d+)" action="remove"', change(publication)):
-            r = E.look_at_removal(lambda url: (200, change(publication) if "changes" in url else the_list(date="12/18/2026")), number, publication, [])
+            r = E.look_at_removal(lambda url: (200, change(publication) if "changes" in url else the_list(date="12/18/2026")), number, publication)
             if r["state"] == "REMOVED":
                 got, want = [(n["number"], n["score"]) for n in r["neighbours"]], ranking(whole, r["removed"]["names"])
                 extra = [g for g in got if g not in want[:5]]
                 assert want[:5] == [g for g in got if g in want[:5]] and got == sorted(got, key=lambda g: (-g[1], int(g[0]))), (publication, number)
-                assert all(g[1] == dict(want).get(g[0], 0) for g in extra) and all(n["shared"] or n["blocks"] for n in r["neighbours"] if (n["number"], n["score"]) in extra), (publication, number)
+                assert all(g[1] == dict(want).get(g[0], 0) for g in extra) and all(n["shared"] or {frozenset(split(x)) for x in n["record"]["names"]} & {frozenset(split(x)) for x in r["removed"]["names"]} for n in r["neighbours"] if (n["number"], n["score"]) in extra), (publication, number)
                 seen, more = seen + 1, more + len(extra)
     assert seen >= 20
     for name in ("NUTRISHOP, S.A.", "TDPMOLDS", "SMILE WALLET LTD", "ZVEZDO CHKA", "J.P. O'Neil-Smith", "LTD LTD Company", "AHMED, Ahmed", "K. K. LIMITED", "3D.RU/ZD.RU", "\u041e\u041e\u041e \u0410\u041b\u042c\u0424\u0410", "LI, Yi", "\u0141ODZ S.A."):
-        got = E.neighbours({"names": [name], "rows": [], "papers": [], "type": "Entity"}, [], E.read_list(REAL)[1], [])
+        got = E.neighbours({"names": [name], "rows": [], "papers": [], "type": "Entity"}, [], E.read_list(REAL)[1])
         want = ranking(whole, [name])
         assert [(n["number"], n["score"]) for n in got] == (want[:5] if len(want) >= 5 else []), name

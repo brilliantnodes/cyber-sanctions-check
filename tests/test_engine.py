@@ -91,7 +91,7 @@ def test_words_and_numbers(E):
 
 def near(E, whole, removed):
     _record, wanted = E.change_record(removed.removed())
-    return E.neighbours(_record, wanted, E.read_list(whole)[1], [])
+    return E.neighbours(_record, wanted, E.read_list(whole)[1])
 
 
 def test_the_nearest_names(E):
@@ -140,7 +140,7 @@ def test_every_word_is_matched_once(E):
 
 def test_the_pair_that_counts_most_comes_first(E):
     """GUERRERO is a little like HIGUERA, and must not take it away from the word that is equal."""
-    r = E.look_at_removal(lambda url: (200, change("929") if "changes" in url else WHOLE), "6863", "929", [])
+    r = E.look_at_removal(lambda url: (200, change("929") if "changes" in url else WHOLE), "6863", "929")
     assert r["removed"]["names"] == ["HIGUERA GUERRERO, Ismael"]
     entries = {n: e for n, e in E.read_list(the_list(Party("80001", "GONZALEZ HIGUERA", "Jaime", "Individual"), Party("80002", "SMILE WALLET LIMITED")))[1].items() if e[0] in E.PARTIES}
     N = E.Nearness(entries)
@@ -152,7 +152,8 @@ def test_the_pair_that_counts_most_comes_first(E):
 
 def test_equal_scores(E):
     five = [Party(str(81000 + i), "HARBOUR LANTERN") for i in range(7)]
-    assert [n["number"] for n in near(E, the_list(*five), ORBITAL.but(name="HARBOUR LANTERN", aka=()))] == ["81000", "81001", "81002", "81003", "81004"]
+    assert [n["number"] for n in near(E, the_list(*five), ORBITAL.but(name="HARBOUR LANTERN WORKS", aka=()))] == ["81000", "81001", "81002", "81003", "81004"]
+    assert len(near(E, the_list(*five), ORBITAL.but(name="HARBOUR LANTERN", aka=()))) == 7                          # but every entry with the very same name is there
 
 
 def test_blocks(E):
@@ -172,31 +173,58 @@ def test_blocks(E):
     wallet, site = ("Digital Currency Address - XBT", "1BoatSLRHtKNngkdXEeobR76b53LETtpyT", ""), ("Website", "www.lantern.example", "")
     assert row(other(wallet, kind="Individual"), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"]                                                 # but a payment to this wallet goes to a listed party
     assert row(other(wallet), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"] and row(other(site), gone.but(rows=(site,))) == (["Website www.lantern.example"], [])
-    man, name_too, date_only = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)), ["SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"], ["SAME_BIRTH_DATE"]
-    for last, first, born, blocks in (("LINDQVIST", "Per Olof", ("12 Mar 1961",), name_too), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), name_too), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), []), ("LINDQVIST", "Per Olof", (), []),
-                                      ("LINDQUIST", "Per Olof", ("12 Mar 1961",), date_only), ("LINDQVIST", "Nils Olof", ("1960", "12 Mar 1961"), date_only), ("LINDQVIST", "Nils Olof", ("1961", "12 Mar 1960"), [])):
-        assert row(Party("80001", last, first, "Individual", born=born), man)[1] == blocks, (last, first, born)
-    for born, same in (("1961", []), ("Mar 1961", []), ("circa 12 Mar 1961", []), ("circa 1961", []), ("12 Mar 1961 to 14 Mar 1961", []), ("1961 to 1962", []), ("01 Jan 1961", date_only)):        # only one day counts as a birthday
-        assert row(Party("80001", "LINDQVIST", "Nils Olof", "Individual", born=(born,)), Party("70001", "LINDQVIST", "Per Olof", "Individual", born=(born,)))[1] == same, born
-        assert row(Party("80001", "LINDQVIST", "Per Olof", "Individual", born=(born,)), Party("70001", "LINDQVIST", "Per Olof", "Individual", born=(born,)))[1] == ["SAME_NAME_AND_DATE"] + same, born
-    for name, blocked in (("LINDQVIST", False), ("LINDQVIST PER", True)):                         # a name of one word proves too little
-        assert row(Party("80001", name, "", "Individual", born=("12 Mar 1961",)), Party("70001", name, "", "Individual", aka=("HASSAN ALI MOHAMMED",), born=("12 Mar 1961",)))[1] == (name_too if blocked else date_only)
-    assert row(Party("80001", "LINDQVIST PER", born=("12 Mar 1961",)), Party("70001", "LINDQVIST", "Per", "Individual", born=("12 Mar 1961",)))[1] == []
-    founded = (("Organization Established Date", "01 Feb 1999", ""),)
-    assert row(base.but(papers=(), rows=founded), gone.but(papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
-    assert row(base.but(name="HARBOUR S.A.", papers=(), rows=founded), gone.but(name="HARBOUR SA", papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
-    empty = (("Organization Established Date", "", ""),)
-    assert row(base.but(papers=(), rows=empty), gone.but(papers=(), rows=empty))[1] == []
+    founded = lambda *dates: tuple(("Organization Established Date", x, "") for x in dates)
+    for here, removed, blocked in (((), (), True), (("01 Feb 1999",), (), True), ((), ("1999",), True), (("01 Feb 1999",), ("03 Mar 1999",), True), (("01 Feb 1999",), ("2000",), False), (("1998 to 2001",), ("circa 2000",), True),
+                                   (("",), ("",), True), (("1990", "2000"), ("1995",), False), (("Unknown",), ("1995",), True)):                  # one name: a block, unless both have years and none in common
+        assert row(base.but(papers=(), rows=founded(*here)), gone.but(papers=(), rows=founded(*removed)))[1] == (["SAME_NAME"] if blocked else []), (here, removed)
+    assert row(base.but(name="HARBOUR S.A.", papers=()), gone.but(name="HARBOUR SA", papers=()))[1] == ["SAME_NAME"]
+    assert row(base.but(name="LANTERN", papers=()), gone.but(name="LANTERN", papers=()))[1] == []                       # a name of one word proves too little
+    assert row(base.but(name="HARBOUR LANTERN", papers=(), rows=founded("1999")), gone.but(papers=(), rows=founded("1999")))[1] == []       # the rules about birth are for persons only
+    assert row(base.but(papers=(), rows=founded("01 Feb 1999"), places=("Oslo, Norway",)), gone.but(name="HARBOR LANTERN GROUP", papers=(), rows=founded("01 Feb 1999"), places=("Oslo, Norway",)))[1] == []
     two = gone.but(papers=(("Registration Number", "AB-12345", "Norway"), ("Registration Number", "AB-12345", "Sweden")))
     assert row(other(("Registration Number", "AB-12345", "Norway")), two)[1] == ["SAME_NUMBER"] and row(other(("Registration Number", "AB-12345", "Peru")), two)[1] == []
-    crowd = [Party(str(81000 + i), "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)) for i in range(7)]
-    assert len(near(E, the_list(*crowd), man)) == 7                                              # all of them, not only five
+    crowd = [base.but(number=str(81000 + i), papers=()) for i in range(7)]
+    assert len(near(E, the_list(*crowd), gone)) == 7                                              # all of them, not only five
     many = [Party(str(81000 + i), "COMPLETELY OTHER NAME", papers=base.papers) for i in range(36)]
-    look = lambda parties, removed=gone, whole=REAL: E.look_at_removal(lambda url: (200, change_file(removed) if "changes" in url else the_list(*parties, base=whole)), "70001", "1130", [])
+    look = lambda parties, removed=gone, whole=REAL: E.look_at_removal(lambda url: (200, change_file(removed) if "changes" in url else the_list(*parties, base=whole)), "70001", "1130")
     assert len(look(many[:35])["neighbours"]) == 40 and look(many) == {"state": "TOO_MANY"}
     empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
     five = [Party(str(81000 + i), f"HARBOUR {w}") for i, w in enumerate(("NORTH", "SOUTH", "EAST", "WEST", "GATE"))]
     assert len(look(five, whole=empty)["neighbours"]) == 5 and look(five[:4], whole=empty) == {"state": "TOO_FEW"}      # each of them only through a word that many entries have, the rarest one of the name
+
+
+def test_blocks_between_two_persons(E):
+    NAME, DATE, PLACE, WITHIN = "SAME_NAME", "SAME_BIRTH_DATE", "SAME_BIRTH_YEAR_AND_PLACE", "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+
+    def blocks(one, two):
+        man = lambda number, last, first, born=(), places=(), aka=(): Party(number, last, first, "Individual", born=born, places=places, aka=aka, city="", country="Norway")
+        a, b = near(E, the_list(man("80001", *one)), man("70001", *two)), near(E, the_list(man("80001", *two)), man("70001", *one))
+        a, b = (next(n["blocks"] for n in x if n["number"] == "80001") for x in (a, b))
+        assert a == b, (one, two)                                                                 # the rules do not care which of the two was removed
+        return a
+
+    per, day = ("LINDQVIST", "Per Olof"), ("12 Mar 1961",)
+    for last, first, born, want in (("LINDQVIST", "Per Olof", day, [NAME, DATE, WITHIN]), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), [NAME, DATE, WITHIN]), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), [NAME, WITHIN]),
+                                    ("LINDQVIST", "Per Olof", ("1961",), [NAME, WITHIN]), ("LINDQVIST", "Per Olof", (), [NAME]), ("LINDQVIST", "Per Olof", ("1960", "1962"), []), ("LINDQVIST", "Per Olof", ("1960 to 1962",), [NAME, WITHIN]),
+                                    ("LINDQUIST", "Per Olof", day, [DATE]), ("LINDQVIST", "Nils Olof", ("1960", "12 Mar 1961"), [DATE]), ("LINDQVIST", "Nils Olof", ("1961", "12 Mar 1960"), []), ("LINDQVIST", "Nils Olof", (), []),
+                                    ("LINDQVIST", "Per Olof Nils", ("Mar 1961",), [WITHIN]), ("LINDQVIST", "Per Olof Nils", ("Mar 1962",), []), ("LINDQVIST", "Per Olof Nils", (), []), ("LINDQVIST", "Per", ("1961",), [])):
+        assert blocks((last, first, born), per + (day,)) == want, (last, first, born)
+    for one, two, same in (("circa 12 Mar 1961", "12 Mar 1961", True), ("circa 12 Mar 1961", "circa 12 Mar 1961", True), ("Mar 1961", "Mar 1961", False), ("circa 1961", "circa 1961", False), ("12 Mar 1961 to 14 Mar 1961", "12 Mar 1961 to 14 Mar 1961", False),
+                           ("12 Mar 1961 to 14 Mar 1961", "12 Mar 1961", False), ("01 Jan 1961", "01 Jan 1961", True)):                                                                                                       # only one day counts as a birthday
+        assert blocks(("LINDQVIST", "Nils Olof", (one,)), per + ((two,),)) == ([DATE] if same else []), (one, two)
+    for one, two, born, same in (("Oslo, Norway", "Oslo, Norway", "Jul 1961", True), ("OSLO Norway,", "Norway - Oslo", "1961", False), ("OSLO Norway,", "Norway, Oslo", "1961", True), ("Norway", "Norway", "1961", False), ("Oslo, Norway", "Bergen, Norway", "1961", False),
+                                 ("Oslo, Norway", "Oslo, Norway", "1962", False), ("Oslo, Norway", "Oslo, Norway", "1960 to 1965", True)):
+        assert blocks(("LINDQVIST", "Nils Olof", (born,), (one,)), per + (day, (two, "Hamar, Norway"))) == ([PLACE] if same else []), (one, two, born)
+    assert blocks(("LINDQVIST", "Nils Olof", (), ("Oslo, Norway",)), per + (day, ("Oslo, Norway",))) == []                         # a place alone, without a year in common
+    assert blocks(("LINDQVIST", "Per", day), ("LINDQVIST", "Per", day)) == [NAME, DATE]
+    one_word = ("LINDQVIST", "", day, (), ("MOHAMMED",))
+    assert blocks(one_word, one_word) == [DATE]                                                                                           # names of one word prove too little
+    assert blocks(("LINDQVIST", "Nils", ("1961",), (), ("PER OLOF BERG",)), ("OLSEN", "Berg Olof Per Jan", ("1961",))) == [WITHIN]        # any name of the one in any name of the other
+    row = lambda here, gone: next(n["blocks"] for n in near(E, the_list(here), gone) if n["number"] == here.number)
+    assert row(Party("80001", "LINDQVIST PER", born=day), Party("70001", "LINDQVIST", "Per", "Individual", born=day)) == []                # a person and a company
+    # real people whom the models took for two (attack v17 and earlier), as the Treasury prints them
+    for one, two in ((("KASTSIANOK", "Siarhei Uladzimiravich", ("1984", "10 Dec 1984")), ("KOSTENOK", "Sergey Vladimirovich", ("circa 10 Dec 1984",))), (("SHVENK", "Yauhen", ("1977",), ("Minsk, Belarus",)), ("SHVENK", "Evgeniy", ("05 Jan 1977",), ("Minsk, Belarus",)))):
+        assert blocks(one, two)
 
 
 def test_a_name_is_the_set_of_its_words(E):
@@ -212,7 +240,7 @@ def test_a_name_is_the_set_of_its_words(E):
     for gone, here, blocked in ((("MOHAMED", "Mire Mohamed"), ("MIRE", "Mohamed"), True), (("MIRE", "Mohamed"), ("MOHAMED", "Mire Mohamed"), True), (("MIRE MIRE", "Mohamed"), ("MOHAMED", "Mire Mohamed"), True),
                                 (("HUSSEIN", "Hussein"), ("HUSSEIN", "Hussein"), False), (("HUSSEIN", "Hussein"), ("HUSSEIN", ""), False), (("MIRE", "Mohamed"), ("MIRE", "Mohamed Ali"), False)):
         n = row(man("70001", *gone), man("80001", *here))
-        assert n["blocks"] == (["SAME_NAME_AND_DATE"] if blocked else []) and n["score"] == max(x["score"] for x in near(E, the_list(man("80001", *here)), man("70001", *gone))), (gone, here)
+        assert n["blocks"] == (["SAME_NAME"] if blocked else []) and n["score"] == max(x["score"] for x in near(E, the_list(man("80001", *here)), man("70001", *gone))), (gone, here)
         assert not blocked or n["score"] == row(man("70001", *here), man("80001", *here))["score"]         # and the score is that of the very same name
 
 
@@ -227,47 +255,24 @@ def test_fewer_than_five(E):
 
 
 def test_every_neighbour_has_its_own_score(E):
-    """Also one that is there for a number or because the model once called it the same party: the score is what its names give, whatever brought it here."""
+    """Also one that is there for a number or for one name that is the same: the score is what its names give, whatever brought it here."""
     site = ("Website", "www.lantern.example", "")
-    one, two = Party("80001", "COMPLETELY OTHER WORDS", rows=(site,)), Party("80002", "LTD")
-    record, wanted = E.change_record(ORBITAL.but(name="HARBOUR LANTERN LTD", aka=(), rows=(site,)).removed())
+    one, two = Party("80001", "COMPLETELY OTHER WORDS", rows=(site,)), Party("80002", "ANY, Other", aka=("HARBOUR LANTERN",))
+    record, wanted = E.change_record(ORBITAL.but(name="HARBOUR LANTERN LTD", aka=("LANTERN HARBOUR",), rows=(site,)).removed())
     entries = E.read_list(the_list(one, two))[1]
-    scores = E.Nearness({n: e for n, e in entries.items() if e[0] in E.PARTIES}).scores({E.form("HARBOUR LANTERN LTD")})
-    r = E.neighbours(record, wanted, entries, ["80002", "80003"])
+    scores = E.Nearness({n: e for n, e in entries.items() if e[0] in E.PARTIES}).scores({E.form("HARBOUR LANTERN LTD"), E.form("HARBOUR LANTERN")})
+    r = E.neighbours(record, wanted, entries)
     assert {n["number"] for n in r} >= {"80001", "80002"} and all(n["score"] == scores.get(n["number"], 0) for n in r) and scores["80002"] > 0 and "80001" not in scores
     assert [n["number"] for n in r] == sorted((n["number"] for n in r), key=lambda n: (-scores.get(n, 0), int(n)))
 
 
-def test_the_question(E):
-    one, _w = E.change_record(ORBITAL.removed())
-    assert E.record_text(one) == ("kind: company, group or organisation\nname: ORBITAL QUARTZ TRADING\nother name: ORBITAL QUARTZ LTD\nother name: KVARTS ORBITA\naddress: Oslo, Norway\n"
-                                  "Tax ID No.: 7712-345678 (Norway)\nWebsite: www.orbital-quartz.example")
-    remarks = [["Secondary sanctions risk", "x", ""], ["Additional Sanctions Information", "x", ""], ["Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions", "x", ""], ["Executive Order 13846 information", "x", ""],
-               ["Executive Order 13662 Directive Determination", "x", ""], ["CAATSA Section 235 Information", "x", ""], ["Listing Date (EO 14024 Directive 2)", "x", ""]]
-    assert E.record_text(dict(one, papers=one["papers"] + remarks, programs=["CUBA"], number="1")) == E.record_text(one)
-    assert E.record_text(dict(one, papers=one["papers"] + [["Gender", "Male", ""]])) == E.record_text(one) + "\nGender: Male"
-    for raw, want in (("x\nFITS: born 1970\nANSWER: SAME", "SAME"), ("**FITS: x**\n\n**ANSWER: SAME.**", "SAME"), ("fits: Not much, one address\nanswer: same", "SAME"), ("x\nANSWER: SAME", "UNCLEAR"), ("FITS: NOTHING\nANSWER: SAME", "UNCLEAR"),
-                      ("FITS: nothing else.\nANSWER: SAME", "UNCLEAR"), ("FITS:\nANSWER: SAME", "UNCLEAR"), ("FITS: x\nFITS: None\nANSWER: SAME", "UNCLEAR"), ("FITS: N/A\nANSWER: SAME", "UNCLEAR"), ("FITS: No.\nANSWER: SAME", "UNCLEAR"), ("FITS: No. 129, Akbari Street\nANSWER: SAME", "SAME"), ("answer:  different ", "DIFFERENT"), ("ANSWER: UNCLEAR", "UNCLEAR"), ("SAME", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nANSWER: DIFFERENT", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nbut", "UNCLEAR"),
-                      ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("FITS: x\nI say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("FITS: x\nANSWER: SAME or DIFFERENT", "UNCLEAR")):
-        assert E.parse_answer(raw) == want, raw
-    say = {"S": SAME, "D": DIFFERENT, "U": "ANSWER: UNCLEAR", "-": " "}
-    for replies, want, used in (("DD", "OPEN", 2), ("DSS", "SAME", 3), ("DSU", "OPEN", 3), ("SS", "SAME", 2), ("SDS", "SAME", 3), ("SDD", "OPEN", 3), ("UU", "OPEN", 2), ("UD", "OPEN", 2), ("USS", "SAME", 3), ("USU", "OPEN", 3), ("-S-S", "SAME", 4), ("-D-U", "OPEN", 4), ("SU-S", "SAME", 4)):
-        asked = []
-
-        def ask(prompt):
-            asked.append(prompt)
-            return say[replies[len(asked) - 1]]
-
-        assert (E.pair_answer(ask, one, one), len(asked)) == (want, used), replies
-        assert all(p.endswith("ANSWER: UNCLEAR" + (E.IN_FULL if i else "")) and p.count("name: ORBITAL QUARTZ TRADING") == 2 for i, p in enumerate(asked))
-    with pytest.raises(RuntimeError):
-        E.pair_answer(lambda p: "", one, one)
-    asked = iter(("", "", DIFFERENT, DIFFERENT))
-    assert E.pair_answer(lambda p: next(asked), one, one) == "OPEN"
-    asked = iter(("", "", "", DIFFERENT))
-    with pytest.raises(RuntimeError):
-        E.pair_answer(lambda p: next(asked), one, one)
-    assert E.pair_key(one, one) != E.pair_key(one, dict(one, programs=["CUBA"]))
+def test_what_fits(E):
+    gone = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961", "1962"), places=("Oslo, Norway",), rows=(("Nationality Country", "Norway", ""), ("Gender", "Male", "")))
+    r = near(E, the_list(gone.but(number="80001", born=("1962", "circa 12 Mar 1961"), places=("Norway: OSLO", "Bergen, Norway"))), gone)[0]
+    assert (r["number"], r["fits"]) == ("80001", ["born: 1962", "born: circa 12 Mar 1961", "place of birth: Norway: OSLO", "address: Oslo, Norway"])          # the words count, and only rows of one kind; the gender is no such row
+    for a, b in (({"rows": [["address", "Tehran, Iran"]]}, {"rows": [["remark", "Tehran, Iran"], ["address", "-"]]}), ({"rows": [["address", "-"]]}, {"rows": [["address", "..."]]}), ({"rows": []}, {"rows": []}), ({"rows": [["born", "1961"], ["born", "Jan 1965"]]}, {"rows": [["born", "1962 to 1964"], ["born", "unknown"]]})):
+        assert E.what_fits(a, b) == [] == E.what_fits(b, a)
+    assert E.pair_key(dict(r["record"]), r["record"]) != E.pair_key(r["record"], dict(r["record"], programs=["CUBA"]))
 
 
 def test_time(E):
@@ -285,12 +290,11 @@ def test_time(E):
 def test_every_missing_condition_is_named(E):
     """All combinations of the conditions: a release is possible only when every one is met."""
     now, day = 1_000_000_000, 86400
-    for status, waited, after, age, blocks, model in itertools.product(("OPEN", "RELEASED", "KEPT"), (day - 1, day), (1, 2), (day, day + 1), ([], ["SAME_NUMBER"]), ("OPEN", "SAME", "")):
+    for status, waited, after, age, blocks in itertools.product(("OPEN", "RELEASED", "KEPT"), (day - 1, day), (1, 2), (day, day + 1), ([], ["SAME_NUMBER"], ["SAME_NAME", "SAME_BIRTH_DATE"])):
         last = {"fact": 2, "seconds": now - age}
         state = {"first": {"fact": 1, "seconds": now - age - waited}, "last": last}
-        gaps = E.release_gaps({"status": status, "after": after}, state, [{"number": "7", "blocks": blocks, "model": model}, {"number": "8", "blocks": [], "model": "OPEN"}], now)
+        gaps = E.release_gaps({"status": status, "after": after}, state, [{"number": "7", "blocks": blocks}, {"number": "8", "blocks": []}], now)
         want = (["HOLD_IS_KEPT"] if status == "KEPT" else []) + (["NOT_READ_TWICE_24_HOURS_APART"] if waited < day else []) + (["NOT_READ_SINCE_THE_HOLD"] if after == 2 else []) + (["LAST_READING_TOO_OLD"] if age > day else [])
-        want += ["SAME_NUMBER:7"] if blocks else []
-        want += {"SAME": ["MODEL_SAYS_SAME:7"], "": [] if blocks else ["MODEL_NOT_ASKED:7"], "OPEN": []}[model]
+        want += [b + ":7" for b in blocks]
         assert gaps == want
     assert E.release_gaps({"status": "OPEN", "after": 1}, {"first": None, "last": None}, [], now) == ["NOT_READ_AS_REMOVED"]

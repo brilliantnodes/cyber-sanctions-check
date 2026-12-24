@@ -1,4 +1,4 @@
-"""Shared helpers. The Treasury's files and the model's answers are mocked: no network and no Studio.
+"""Shared helpers. The Treasury's files are mocked: no network and no Studio.
 
 files/ has real entries: change files shortened to some of their entries, and 409 entries of the whole list of 18 December 2026
 with the count in its head changed to 409. Everything else in them is as the Treasury printed it."""
@@ -13,8 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = str(ROOT / "contracts" / "cyber_sanctions_check.py")
 FILES = ROOT / "tests" / "files"
 REAL = (FILES / "sdn-excerpt.xml").read_text(encoding="utf-8")
-SAME = "They are the same.\nFITS: the address\nANSWER: SAME"
-DIFFERENT = "Two parties.\nFITS: NOTHING\nANSWER: DIFFERENT"
+
 
 
 def change(publication):
@@ -36,9 +35,9 @@ def E():
 class Party:
     """An invented party, as an entry of the whole list and as an entry of a change file."""
 
-    def __init__(self, number="70001", name="ORBITAL QUARTZ TRADING", first="", kind="Entity", aka=(), born=(), papers=(), rows=(), programs=("CYBER2",), city="Oslo", country="Norway"):
-        self.number, self.name, self.first, self.kind, self.aka, self.born, self.papers, self.rows, self.programs, self.city, self.country = (
-            number, name, first, kind, aka, born, papers, rows, programs, city, country)
+    def __init__(self, number="70001", name="ORBITAL QUARTZ TRADING", first="", kind="Entity", aka=(), born=(), places=(), papers=(), rows=(), programs=("CYBER2",), city="Oslo", country="Norway"):
+        self.number, self.name, self.first, self.kind, self.aka, self.born, self.places, self.papers, self.rows, self.programs, self.city, self.country = (
+            number, name, first, kind, aka, born, places, papers, rows, programs, city, country)
 
     def but(self, **new):
         return Party(**{**self.__dict__, **new})
@@ -48,15 +47,17 @@ class Party:
         aka = "".join(f"<aka>\n<uid>1</uid>\n<type>a.k.a.</type>\n<category>strong</category>\n{t('lastName', x)}</aka>\n" for x in self.aka)
         ids = "".join(f"<id>\n<uid>1</uid>\n{t('idType', k)}{t('idNumber', n)}{t('idCountry', c)}</id>\n" for k, n, c in tuple(self.papers) + tuple(self.rows))
         born = "".join(f"<dateOfBirthItem>\n<uid>1</uid>\n{t('dateOfBirth', x)}<mainEntry>true</mainEntry>\n</dateOfBirthItem>\n" for x in self.born)
+        places = "".join(f"<placeOfBirthItem>\n<uid>1</uid>\n{t('placeOfBirth', x)}<mainEntry>true</mainEntry>\n</placeOfBirthItem>\n" for x in self.places)
         return (f"<sdnEntry>\n<uid>{self.number}</uid>\n{t('firstName', self.first)}{t('lastName', self.name)}{t('sdnType', self.kind)}<programList>\n" + "".join(t("program", p) for p in self.programs) +
                 "</programList>\n" + (f"<idList>\n{ids}</idList>\n" if ids else "") + (f"<akaList>\n{aka}</akaList>\n" if aka else "") +
-                f"<addressList>\n<address>\n<uid>1</uid>\n{t('city', self.city)}{t('country', self.country)}</address>\n</addressList>\n" + (f"<dateOfBirthList>\n{born}</dateOfBirthList>\n" if born else "") + "</sdnEntry>\n")
+                f"<addressList>\n<address>\n<uid>1</uid>\n{t('city', self.city)}{t('country', self.country)}</address>\n</addressList>\n" + (f"<dateOfBirthList>\n{born}</dateOfBirthList>\n" if born else "") +
+                (f"<placeOfBirthList>\n{places}</placeOfBirthList>\n" if places else "") + "</sdnEntry>\n")
 
     def removed(self, action=' action="remove"', lists=("SDN List",)):
         x = lambda text: escape(text, quote=False)
         name = lambda text, first, main: (f'<name id="1">\n<isPrimary>{main}</isPrimary>\n<translations>\n<translation id="1">\n<isPrimary>true</isPrimary>\n<script refId="1">Latin</script>\n' +
                                           (f"<formattedFirstName>{x(first)}</formattedFirstName>\n" if first else "") + f"<formattedLastName>{x(text)}</formattedLastName>\n</translation>\n</translations>\n</name>\n")
-        rows = [("Birthdate", b, "") for b in self.born] + list(self.rows)
+        rows = [("Birthdate", b, "") for b in self.born] + [("Place of Birth", x, "") for x in self.places] + list(self.rows)
         return (f'<entity id="{self.number}"{action}>\n<generalInfo>\n<identityId>1</identityId>\n<entityType refId="1">{self.kind}</entityType>\n</generalInfo>\n<sanctionsLists>\n' +
                 "".join(f'<sanctionsList id="1" refId="1">{x(s)}</sanctionsList>\n' for s in lists) + "</sanctionsLists>\n<sanctionsPrograms>\n" + "".join(f'<sanctionsProgram id="1">{x(p)}</sanctionsProgram>\n' for p in self.programs) +
                 "</sanctionsPrograms>\n<names>\n" + name(self.name, self.first, "true") + "".join(name(a, "", "false") for a in self.aka) + '</names>\n<addresses>\n<address id="1">\n' +
@@ -93,15 +94,13 @@ class Desk:
     def __init__(self, vm, c, payer, person, other):
         self.vm, self.c, self.payer, self.person, self.other = vm, c, payer, person, other
 
-    def web(self, whole=None, changes=None, publication="1130", model=None, status=200):
+    def web(self, whole=None, changes=None, publication="1130", status=200):
         self.vm.clear_mocks()
         host = r"^https://sanctionslistservice\.ofac\.treas\.gov/"
         if whole is not None:
             self.vm.mock_web(host + r"api/PublicationPreview/exports/SDN\.XML$", {"status": status, "body": whole})
         if changes is not None:
             self.vm.mock_web(host + "changes/" + str(publication) + "$", {"status": status, "body": changes})
-        for part, answer in ({"": model} if isinstance(model, str) else model or {}).items():     # an answer for each question that has this text after RECORD 2
-            self.vm.mock_llm(r"(?s)^You compare two records.*\nRECORD 2\n.*" + part, answer)
 
     def check(self, whole, number="70001", at=None):
         if at:
@@ -116,11 +115,6 @@ class Desk:
         self.web(whole, changes, publication)
         self.vm.sender = self.other
         return self.c.read_removal(number, publication)
-
-    def ask(self, model=DIFFERENT, number="70001", neighbours="", who=None):
-        self.web(model=model)
-        self.vm.sender = who or self.other
-        return self.c.ask_model(number, neighbours)
 
     def open(self, fact, ref="invoice 1", name="ORBITAL QUARTZ TRADING", person=None):
         self.vm.sender = self.payer

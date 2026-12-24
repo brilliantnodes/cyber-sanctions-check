@@ -38,7 +38,7 @@ def one(pair):
     number, stays, others = pair
     xml = f"<sdnEntry><uid>{number}</uid><lastName>{' '.join(stays)}</lastName><sdnType>{ENTRIES[number][0]}</sdnType></sdnEntry>"
     removed = {"number": number, "type": ENTRIES[number][0], "names": [" ".join(n) for n in others], "rows": [], "papers": []}
-    found = E["neighbours"](removed, [], {**ENTRIES, number: (ENTRIES[number][0], [stays], xml)}, [])
+    found = E["neighbours"](removed, [], {**ENTRIES, number: (ENTRIES[number][0], [stays], xml)})
     return number, " ".join(stays), [" ".join(n) for n in others], next((i + 1 for i, n in enumerate(found) if n["number"] == number), 0)
 
 

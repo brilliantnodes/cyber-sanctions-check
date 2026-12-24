@@ -5,11 +5,10 @@ D23, D24, D25, D26 = ("2026-12-%dT%s:00:00Z" % x for x in ((23, "10"), (24, "10"
 
 
 def ready(desk, whole=GONE, changes=FILE):
-    """A hold opened while the party was listed, two readings 24 hours apart, and the model asked: everything a release needs."""
+    """A hold opened while the party was listed, and two readings 24 hours apart: everything a release needs."""
     hold = desk.open(desk.check(LISTED)["fact_id"])
     desk.removal(whole, changes, at=D24)
     desk.removal(whole, changes, at=D25.replace("09", "10"))
-    desk.ask()
     return hold
 
 
@@ -66,10 +65,10 @@ def test_real_duplicates_can_not_be_released(desk):
         r = desk.removal(whole, change("929"), number, "929")
         assert r["neighbours"][0]["number"] == kept and r["neighbours"][0]["blocks"] and not any(n["blocks"] for n in r["neighbours"][1:])
         seen[number] = r["neighbours"][0]["blocks"]
-    assert seen["36397"] == ["SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"] and seen["49463"] == ["SAME_NUMBER"] and seen["36065"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE"]
-    assert desk.removal(whole, change("872"), "54707", "872")["neighbours"][0]["blocks"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"]              # removed on 20 May 2026 and listed again
-    r = desk.removal(whole, change("929"), "52293", "929")["neighbours"]                                                                       # eight names, no paper and no date: left to the model
-    assert (r[0]["number"], r[0]["score"] > 80, r[0]["blocks"]) == ("11599", True, [])
+    assert seen["36397"] == ["SAME_NAME", "SAME_BIRTH_DATE", "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"] and seen["49463"] == ["SAME_NUMBER", "SAME_NAME"] == seen["36065"] and seen["51149"] == ["SAME_NUMBER"]
+    assert desk.removal(whole, change("872"), "54707", "872")["neighbours"][0]["blocks"] == ["SAME_NUMBER", "SAME_NAME", "SAME_BIRTH_DATE", "SAME_BIRTH_YEAR_AND_PLACE", "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"]       # removed on 20 May 2026 and listed again
+    r = desk.removal(whole, change("929"), "52293", "929")["neighbours"]                                                                       # eight names, no paper and no date
+    assert (r[0]["number"], r[0]["score"] > 80, r[0]["blocks"]) == ("11599", True, ["SAME_NAME"]) and not any(n["blocks"] for n in r[1:])
     r = desk.removal(whole, change("789"), "48640", "789")["neighbours"]                                                                       # another company of another country with the same tax number
     assert (r[-1]["number"], r[-1]["score"], r[-1]["shared"], r[-1]["blocks"]) == ("47485", 0, ["Tax ID No. 7838098822 (Russia)"], [])
     for number, why in (("9639", "NOT_SDN"), ("52327", "OTHER_TYPE"), ("24143", "NOT_IN_FILE")):
@@ -80,19 +79,13 @@ def test_a_whole_release(desk):
     fact = desk.check(LISTED)["fact_id"]
     hold = desk.open(fact)
     assert desk.payment() == ("HOLD", "OPEN") and desk.missing(hold) == ["NOT_READ_AS_REMOVED"]
-    refused(lambda: desk.ask(), "was not read as removed")
     r = desk.removal(GONE, FILE, at=D24)
     numbers = [n["number"] for n in r["neighbours"]]
-    assert desk.missing(hold) == ["NOT_READ_TWICE_24_HOURS_APART"] + ["MODEL_NOT_ASKED:" + n for n in numbers]
-    a = desk.ask()
-    assert a["answers"] == {n: "OPEN" for n in numbers} and desk.vm.run_validator() is True and desk.c.get_fact(a["fact_id"])["outcome"] == "MODEL_OPEN"
-    desk.web(model={"kind.*": SAME})
-    assert desk.vm.run_validator() is False
-    refused(lambda: desk.ask(), "no neighbour left")
+    assert desk.missing(hold) == ["NOT_READ_TWICE_24_HOURS_APART"]
     desk.removal(GONE, FILE, at="2026-12-25T09:59:59Z")
     refused(lambda: desk.release(hold), "not released: NOT_READ_TWICE_24_HOURS_APART")
     desk.removal(GONE, FILE, at="2026-12-25T10:00:00Z")
-    assert desk.missing(hold) == []                                                     # the same records: the model's answers still count
+    assert desk.missing(hold) == []
     for typed in ("", numbers[0], ", ".join(numbers[:4]), ", ".join(numbers + ["70001"]), ", ".join(numbers + numbers[:1]), " ".join(numbers), "all", None, 5, ", ".join(numbers) + ","):
         refused(lambda: desk.release(hold, typed if typed is not None else 7), "compare the payee with every neighbour")
     for note in ("", "ab", " spaces", "x" * 301, "caf\u00e9", None):
@@ -123,18 +116,17 @@ def test_what_ends_a_release(desk):
     desk.release(hold)
     desk.removal(GONE, FILE)
     assert desk.payment() == ("RELEASED", "RELEASED")                                   # a later reading with the same neighbours changes nothing
-    twin = ORBITAL.but(number="70002", papers=(), rows=())
-    desk.removal(the_list(twin), FILE)
-    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and "MODEL_NOT_ASKED:70002" in desk.missing(hold)
-    desk.ask()
-    desk.release(hold)                                                                  # the model said OPEN and the person compared the new one too
+    twin = ORBITAL.but(number="70002", name="ORBITAL KWARTZ TRADERS", aka=(), papers=(), rows=())
+    r = desk.removal(the_list(twin), FILE)["neighbours"][0]
+    assert (r["number"], r["blocks"], r["fits"]) == ("70002", [], ["address: Oslo, Norway"])
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == []
+    desk.release(hold)                                                                  # no rule blocks it, and the person compared the new one too
     assert desk.payment() == ("RELEASED", "RELEASED")
     desk.removal(the_list(twin.but(city="Bergen")), FILE)
-    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR")                                  # the record of a neighbour changed
-    assert desk.ask({"Bergen": SAME})["answers"] == {"70002": "SAME"}
-    assert desk.payment() == ("HOLD", "SAME_SINCE") and desk.missing(hold) == ["MODEL_SAYS_SAME:70002"]
-    desk.removal(the_list(twin), FILE)
-    assert desk.missing(hold) == ["MODEL_SAYS_SAME:70002"]                              # SAME stays while that entry is listed, whatever its record says
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == []     # the record of a neighbour changed
+    desk.removal(the_list(twin.but(name="KVARTS ORBITA")), FILE)
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NAME:70002"]
+    refused(lambda: desk.release(hold), "not released: SAME_NAME:70002")
     desk.removal(GONE, FILE)
     assert desk.missing(hold) == []                                                     # that entry has left the list too
     desk.release(hold)
@@ -145,8 +137,6 @@ def test_what_ends_a_release(desk):
     assert desk.payment() == ("HOLD", "LISTED_AGAIN")
     desk.removal(GONE, FILE.replace("2026-12-22", "2026-12-23"))
     assert desk.missing(hold) == ["NOT_READ_TWICE_24_HOURS_APART"]                      # the 24 hours start again
-    desk.removal(the_list(twin), FILE.replace("2026-12-22", "2026-12-23"))
-    assert "MODEL_SAYS_SAME:70002" in desk.missing(hold)                                # and the model's SAME was not forgotten
 
 
 def test_a_hold_does_not_become_released_by_itself(desk):
@@ -154,7 +144,7 @@ def test_a_hold_does_not_become_released_by_itself(desk):
     hold = ready(desk)
     desk.release(hold)
     desk.removal(the_list(ORBITAL.but(number="70002", rows=())), FILE)
-    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002"]
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002", "SAME_NAME:70002"]
     desk.removal(GONE, FILE)
     assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == []
     desk.release(hold)
@@ -201,70 +191,43 @@ def test_the_newest_change_file_is_remembered_after_a_relisting(desk):
     assert desk.removal(GONE, day("2026-12-22"), publication="1133")["outcome"] == "REMOVED" and desk.c.entry("70001")["newest_file"] == ["2026-12-22", 1133]
 
 
-def test_a_neighbour_that_was_called_the_same_is_always_shown(desk):
+def test_every_entry_with_the_same_name_is_shown(desk):
     """Also when five nearer names have pushed it out of the five nearest."""
-    twin = ORBITAL.but(number="70002", name="ORBITA QUARZ", aka=(), papers=(), rows=())
-    desk.removal(the_list(twin), FILE)
-    assert desk.ask({"ORBITA QUARZ": SAME}, neighbours="70002")["answers"] == {"70002": "SAME"}
-    crowd = [ORBITAL.but(number=str(80000 + i), aka=(), papers=(), rows=()) for i in range(6)]
-    r = desk.removal(the_list(twin, *crowd), FILE)["neighbours"]
-    assert [n["number"] for n in r] == ["80000", "80001", "80002", "80003", "80004", "70002"]
-    hold = desk.open(1)
-    assert "MODEL_SAYS_SAME:70002" in desk.missing(hold)
-
-
-def test_ask_model(desk):
-    desk.removal(GONE, FILE)
-    numbers = [n["number"] for n in desk.c.get_fact(1)["neighbours"]]
-    for typed in ("70001", numbers[0] + ", 70001", numbers[0] + "," + numbers[0], "x", numbers[0] + ";" + numbers[1], 5, None):
-        refused(lambda: desk.ask(neighbours=typed), "type entry numbers of neighbours")
-    refused(lambda: desk.ask(number="70002"), "was not read as removed")
-    refused(lambda: desk.ask(number=70001), "was not read as removed")
-    refused(lambda: desk.ask(model="  "), "NO_MODEL")
-    refused(lambda: desk.ask(model={"no such text": SAME}), "NO_MODEL")
-    assert desk.ask(neighbours=numbers[1] + ", " + numbers[0])["answers"] == {numbers[0]: "OPEN", numbers[1]: "OPEN"}
-    refused(lambda: desk.ask(neighbours=numbers[0]), "type entry numbers")
-    assert desk.ask()["answers"] == {n: "OPEN" for n in numbers[2:]}
-    assert desk.c.totals()["by_outcome"] == {"REMOVED": 1, "MODEL_OPEN": 2}
-    same = ORBITAL.but(number="70002", rows=())
-    desk.removal(the_list(same), FILE)
-    refused(lambda: desk.ask(), "no neighbour left")                                    # code has blocked it already, so nobody is asked about it
+    crowd = [ORBITAL.but(number=str(80000 + i), name="ORBITAL QUARTZ TRADING", aka=(), papers=(), rows=()) for i in range(6)]
+    far = Party("70002", "ORBITA KVARTS")
+    r = desk.removal(the_list(far, *crowd), FILE)["neighbours"]
+    assert {n["number"]: n["blocks"] for n in r} == {n: ["SAME_NAME"] for n in ("80000", "80001", "80002", "80003", "80004", "80005", "70002")}
 
 
 def test_a_person_beside_a_company(desk):
-    """The model is never asked whether a person and a company are the same party: it once said SAME of a man and his firm (attack v16)."""
+    """A person and a company are two parties for code, also with one name and one number. The person who releases still has to compare them."""
     person = ORBITAL.but(number="70002", kind="Individual", rows=(), born=("01 Jan 1970",))
     whole = the_list(person)
     desk.removal(whole, FILE, at=D24)
     hold = desk.open(1)
     desk.removal(whole, FILE, at="2026-12-25T10:00:00Z")
     near = {n["number"]: n for n in desk.c.hold_file(hold)["neighbours"]}
-    assert near["70002"]["model"] == "OTHER_KIND" and near["70002"]["blocks"] == [] and near["70002"]["shared"] == ["Tax ID No. 7712-345678 (Norway)"]
-    assert "MODEL_NOT_ASKED:70002" not in desk.missing(hold) and len(desk.missing(hold)) == len(near) - 1 >= 5 - 1
-    refused(lambda: desk.ask(neighbours="70002"), "type entry numbers of neighbours of the same kind")
-    assert "70002" not in desk.ask()["answers"]
-    assert desk.missing(hold) == []
-    refused(lambda: desk.ask(), "no neighbour left")
+    assert near["70002"]["blocks"] == [] and near["70002"]["shared"] == ["Tax ID No. 7712-345678 (Norway)"] and near["70002"]["fits"] == ["address: Oslo, Norway"]
+    assert desk.missing(hold) == [] and len(near) >= 5
     refused(lambda: desk.release(hold, ", ".join(sorted(set(near) - {"70002"}))), "compare the payee with every neighbour")     # the person still compares it
     desk.release(hold)
     assert desk.payment() == ("RELEASED", "RELEASED")
     desk.removal(the_list(person.but(kind="Entity")), FILE)                                                                       # the Treasury corrects the kind: another record
-    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002"]
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002", "SAME_NAME:70002"]
 
 
 def test_two_people_with_one_birthday(desk):
-    """Nobody is asked about another person who was born on the same day: the models did not agree about KUZNETSOV, Andrey and KUZNETSOV, Eduard (attack v16), and took one man in two spellings for two men."""
+    """One man in two spellings: the models took him for two men (attacks v16 and v17), so code decides it."""
     gone = Party("70001", "KASTSIANOK", "Siarhei Uladzimiravich", "Individual", born=("1984", "10 Dec 1984"))
     here = lambda *born: the_list(Party("70002", "KOSTENOK", "Sergey Vladimirovich", "Individual", born=born))
     desk.removal(here("10 Dec 1984"), change_file(gone), at=D24)
     hold = desk.open(1, name="Siarhei Uladzimiravich KASTSIANOK")
     fact = desk.removal(here("10 Dec 1984"), change_file(gone), at="2026-12-25T10:00:00Z")
     assert (fact["neighbours"][0]["number"], fact["neighbours"][0]["blocks"]) == ("70002", ["SAME_BIRTH_DATE"])
-    refused(lambda: desk.ask(neighbours="70002"), "type entry numbers of neighbours of the same kind")
-    assert "70002" not in desk.ask()["answers"] and desk.missing(hold) == ["SAME_BIRTH_DATE:70002"]
+    assert desk.missing(hold) == ["SAME_BIRTH_DATE:70002"]
     refused(lambda: desk.release(hold), "SAME_BIRTH_DATE:70002")
-    fact = desk.removal(here("1984"), change_file(gone), at="2026-12-25T11:00:00Z")                                               # the Treasury prints the year alone now: the model is asked
-    assert fact["neighbours"][0]["blocks"] == [] and desk.missing(hold) == ["MODEL_NOT_ASKED:70002"]
+    fact = desk.removal(here("1984"), change_file(gone), at="2026-12-25T11:00:00Z")                                               # the Treasury prints the year alone now: only the person can see it
+    assert fact["neighbours"][0]["blocks"] == [] and fact["neighbours"][0]["fits"] == ["born: 1984", "address: Oslo, Norway"] and desk.missing(hold) == []
 
 
 def test_open_hold(desk):
@@ -288,8 +251,6 @@ def test_open_hold(desk):
     refused(lambda: desk.open(fact), "used this payment_ref before")
     gone = desk.removal(GONE, FILE)["fact_id"]
     assert desk.open(gone, "invoice 2") == 7                                            # a hold can also begin with a removal
-    asked = desk.ask()["fact_id"]
-    refused(lambda: desk.open(asked, "invoice 3"), "a hold needs")
     for who in (desk.payer, desk.other):
         refused(lambda: desk.keep(hold, who), "only the person named")
     for bad in (0, 8, True, "1"):
@@ -300,7 +261,6 @@ def test_open_hold(desk):
 def test_a_reading_from_before_the_hold_is_not_enough(desk):
     desk.removal(GONE, FILE, at=D23)
     gone = desk.removal(GONE, FILE, at=D24)["fact_id"]
-    desk.ask()
     hold = desk.open(gone)
     assert desk.missing(hold) == ["NOT_READ_SINCE_THE_HOLD"]
     desk.removal(GONE, FILE)
@@ -320,19 +280,18 @@ def test_one_hold_and_its_neighbour_do_not_touch_each_other(desk):
 def test_views(desk):
     desk.check(LISTED)
     desk.removal(GONE, FILE)
-    desk.ask()
     h = desk.c.history("70001", 0, 50)
-    assert [(x["id"], x["outcome"]) for x in h] == [(1, "LISTED_CYBER"), (2, "REMOVED"), (3, "MODEL_OPEN")] and h[1]["publication"] == "1130"
+    assert [(x["id"], x["outcome"]) for x in h] == [(1, "LISTED_CYBER"), (2, "REMOVED")] and h[1]["publication"] == "1130"
     assert [x["id"] for x in desk.c.history("70001", 1, 1)] == [2] and desk.c.history("5", 0, 50) == [] and desk.c.history("70001", -5, 2)[0]["id"] == 1
     e = desk.c.entry("70001")
-    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "newest_file": None, "changed": 0, "same": {}}
+    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["changed"]) == (1, 2, 2, 2) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "newest_file": None, "changed": 0}
     assert e["newest_file"] == ["2026-12-22", 1130]
     r = desk.c.get_rules()
-    assert "SAME_NUMBER" in r and "limits" in r
+    assert "SAME_NUMBER" in r and "limits" in r and not hasattr(desk.c, "ask_model")
 
 
 def test_no_call_reads_a_stored_text_twice(desk, monkeypatch):
-    """Studio's engine gave back a damaged text for the second reading of some long texts in one call, so ask_model failed for 8397 and 12751 on every send (24 December 2026)."""
+    """Studio's engine gave back a damaged text for the second reading of some long texts in one call, so an earlier build failed for 8397 and 12751 on every send (24 December 2026)."""
     import json
     seen, real = [], json.loads
     monkeypatch.setattr(json, "loads", lambda text, *a, **k: (seen.append(text), real(text, *a, **k))[1])
@@ -348,8 +307,8 @@ def test_no_call_reads_a_stored_text_twice(desk, monkeypatch):
     hold, n = once(lambda: desk.open(fact))
     assert n == 1
     once(lambda: desk.removal(GONE, FILE, at=D24))
-    assert once(lambda: desk.ask())[1] == 1 and once(lambda: desk.removal(GONE, FILE, at="2026-12-25T10:00:00Z"))[1] == 1
+    assert once(lambda: desk.removal(GONE, FILE, at="2026-12-25T10:00:00Z"))[1] == 1
     numbers = desk.near(hold)
-    for call, reads in ((lambda: desk.release(hold, numbers), 2), (lambda: desk.payment(), 1), (lambda: desk.c.hold_file(hold), 2), (lambda: desk.c.history("70001", 0, 50), 4), (lambda: desk.keep(hold), 1), (lambda: desk.c.get_fact(2), 1)):
+    for call, reads in ((lambda: desk.release(hold, numbers), 2), (lambda: desk.payment(), 1), (lambda: desk.c.hold_file(hold), 2), (lambda: desk.c.history("70001", 0, 50), 3), (lambda: desk.keep(hold), 1), (lambda: desk.c.get_fact(2), 1)):
         assert once(call)[1] == reads
     once(lambda: desk.removal(the_list(ORBITAL), FILE))
