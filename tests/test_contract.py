@@ -185,6 +185,16 @@ def test_change_files_and_lists_in_the_wrong_order(desk):
     refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2027")), "FUTURE_LIST")
     assert desk.c.totals()["newest_list"] == "2026-12-23" and desk.check(the_list(ORBITAL, date="12/24/2026"))["list_date"] == "2026-12-24"
     refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2026")), "OLD_LIST")
+    assert desk.c.entry("70001")["newest_file"] == ["2026-12-23", 1132]
+
+
+def test_the_newest_change_file_is_remembered_after_a_relisting(desk):
+    """Removed, listed again and removed once more on one day: the first of the two change files is still the older one."""
+    day = lambda d: FILE.replace("2026-12-22", d)
+    desk.removal(GONE.replace("12/23/2026", "12/22/2026"), day("2026-12-22"), publication="1131")
+    assert desk.check(the_list(ORBITAL, date="12/22/2026"))["outcome"] == "LISTED_CYBER" and desk.c.entry("70001")["newest_file"] == ["2026-12-22", 1131]
+    refused(lambda: desk.removal(GONE, day("2026-12-22"), publication="1130"), "change file 1131 removed this entry later")
+    assert desk.removal(GONE, day("2026-12-22"), publication="1133")["outcome"] == "REMOVED" and desk.c.entry("70001")["newest_file"] == ["2026-12-22", 1133]
 
 
 def test_a_neighbour_that_was_called_the_same_is_always_shown(desk):
@@ -274,7 +284,8 @@ def test_views(desk):
     assert [(x["id"], x["outcome"]) for x in h] == [(1, "LISTED_CYBER"), (2, "REMOVED"), (3, "MODEL_OPEN")] and h[1]["publication"] == "1130"
     assert [x["id"] for x in desk.c.history("70001", 1, 1)] == [2] and desk.c.history("5", 0, 50) == [] and desk.c.history("70001", -5, 2)[0]["id"] == 1
     e = desk.c.entry("70001")
-    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "changed": 0, "same": {}}
+    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "newest_file": None, "changed": 0, "same": {}}
+    assert e["newest_file"] == ["2026-12-22", 1130]
     r = desk.c.get_rules()
     assert "SAME_NUMBER" in r and "limits" in r
 

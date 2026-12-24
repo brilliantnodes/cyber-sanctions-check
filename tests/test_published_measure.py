@@ -29,66 +29,50 @@ def sounds(w):
     return out
 
 
-def likeness(a, b, least):
+def likeness(a, b):
     if a == b:
         return 100
     if min(len(a), len(b)) < 3:
         return 0
     dice = lambda x, y: 200 * len(bigrams(x) & bigrams(y)) // (len(bigrams(x)) + len(bigrams(y)))
     x = dice(a, b) if min(len(sounds(a)), len(sounds(b))) < 2 else (dice(a, b) + dice(sounds(a), sounds(b))) // 2
-    return x if x >= least else 0
+    return x if x >= 40 else 0
 
 
-def five(whole, names):
-    """[(entry number, score)] of the five nearest. whole: {entry number: names as printed}."""
-    listed = {n: [split(x) for x in xs] for n, xs in whole.items()}
-    having = {}
+def ranking(whole, names):
+    """[(entry number, score)] of all entries with a score above 0, the nearest first. whole: {entry number: names as printed}."""
+    listed, having = {n: [set(split(x)) for x in xs] for n, xs in whole.items()}, {}
     for n, xs in listed.items():
-        for w in {w for x in xs for w in x}:
+        for w in set().union(*xs):
             having.setdefault(w, set()).add(n)
-    top = len(listed).bit_length()
-    heavy = lambda w: (len(listed) // len(having[w])).bit_length()
-
-    def ranking(least, everything):
-        found = {}
-        for name in names:
-            w = split(name)
-            tries = [w] + [w[:i] + [w[i] + w[i + 1]] + w[i + 2:] for i in range(len(w) - 1) if w[i] + w[i + 1] in having]
-            tries += [w[:i] + [x[:k], x[k:]] + w[i + 1:] for i, x in enumerate(w) if x not in having for k in range(3, len(x) - 2) if x[:k] in having and x[k:] in having]
-            for t in tries:
-                like = {a: {b: v for b in having for v in [likeness(a, b, least)] if v} for a in set(t)}
-                weight = {a: heavy(a) if a in having else max([heavy(b) for b in like[a]], default=top) for a in like}
-                known = sorted(a for a in like if like[a])
-                first = next((a for a in known if weight[a] == max(weight[b] for b in known)), None)
-                look = {n for a in like for b in like[a] if everything or a == first or 40 * len(having[b]) < len(listed) for n in having[b]}
-                for n in look:
-                    for x in listed[n]:
-                        products = sorted(((like[a][b] * min(weight[a], heavy(b)), a, b) for a in like for b in set(x) if b in like[a]), reverse=True)
-                        total, used = 0, set()
-                        for v, a, b in products:
-                            if ("1", a) not in used and ("2", b) not in used:
-                                total, used = total + v, used | {("1", a), ("2", b)}
-                        found[n] = max(found.get(n, 0), 2 * total // (sum(weight.values()) + sum(heavy(b) for b in set(x)) + top))
-        return sorted(found.items(), key=lambda f: (-f[1], int(f[0])))
-
-    first = ranking(50, False)
-    if len(first) < 5:
-        first += [f for f in ranking(1, True) if f[0] not in dict(first)]
-    return first[:5]
+    top, heavy, best = len(listed).bit_length(), {w: (len(listed) // len(h)).bit_length() for w, h in having.items()}, {}
+    for name in names:
+        like = {a: {b: v for b in having for v in [likeness(a, b)] if v} for a in set(split(name))}
+        weight = {a: heavy[a] if a in having else max([heavy[b] for b in like[a]], default=top) for a in like}
+        for n, xs in listed.items():
+            for x in xs:
+                total, used = 0, set()
+                for v, a, b in sorted(((like[a][b] * min(weight[a], heavy[b]), a, b) for a in like for b in x if b in like[a]), reverse=True):
+                    if ("1", a) not in used and ("2", b) not in used:
+                        total, used = total + v, used | {("1", a), ("2", b)}
+                best[n] = max(best.get(n, 0), 2 * total // (sum(weight.values()) + sum(heavy[b] for b in x) + top))
+    return sorted(((n, v) for n, v in best.items() if v), key=lambda f: (-f[1], int(f[0])))
 
 
-def test_the_published_measure_gives_the_stored_five(E):
+def test_the_published_measure_gives_every_stored_score(E):
     whole = {n: E.list_record(e[2])["names"] for n, e in E.read_list(REAL)[1].items() if e[0] in E.PARTIES}
-    seen = 0
+    seen = more = 0
     for publication in ("789", "872", "884", "929", "1039", "1046", "1116", "1123"):
         for number in re.findall(r'<entity id="(\d+)" action="remove"', change(publication)):
             r = E.look_at_removal(lambda url: (200, change(publication) if "changes" in url else the_list(date="12/18/2026")), number, publication, [])
             if r["state"] == "REMOVED":
-                seen += 1
-                got = [(n["number"], n["score"]) for n in r["neighbours"]]
-                want = five(whole, r["removed"]["names"])
-                assert [g for g in got if g in want] == want and all(n["shared"] or n["blocks"] for n in r["neighbours"] if n["number"] not in dict(want)), (publication, number)
+                got, want = [(n["number"], n["score"]) for n in r["neighbours"]], ranking(whole, r["removed"]["names"])
+                extra = [g for g in got if g not in want[:5]]
+                assert want[:5] == [g for g in got if g in want[:5]] and got == sorted(got, key=lambda g: (-g[1], int(g[0]))), (publication, number)
+                assert all(g[1] == dict(want).get(g[0], 0) for g in extra) and all(n["shared"] or n["blocks"] for n in r["neighbours"] if (n["number"], n["score"]) in extra), (publication, number)
+                seen, more = seen + 1, more + len(extra)
     assert seen >= 20
-    for name in ("NUTRISHOP, S.A.", "TDPMOLDS", "SMILE WALLET LTD", "ZVEZDO CHKA", "J.P. O'Neil-Smith"):
+    for name in ("NUTRISHOP, S.A.", "TDPMOLDS", "SMILE WALLET LTD", "ZVEZDO CHKA", "J.P. O'Neil-Smith", "LTD LTD Company", "AHMED, Ahmed", "K. K. LIMITED", "3D.RU/ZD.RU", "\u041e\u041e\u041e \u0410\u041b\u042c\u0424\u0410", "LI, Yi", "\u0141ODZ S.A."):
         got = E.neighbours({"names": [name], "rows": [], "papers": [], "type": "Entity"}, [], E.read_list(REAL)[1], [])
-        assert [(n["number"], n["score"]) for n in got] == five(whole, [name]), name
+        want = ranking(whole, [name])
+        assert [(n["number"], n["score"]) for n in got] == (want[:5] if len(want) >= 5 else []), name

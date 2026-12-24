@@ -1,105 +1,95 @@
 {
 "pairs": 600,
-"among the five": 596,
-"first of the five": 562,
+"among the five": 594,
+"first of the five": 563,
 "missed": [
 [
-"7641",
-"al aqsa charitable organization",
+"11285",
+"chung mi",
 [
-"al aqsa",
+"cheng ming tuan",
+"chung ming",
+"kriangkrai tuangwitthayakun",
+"kuay sae sao tung",
+"kuei shao tuan",
+"kuei ta"
+]
+],
+[
+"34416",
+"chevtchouk stanislav",
+[
+"anatolevich shevchuk stanislav",
+"anatolyevich shevchuk stanislav",
+"shevchuk stanislav"
+]
+],
+[
+"7640",
+"al aqsa i spanm stiftelse",
+[
+"al aqsa asa khayriyya mu",
+"al aqsa asbl",
+"al aqsa assa khayriyya mu sanabil",
+"al aqsa charitable establishment",
+"al aqsa charitable for islamic society",
 "al aqsa charitable foundation",
+"al aqsa charitable foundation sanabil",
+"al aqsa charitable help noble society the to",
+"al aqsa charitable islamic society",
+"al aqsa charitable organization",
+"al aqsa establishment sinabil",
 "al aqsa ev",
+"al aqsa foreningen",
 "al aqsa foundation",
-"al aqsa international foundation",
-"al aqsa islamic charitable society",
-"al aqsa sinabil establishment",
-"al aqsa spanm i stiftelse",
+"al aqsa foundation international",
+"al aqsa nusrat sharif",
 "al aqsa spanmal stiftelse",
+"al aqsa stichting",
+"aqsa charitable est swedish",
 "aqssa society",
-"aqssa society yemen",
-"asbl",
-"charitable al aqsa establishment",
-"charitable society to help the noble al aqsa",
-"foreningen al aqsa",
-"islamic charitable society for al aqsa",
-"mu asa al aqsa al khayriyya",
-"mu assa sanabil al aqsa al khayriyya",
-"nusrat al aqsa al sharif",
-"sanabil al aqsa charitable foundation",
-"stichting al aqsa",
-"swedish charitable aqsa est"
+"aqssa society yemen"
 ]
 ],
 [
-"39645",
-"beer dhagah",
+"47748",
+"bureau design sokol",
 [
-"ali ahmed omar",
-"ali ahmed omer haji",
-"beerdhagax",
-"beerdheghax",
-"berdagax",
-"omar ahmed haji ali haji"
-]
-],
-[
-"8107",
-"al haramayn",
-[
-"al haramain foundation",
-"al haramain humanitarian foundation",
-"al haramain islamic foundation",
-"al haramain pakistan branch",
-"al haramayn foundation",
-"al haramayn humanitarian foundation",
-"al haramayn islamic foundation",
-"al haramein",
-"al haramein foundation",
-"al haramein humanitarian foundation",
-"al haramein islamic foundation",
-"alharamain",
-"alharamain foundation",
-"alharamain humanitarian foundation",
-"alharamain islamic foundation",
-"alharamayn",
-"alharamayn foundation",
-"alharamayn humanitarian foundation",
-"alharamayn islamic foundation",
-"alharamein",
-"alharamein foundation",
-"alharamein humanitarian foundation",
-"alharamein islamic foundation",
-"muassasat al haramain al khayriyya",
-"muassasat al haramayn al khayriyya",
-"muassasat al haramein al khayriyya",
-"vazir",
-"vezir"
+"after association bureau design experimental jsc m named production scientific simonov",
+"ao im mp npo okb simonova",
+"bureau design simonov",
+"bureu cokol company desich experimental joint stock",
+"okb simonov",
+"okb sokol"
 ]
 ],
 [
 "47418",
-"regionalny kredit",
+"credit regional",
 [
-"joint stock company commercial bank modulbank",
-"regional credit"
+"bank commercial company joint modulbank stock",
+"kredit regionalny"
+]
+],
+[
+"47935",
+"oao vniizarubezhgeologiya vzg",
+[
+"ao vniizarubezhgeologiia",
+"ao vniizarubezhgeologiya",
+"geologii institut issledovatelskii nauchno oao stran vserossiiskii zarubezhnykh"
 ]
 ]
 ],
 "all": [
 [
 "44623",
-"firqa al hamza",
-1
-],
-[
-"35957",
-"timtchenko ksenia",
+"al firqa hamza",
 1
 ],
 [
 "26817",
-"persian gulf petrochemical industry co",
+"gulf industries persian petrochemical",
 1
 ],
 [
@@ -109,22 +99,22 @@
 ],
 [
 "49835",
-"shanghai techinital materials co ltd",
+"co materials shanghai techinical",
 1
 ],
 [
 "41127",
-"guilin alpha rubber and plastics technology company",
+"alpha and company guilin plastics rubber technology",
 1
 ],
 [
 "15663",
-"uchibori kazuo",
+"kazuo uchibori",
 1
 ],
 [
-"30405",
-"pishro iran financial and investment company",
+"30667",
+"al amer and company development estate investment real",
 1
 ],
 [
@@ -134,37 +124,27 @@
 ],
 [
 "10122",
-"kalaye electric company",
-1
-],
-[
-"31922",
-"warnig matthias artur",
+"company electric kalaye",
 1
 ],
 [
 "22413",
-"dykiy oleksii oleksandrovych",
+"dykiy oleksandrovych oleksii",
 1
 ],
 [
 "39663",
-"al zayn muhammad ali",
-1
-],
-[
-"44080",
-"federalnoe gosudarstvennoe byudzhetnoe uchrezhdenie nauki institut fiziki tverdogo tela rossiskoi akademii nauk fgbu",
+"al muhammad zayn",
 1
 ],
 [
 "52270",
-"journey investment company",
+"company investment journey",
 1
 ],
 [
 "37476",
-"odeh ahmed sharif abdullah",
+"ahmad odeh",
 1
 ],
 [
@@ -174,87 +154,102 @@
 ],
 [
 "25459",
-"ninth ocean gmbh and co kg",
+"and co gmbh kg ninth ocean",
 1
 ],
 [
 "15573",
-"mozaffari niya reza",
+"mozaffari nia reza",
 1
 ],
 [
 "51414",
-"leung ho kai",
+"ho kai leung",
+1
+],
+[
+"37918",
+"mahdieh sanchouli",
 1
 ],
 [
 "28168",
-"nour holding sal",
+"holding nour sal",
 1
 ],
 [
 "12824",
-"adam sheikh hassaan hussein",
+"adam hassaan hussein sheikh",
 1
 ],
 [
 "44604",
-"ozean real estate gmbh co kg",
+"co estate gmbh kg ozean real",
 2
 ],
 [
+"30607",
+"matraimov raimbek",
+1
+],
+[
 "12540",
-"joumaa aiman",
+"aymen jomaa",
+1
+],
+[
+"46469",
+"awadallah bin mohammed nizar",
 1
 ],
 [
 "59185",
-"integral petro energy trading llc",
+"energy integral llc petro trading",
 1
 ],
 [
 "23205",
-"the business centre limited",
+"business centre limited the",
 1
 ],
 [
 "50184",
-"llc grk bystrinskoe",
+"bystrinskoye grk",
 1
 ],
 [
 "29046",
-"jamal eddine nathier ahmed mohammed",
+"ahmed eddine jamal mohammed nathier",
 1
 ],
 [
 "28980",
-"abass sidiki",
+"bi sidi souleymane",
 1
 ],
 [
 "58296",
-"empresa militar industrial yuri gagarin",
+"enterprise gagarin industrial military yuri",
+1
+],
+[
+"18225",
+"jok riak",
 1
 ],
 [
 "29853",
-"atlas ships management",
-1
-],
-[
-"16449",
-"al naimi a rahman",
+"atlas management ship",
 1
 ],
 [
 "11602",
-"aydar zubayin",
+"aydar zubayir",
 1
 ],
 [
 "28129",
-"business diversity ltd",
+"business diversity limited",
 1
 ],
 [
@@ -264,7 +259,12 @@
 ],
 [
 "41040",
-"kurenkov aleksandr vyacheslavovich",
+"alexander kurenkov vyacheslavovich",
+1
+],
+[
+"50420",
+"co ltd sch shenzhen technology",
 1
 ],
 [
@@ -274,32 +274,32 @@
 ],
 [
 "48666",
-"print color",
+"color print",
 1
 ],
 [
 "34991",
-"burlinova natalya valeryevna",
+"burlinova natalia valeryevna",
 1
 ],
 [
 "28034",
-"tut john top lam",
+"john lam top",
 1
 ],
 [
-"18750",
-"sberbank strahovanie ooo sk",
-2
-],
-[
 "35059",
-"umar farhad",
+"farhad umar",
 1
 ],
 [
 "46793",
-"m and s trading",
+"and hk m s trading",
+1
+],
+[
+"37723",
+"aleksey chumakov nikolaevich",
 1
 ],
 [
@@ -314,232 +314,212 @@
 ],
 [
 "37733",
-"shevchenko yuriy valeryevich",
+"shevchenko valeriyovych yuriy",
 1
 ],
 [
 "9771",
-"petkevich natallia uladzimirauna",
-1
-],
-[
-"25663",
-"nuclear research center for agriculture and medicine",
+"natalya petkevich uladzimirauna",
 1
 ],
 [
 "15910",
-"vacuum karan co",
-1
-],
-[
-"38816",
-"rogov vladimir valerevich",
+"co karan vacuum",
 1
 ],
 [
 "29844",
-"safari amirhossein",
-1
-],
-[
-"43287",
-"neva electronics joint stock company",
+"amirhossein safari",
 1
 ],
 [
 "27944",
-"apolo informatica",
+"apolo informatica sa",
 1
 ],
 [
-"58990",
-"razavi ruhollah",
+"16030",
+"and co development gas industry oil persia",
 1
 ],
 [
 "11167",
-"soraqia for media and broadcasting",
+"and broadcasting for media suraqiya",
 1
 ],
 [
 "16992",
-"delimhanov adam sultanovich",
+"adam delimhanov sultanovich",
 1
 ],
 [
 "32758",
-"oo tun tun",
-2
-],
-[
-"17041",
-"stars international co ltd",
+"htun oo u",
 1
 ],
 [
-"19792",
-"o chong kuk",
+"17041",
+"co international ltd stars",
+1
+],
+[
+"30760",
+"co iranian sirjan steel",
+1
+],
+[
+"12889",
+"al mauritani yunis",
 1
 ],
 [
 "35323",
-"shuvalova maria igorevna",
+"igorevna marija shuvalova",
 1
 ],
 [
 "30391",
-"bonyad shipping agencies co",
+"agencies bonyad co shipping",
 1
 ],
 [
-"40177",
-"fgup npp gamma",
-3
+"40787",
+"malinov nikolai simeonov",
+1
 ],
 [
 "32125",
-"lottery bg ood",
+"bg lottery ltd",
 1
 ],
 [
 "17448",
-"malofeev konstantin valerievich",
+"konstantin malofeev valeryevich",
+1
+],
+[
+"56462",
+"navira residences villas",
 1
 ],
 [
 "18620",
-"fachry muhammad",
+"febriwansah tuwah",
 1
 ],
 [
 "10892",
-"canan faouzi",
-1
-],
-[
-"42332",
-"nachar ali moussa",
+"fawzi kanan mustafa",
 1
 ],
 [
 "45213",
-"gambashidze ilya andreevich",
+"andreievitch gambachidze ilya",
 1
 ],
 [
 "29404",
-"saati ammar",
+"ammar mohammad saati",
+1
+],
+[
+"54176",
+"casino he heng",
 1
 ],
 [
 "23433",
-"shahid shushtari industries",
+"industries shahid shushtari",
 1
 ],
 [
 "36037",
-"baltic plant",
+"baltic jsc plant",
 1
 ],
 [
 "49210",
-"joint stock company alekseev central hidrofoil design bureau",
+"alekseev bureau central company design hidrofoil joint stock",
 1
 ],
 [
 "46712",
-"c i semiconductor co ltd",
+"c co i limited semiconductors",
 1
 ],
 [
 "43113",
-"224th flight unit state airlines",
-1
-],
-[
-"12890",
-"ghul hassan",
+"224th airlines flight jsc state the unit",
 1
 ],
 [
 "43234",
-"abramchenko viktoriya valeriyevna",
+"abramchenko valeriyevna viktoriya",
 1
 ],
 [
 "26939",
-"ravankar mansour",
+"mansur ravankar",
 1
 ],
 [
 "2677",
-"al zumur abood abdul latif hassan",
+"abdul aboud el hasan latif zomor",
 1
 ],
 [
 "44477",
-"perfilev vitalii viktorovitch",
-1
-],
-[
-"12605",
-"sekta epanastaton",
+"perfilev viktorovic vitalij",
 1
 ],
 [
 "46389",
-"babarikin vadim aleksandrovich",
+"aliaksandravich babarykin vadzim",
 1
 ],
 [
 "15005",
-"maulawi ahmed shah hawala",
+"ahmed hawala mullah shah",
 1
 ],
 [
 "44598",
-"rahmani mirahman",
+"merahman rahmane",
 2
 ],
 [
 "18314",
-"omelchenko aleksandr anatolyevich",
+"alexander anatolyevich omelchenko",
 1
 ],
 [
 "12891",
-"harb abass hussein",
+"abbas harb hussein",
 1
 ],
 [
-"56690",
-"wadi al kabir company",
+"18272",
+"exiar jsc",
 1
 ],
 [
-"19032",
-"ojsc krayinvestbank",
-5
+"13417",
+"abu hassan jawad",
+1
 ],
 [
 "10479",
-"rezai morteza",
+"morteza rezai",
 1
 ],
 [
 "20119",
-"gonzalez valencia noemi",
-1
-],
-[
-"35002",
-"llc kurort zolotoe koltso",
+"gonzalev noemi valencia",
 1
 ],
 [
 "12109",
-"al awlaki anwar",
+"al anwar awlaqi",
 1
 ],
 [
@@ -549,37 +529,37 @@
 ],
 [
 "36477",
-"malofeev kirill konstantinovich",
-1
-],
-[
-"47535",
-"z axis llc",
+"kirill konstantinovich malofeyev",
 1
 ],
 [
 "39689",
-"sky aviator co",
+"aviator company ltd sky",
+1
+],
+[
+"15967",
+"ahmed vaziri",
 1
 ],
 [
 "35349",
-"research and production corporation konstruktorskoye byuro mashynostroyeniya",
+"and byuro company corporation joint konstruktorskoye mashynostroyeniya production research stock",
 1
 ],
 [
 "42059",
-"christodoulos g vassiliades co llc",
+"christodoulos co g llc vassiliades",
 1
 ],
 [
-"7641",
-"al aqsa charitable organization",
-0
+"54491",
+"and co export import ltd shanxi shutong trade",
+1
 ],
 [
-"54491",
-"shanxi shutong import and export trade co ltd",
+"31194",
+"ahmad al mansur saadi",
 1
 ],
 [
@@ -589,182 +569,197 @@
 ],
 [
 "37730",
-"daniltsev yuriy viktorovich",
+"danyltsev viktorovych yuriy",
+1
+],
+[
+"50522",
+"co distribution heavy hodico off oil sal shore",
 1
 ],
 [
 "52605",
-"jiangsu kunyee environmental technologies company ltd",
+"co environment jiangsu kunyi ltd technology",
 1
 ],
 [
 "24745",
-"katranji amir hashem",
-2
+"amir hachem katrangi",
+1
+],
+[
+"27163",
+"bushra company gostar kavosh llc pishtazan",
+1
 ],
 [
 "32757",
-"oo daw thida",
+"da oo thi",
+1
+],
+[
+"58176",
+"a and development economic financial group international one",
 1
 ],
 [
 "41698",
-"hassan daqqou trading",
+"deqqou hasan trading",
+1
+],
+[
+"26934",
+"combustibles cubana de empresa importadora lubricantes y",
 1
 ],
 [
 "24607",
-"ri chong won",
-1
-],
-[
-"55050",
-"coalition des patriotes resistants congolais force de frappe",
+"jung ri won",
 1
 ],
 [
 "36883",
-"valyayev yuri konstantinovich",
+"konstantinovich valyayev yuri",
 1
 ],
 [
 "53977",
-"bazara abdulkader ali",
-1
-],
-[
-"29801",
-"assad sultan khalife",
+"abdulkader ali bazara",
 1
 ],
 [
 "38284",
-"ivashhenko konstantin vladimirovich",
+"ivaschenko konstantin volodimirovich",
 1
 ],
 [
 "26931",
-"jui zong ship management co",
+"co jui management ship zong",
 1
 ],
 [
 "37596",
-"guerrero covarrubias adrian alonso",
+"adrian alonso covarrubias guerrero",
 1
 ],
 [
 "54048",
-"vroom marine venture fze",
+"fze marine venture vroom",
 1
 ],
 [
 "29585",
-"karasavidi dmitriy",
+"dmitriy karasavidi",
 1
 ],
 [
 "32367",
-"ye theit thinzar",
+"daw theit thinzar ye",
 1
 ],
 [
 "33538",
-"office of the quartermaster general",
+"generals office quartermaster",
 1
 ],
 [
 "25458",
-"eighth ocean gmbh and co kg",
+"and co eighth gmbh kg ocean",
 1
 ],
 [
 "22556",
-"rjauzow denis",
+"denis ryauzow",
 1
 ],
 [
 "41991",
-"ak sistems",
+"ak systems",
 1
 ],
 [
 "55915",
-"kasat kunal kanaiyalal",
-1
-],
-[
-"31516",
-"myanmar economic corporation limited",
+"kanaiyalal kasat kunal",
 1
 ],
 [
 "42996",
-"timoshin andrei vladimirovich",
+"andrei timoshin vladimirovich",
+1
+],
+[
+"23553",
+"cjsc vad",
 1
 ],
 [
 "24026",
-"russian financial corporation bank jsc",
+"bank corporation financial jsc russian",
+1
+],
+[
+"50141",
+"kt systems unmanned",
 1
 ],
 [
 "57075",
-"moosavi seyed naiemai badoddin",
+"badroddin naiemaiemoosavi seyed",
 1
 ],
 [
 "37852",
-"osin pavel mikhaylovich",
+"mikhailovich osin pavel",
 1
 ],
 [
 "12600",
-"shayesteh bahram ali",
+"ali bahrami shayesteh",
 1
 ],
 [
 "23713",
-"korea samma shipping co",
+"co korea samma shipping",
 1
 ],
 [
-"35869",
-"severny press ao",
+"37488",
+"estate itqan real",
 1
 ],
 [
 "12257",
-"taeb hossein",
-1
-],
-[
-"57734",
-"qamati mahmoud",
+"hassan taeb",
 1
 ],
 [
 "27023",
-"talebi sohayl",
+"soheyl talebi",
 1
 ],
 [
 "23470",
-"salavati abul qasim",
+"abolghasem salavati",
 1
 ],
 [
 "15886",
-"kuznetsov artem",
+"artem kuznetsov",
+1
+],
+[
+"38977",
+"east med middle trade",
 1
 ],
 [
 "16864",
-"jsc kbp instrument design bureau",
+"bureau design instrument",
 1
 ],
 [
 "30229",
-"rustom saqqer",
+"rustom sakker",
 1
 ],
 [
@@ -774,22 +769,22 @@
 ],
 [
 "6905",
-"husain zain al abidin muhammad",
-1
+"abu zubaydah",
+2
 ],
 [
 "46213",
-"real estates holiday cities sa de cv",
+"and cities cv de estates holiday real sa",
 1
 ],
 [
 "11274",
-"prapatwora atchara",
+"atchara praptwora",
 1
 ],
 [
-"28691",
-"albehadili mohammed saeed othafa",
+"32751",
+"artem sikorsky",
 1
 ],
 [
@@ -799,22 +794,32 @@
 ],
 [
 "41439",
-"ivankovich valery valerevich",
+"ivankovich valerevich valery",
 1
 ],
 [
 "9354",
-"al tikriti saad sabawi ibrahim hasan",
+"al hasan ibrahim saad sabawi tikriti",
+1
+],
+[
+"30383",
+"behran co oil",
 1
 ],
 [
 "24326",
-"zolotov viktor vasiliyevich",
+"vasilyevich viktor zolotov",
 1
 ],
 [
+"11285",
+"chung mi",
+0
+],
+[
 "18530",
-"al arouri saleh",
+"al aruri muhammad salih sulayman",
 1
 ],
 [
@@ -824,98 +829,98 @@
 ],
 [
 "7871",
-"al ahmad mahmoud dhiyab",
+"ahmad al dhiyab mahmud",
+1
+],
+[
+"18284",
+"komsomolsk llc refinery rn",
 1
 ],
 [
 "46663",
-"limited liability company avisto",
-1
-],
-[
-"23466",
-"razavi morteza",
-1
-],
-[
-"30366",
-"sina energy development company",
-1
-],
-[
-"53797",
-"moghaddam reza amiri",
+"avisto company liability limited",
 1
 ],
 [
 "10568",
-"wihab wiyam",
+"wahhab wiam",
 1
 ],
 [
 "35005",
-"veb servis",
+"service veb",
+1
+],
+[
+"13105",
+"aghajani asim",
 1
 ],
 [
 "31996",
-"trakia papir 96 ood",
+"96 ood papir trakia",
 1
 ],
 [
 "50845",
-"elan luckson",
+"jeneral luckson",
+1
+],
+[
+"12295",
+"abdul hafiz makki rahman",
 1
 ],
 [
 "37062",
-"nord project",
+"nord project tc",
 1
 ],
 [
 "37678",
-"kulyhina olha ivanivna",
+"ivanivna kulyhina olha",
 1
 ],
 [
 "12179",
-"cobo ledesma juan carlos",
+"carlos cobo juan ledezma",
 1
 ],
 [
 "48675",
-"turanlu muhsin sayyadi",
+"mohsen sayyadi turanlu",
 1
 ],
 [
-"25664",
-"jaber ibn hayan",
+"8223",
+"al aqsa haramayn masjid",
+1
+],
+[
+"21405",
+"anshorut daulah jemaah",
 1
 ],
 [
 "52051",
-"akhtar and sons pvt ltd",
+"akhtar and limited private sons",
 1
 ],
 [
 "54026",
-"zargar bab aldashti abed",
+"abed aldashti bab zargar",
 1
 ],
 [
 "47616",
-"gafar zade mekhti fikret oglu",
-1
-],
-[
-"35014",
-"hoopoe sports llc",
+"fikret gafar mekhti zade",
 1
 ],
 [
 "34416",
-"shevchuk stanislav anatolevich",
-1
+"chevtchouk stanislav",
+0
 ],
 [
 "48064",
@@ -923,53 +928,48 @@
 1
 ],
 [
-"15692",
-"al zahrani ahmed abdullah saleh al khazmari",
-1
-],
-[
 "31776",
-"soe u thein",
+"soe thein",
 1
 ],
 [
 "44686",
-"soltajev mansur mussajevic",
+"mansur mussajevic soltajev",
 1
 ],
 [
 "40241",
-"nikitin andrei sergeevich",
+"andrey nikitin sergeyevich",
 1
 ],
 [
 "45066",
-"najafianpur amer",
+"amer najafianpur",
+1
+],
+[
+"47516",
+"bystrobank company joint stock",
 1
 ],
 [
 "12688",
-"saleh bachir",
-1
-],
-[
-"12330",
-"khan mohammad naushad alam",
+"bachir saleh",
 1
 ],
 [
 "53913",
-"brahimi ahmed",
+"ahmed brahimi",
 1
 ],
 [
 "42677",
-"publichnoe aktsionernoe obshchestvo tyazhpressmash",
-1
+"ojsc tyazhpressmash",
+3
 ],
 [
 "26890",
-"foz hussen",
+"foz housen",
 1
 ],
 [
@@ -979,62 +979,52 @@
 ],
 [
 "22525",
-"armar safi",
+"armar mohammad shafi",
 1
 ],
 [
 "30616",
-"dugazayev timur",
+"dugazaev timur",
 1
 ],
 [
-"11648",
-"kim jin sok",
-4
+"21244",
+"airlines cham wings",
+1
 ],
 [
 "40741",
-"musa mohammad sadegh heidari",
-1
-],
-[
-"27321",
-"haidar mohamad ali",
-2
-],
-[
-"22524",
-"atar oussama",
+"heidari mohammad mousa sadegh",
 1
 ],
 [
 "29671",
-"nazaranka yuriy henadzievich",
+"henadzievich nazaranka yuriy",
 1
 ],
 [
-"10729",
-"jalout saddaa",
+"46910",
+"ardakani ebrahimzadeh gholam reza",
 1
 ],
 [
 "10137",
-"podobed yury nikolaevich",
+"nikolaevich podobed yury",
 1
 ],
 [
 "40300",
-"maroufi hossein",
+"hossein maroufi",
 1
 ],
 [
 "34020",
-"european institute justo justice",
+"european institute justo",
 1
 ],
 [
 "33254",
-"pooria mostafa",
+"mostafa pooria",
 1
 ],
 [
@@ -1044,182 +1034,127 @@
 ],
 [
 "41096",
-"taimyrneftegaz port llc",
-1
-],
-[
-"34540",
-"west siberian commercial bank",
+"llc port taimyrneftegaz",
 1
 ],
 [
 "24535",
-"basair foad salehi",
+"basir foad salehi",
 1
 ],
 [
 "20089",
-"mahrus trading fze",
-1
-],
-[
-"18218",
-"tabaja adham hussein",
+"fze mahrous trading",
 1
 ],
 [
 "52259",
-"yurchenko vasiliy alekseevich",
+"alekseevich vasili yurchenko",
 1
 ],
 [
 "59339",
-"christoforidi lamprini",
+"christoforidi labrini",
 1
 ],
 [
 "52950",
-"bovard hamid",
+"boord hamid",
 1
 ],
 [
 "37675",
-"z r group sal holding",
-4
+"group holding sal zr",
+2
 ],
 [
 "35844",
-"muhammad surajo abu bakr",
+"abu bakr muhammad surajo",
 1
 ],
 [
 "36043",
-"cascari abdulaziz",
+"abdulaziz cascari",
 1
 ],
 [
-"32359",
-"aung thet thet",
+"23664",
+"ali kansou mohamed",
 1
-],
-[
-"47922",
-"sevmorneftegeofizika jsc",
-2
 ],
 [
 "30623",
-"al karar abu",
+"abdul al hakim khaiwani",
 1
 ],
 [
 "43096",
-"joint stock company polimetall",
+"company joint polymetal stock",
 1
 ],
 [
 "44483",
-"nihadh ali",
+"ali nihadh",
 1
 ],
 [
-"57109",
-"sudanese muslim brotherhood",
+"36039",
+"andrei lavrishchev vasilyevich",
 1
 ],
 [
 "31137",
-"dway aung lin",
-2
-],
-[
-"23844",
-"isis in the philippines",
+"aung dwe lin",
 1
 ],
 [
 "53076",
-"mira serda aleksandr khoseluisovich",
-1
-],
-[
-"20998",
-"lueth michael makwei",
+"aleksandr khoseluisovich mira serda",
 1
 ],
 [
 "37872",
-"zavyalov igor nikolayevich",
+"igor nikolayevich zavyalov",
 1
 ],
 [
 "52218",
-"joint stock company novy lizing",
+"company joint leasing novy stock",
 1
 ],
 [
 "47756",
-"troshev andrei nikolaevich",
-1
-],
-[
-"53198",
-"khafaja jamil mohamad",
-1
-],
-[
-"49959",
-"pt electronics",
-1
-],
-[
-"36069",
-"khabarovsk shipbuilding plant",
-1
-],
-[
-"48690",
-"otradnenskaya p c factory llc",
+"andrej nikolaevich troshev",
 1
 ],
 [
 "46055",
-"serko alexey mikhaylovich",
+"aleksey mikhaylovich serko",
 1
 ],
 [
 "21392",
-"hayaatullah haji",
-1
-],
-[
-"9763",
-"sanam industries group",
-1
-],
-[
-"10742",
-"harkatul jihad al islam",
+"haji hiyatullah",
 2
 ],
 [
+"9763",
+"group industries sanam",
+1
+],
+[
 "53139",
-"marine solution pvt ltd",
+"limited marine private solution",
 1
 ],
 [
 "10689",
-"sayed hafiz mohammad",
-1
-],
-[
-"45675",
-"hamza abdelbasit",
-4
+"hafez mohammad sayeed",
+2
 ],
 [
 "45020",
-"goudarzi mohammad moazzami",
+"goudarzi moazzami mohammad",
 1
 ],
 [
@@ -1228,58 +1163,53 @@
 1
 ],
 [
-"31195",
-"al hamzi ahmed ali",
-1
-],
-[
 "51363",
-"inaya ship management pvt ltd",
+"inaya limited management private ship",
 1
 ],
 [
 "52713",
-"prikhodko andrei valeryevich",
+"andrei prikhodko valeryevich",
+1
+],
+[
+"53033",
+"behrouz parsa",
 1
 ],
 [
 "11725",
-"beltran leyva alfredo",
-1
-],
-[
-"34984",
-"maath abdullah dael import and export",
+"alfredo beltran leyva",
 1
 ],
 [
 "55020",
-"sajjadi seyyed mahmoud reza",
+"mahmud reza sajjadi sayyed",
 1
 ],
 [
 "36831",
-"mikhailov sergei petrovich",
+"mikhailov patrovich sergey",
 1
 ],
 [
 "12797",
-"rabi fazal",
+"fazal rabi",
 1
 ],
 [
 "40299",
-"moin moslem",
+"moein moslem",
 1
 ],
 [
 "30168",
-"karim shakeel",
+"kareem shakeel",
 1
 ],
 [
 "40601",
-"asiabani korosh",
+"asiabani kourosh",
 1
 ],
 [
@@ -1289,107 +1219,112 @@
 ],
 [
 "23627",
-"haniyah ismail",
-1
-],
-[
-"48255",
-"mirzoyev maxamadyusuf",
+"haniyah ismael",
 1
 ],
 [
 "18988",
-"khouri mudalal",
+"khoury mudallal",
 1
 ],
 [
 "49206",
-"shenzhen huasheng industry co ltd",
-1
-],
-[
-"24431",
-"contreras de cabello marleny",
+"co huasheng industrial ltd shenzhen",
 1
 ],
 [
 "53884",
-"guangsha zhoushan energy group co ltd",
+"co energy group guangsha ltd zhoushan",
 1
+],
+[
+"17258",
+"almaz antey msdb",
+2
 ],
 [
 "43229",
-"sadykov rinat nailevich",
+"nailevich rinat sadykov",
 1
 ],
 [
-"23048",
-"kanna radwan",
+"12864",
+"daghmash jumah muhammad mumtaz",
+1
+],
+[
+"31791",
+"akkar izzat yusif",
 1
 ],
 [
 "11800",
-"loya plancarte dionisio",
+"dionicio loya plancarte",
 1
 ],
 [
-"16021",
-"iran and shargh leasing company",
-2
+"27286",
+"company hamrahan pishro tejarat trading",
+1
+],
+[
+"49161",
+"company gas industry insurance sogaz",
+1
 ],
 [
 "20359",
-"abrini mohammad",
-1
-],
-[
-"15008",
-"ullah haji khair",
+"abrini mohamed",
 1
 ],
 [
 "10762",
-"belarusian oil trading house republican subsidiary unitary enterprise",
+"belarusian house oil trading",
 1
 ],
 [
 "34438",
-"alamah jihad salim",
+"alame jihad salem",
 1
 ],
 [
-"50163",
-"institut gipronikel ooo",
+"34119",
+"erkin tuniyaz",
+1
+],
+[
+"36082",
+"anonim arasi bylan gayrimenkul sirketi ticaret uluslar ve",
 1
 ],
 [
 "34677",
-"sergievo posad lend llc",
-1
-],
-[
-"7916",
-"charitable committee for supporting palestine",
+"lend posad sergievo",
 1
 ],
 [
 "55551",
-"salimi amir hosein",
+"amir hosein salimi",
 1
 ],
 [
 "44928",
-"moghaddam hamidreza",
+"far hamidreza moghadam",
 1
 ],
 [
 "27533",
-"silver bridge shipping co hkg",
+"bridge co limited shipping silver",
 1
 ],
 [
 "28363",
-"shandong qiwangwa petrochemical co ltd",
+"co ltd petrochemical qiwangwa shandong",
+1
+],
+[
+"47290",
+"alekseev sergei",
 1
 ],
 [
@@ -1399,307 +1334,302 @@
 ],
 [
 "47578",
-"advance banking solutions dmcc",
+"advance banking dmcc solution trading",
 1
+],
+[
+"47351",
+"al and bank development for investment rowad",
+1
+],
+[
+"39039",
+"engine manufacturing plant turbine",
+1
+],
+[
+"34641",
+"company insurance liability life limited sberbank",
+2
 ],
 [
 "41012",
-"matytsin oleg vasilyevich",
-1
-],
-[
-"12872",
-"selassie teame abraham",
-1
-],
-[
-"22507",
-"closed joint stock company commercial bank industrial savings bank",
+"matytsin oleg vasilevich",
 1
 ],
 [
 "48317",
-"melody shipmanagement private limited",
+"ltd melody pvt shipmanagement",
 1
 ],
 [
 "27589",
-"lou trading and investment company ltd",
+"and company investment limited lou trading",
 1
 ],
 [
 "51996",
-"shandong united energy pipeline transmission co ltd",
+"co energy ltd pipeline shandong transportation united",
 1
 ],
 [
 "41677",
-"abu zureiq imad",
+"abu imad zureiq",
+1
+],
+[
+"52136",
+"azia gazprom llc neft",
 1
 ],
 [
 "18553",
-"eko development investment food company",
+"and company development eko investment",
 1
 ],
 [
 "32753",
-"vasiliev kirill",
+"kirill vasilyev",
 1
 ],
 [
 "38676",
-"barza style and mode co limited",
-1
-],
-[
-"18429",
-"younous omar",
+"barza co limited mode style",
 1
 ],
 [
 "58558",
-"al tameemi abbas jawad kadhim",
+"abbas al jawad kadhim tameemi",
+1
+],
+[
+"17037",
+"ali zoeiter",
 1
 ],
 [
 "48433",
-"joint stock company duks",
-1
-],
-[
-"35816",
-"66th light infantry division",
+"company duks joint stock",
 1
 ],
 [
 "46274",
-"sharifi zindashti naji",
+"naji sharifi zindashti",
 1
 ],
 [
 "50632",
-"shchetinin alexey",
+"alex schetinin",
 1
 ],
 [
 "33292",
-"al shair ali",
+"al ali shaer",
 1
 ],
 [
 "29387",
-"rahimian pezhman",
+"pejman rahimian",
 1
 ],
 [
 "50499",
-"oceanen environmental sci tech",
-1
-],
-[
-"42193",
-"mossalem ali said",
-1
-],
-[
-"15991",
-"hejazi ali asghar",
+"environmental oceanen sci shanghai tech",
 1
 ],
 [
 "51027",
-"sinerji endustriyel ekipman ve insaat malzemeleri dis ticaret limited sirketi",
+"dis ekipman endustriyel insaat limited malzemeleri sinerji sirketi ticaret ve",
 1
 ],
 [
 "7825",
-"united wa state party",
+"army state united wa",
 1
 ],
 [
 "35763",
-"pyanov dmitrii vasilyevich",
+"dmitrii pyanov vasilevich",
 1
 ],
 [
 "13143",
-"gharzolhasaneh mehr iran bank",
+"bank e gharzolhasaneh iran mehr",
 1
 ],
 [
 "10629",
-"ruiz zavala aleida",
-1
-],
-[
-"16886",
-"jsc united shipbuilding corporation",
+"aleyda ruiz zavala",
 1
 ],
 [
 "37877",
-"najee technology hooshmand fater llc",
+"fater hooshmand llc najee technology",
 1
 ],
 [
 "10409",
-"al kird ahmad",
+"ahmed al hard kurd",
 1
 ],
 [
-"18322",
-"sevastopol sea trade port",
-1
+"37663",
+"bureau design instrument making ramenskoye",
+2
 ],
 [
 "9353",
-"al tikriti bashar sabawi ibrahim hasan",
+"al bashar hasan ibrahim sabawi tikriti",
 1
 ],
 [
 "54710",
-"v and v astillero sa de cv",
-1
-],
-[
-"18633",
-"cherif peter",
+"and astillero cv de sa v",
 1
 ],
 [
 "24682",
-"heang hing bun",
+"bun heang him",
 1
 ],
 [
 "43317",
-"ooo logistika doveriia",
+"doveriya logistika ooo",
 1
 ],
 [
 "18737",
-"vtb registrar cjsc",
+"company joint registrar stock vtb",
 1
 ],
 [
 "8159",
-"marquez ivan",
+"ivan marques",
+1
+],
+[
+"39183",
+"and center elins jsc scientific technical",
 1
 ],
 [
 "47679",
-"pogiblov georgii semenovich",
+"georgii pogiblov semenovich",
 1
 ],
 [
 "59177",
-"butt omer farooq",
+"butt farooq omer",
+1
+],
+[
+"50240",
+"building bureau chemical design for machine",
 1
 ],
 [
 "16678",
-"chaly aleksey mikhailovich",
+"aleksiy chalyi",
 1
 ],
 [
 "22414",
-"nikitina iryna petrivna",
-1
-],
-[
-"22609",
-"ri hong il",
+"irina nikitina petrovna",
 1
 ],
 [
 "27594",
-"alcardinal petroleum co ltd",
+"alcardinal co ltd petroleum",
 1
 ],
 [
 "34638",
-"sberbank faktoring",
+"faktoring sberbank",
 2
 ],
 [
+"7640",
+"al aqsa i spanm stiftelse",
+0
+],
+[
 "25177",
-"joint stock company sanatorium ay petri",
+"ai company joint petri sanatorium stock",
 1
 ],
 [
 "22603",
-"dandong zhicheng metallic material co ltd",
+"co dandong ltd materials metal zhicheng",
 1
 ],
 [
 "34486",
-"landmetics sal off shore",
+"landmetics off sal shore",
 1
 ],
 [
 "15543",
-"press supervisory board",
+"board press supervisory",
 1
 ],
 [
-"39645",
-"beer dhagah",
-0
-],
-[
-"48651",
-"abutalebi ali asghar",
+"55293",
+"al ibrahim mohsen suwaidi",
 1
 ],
 [
 "42874",
-"razorenov aleksandr gennadievich",
+"alexander gennadiyevich razorenov",
 1
 ],
 [
 "39896",
-"norouzi ahmad",
+"ahmad noroozi",
 1
 ],
 [
 "7331",
-"lashkar e jhangvi al almi",
+"al almi e jhangvi lashkar",
+1
+],
+[
+"44658",
+"kin phyu win",
 1
 ],
 [
 "12607",
-"gadhafi khamis",
+"al gaddafi khamis",
 1
 ],
 [
 "12945",
-"araghi abdollah",
+"abdullah araqi",
 1
 ],
 [
 "42396",
-"khawaja mohamad",
+"khawajah muhammad",
 1
 ],
 [
 "26941",
-"pakpur mohammad",
+"mohammad pakpur",
 1
 ],
 [
 "37873",
-"vybornykh maxim vladimirovich",
+"maksim vladimirovich vybornykh",
 1
 ],
 [
 "37808",
-"todorova anna yurievna",
+"hanna todorova yuriyivna",
 1
 ],
 [
 "9537",
-"pitchayos vinai",
+"pichayos vinai",
 1
 ],
 [
@@ -1709,13 +1639,18 @@
 ],
 [
 "25843",
-"worldfast international ltd",
+"international limited worldfast",
 1
 ],
 [
 "16832",
-"oao stroytransgaz",
+"ojsc stroytransgaz",
 4
+],
+[
+"19790",
+"bureau correctional management ministry of peoples security",
+1
 ],
 [
 "40018",
@@ -1724,12 +1659,12 @@
 ],
 [
 "46819",
-"zadna international for investment",
+"international investments zadna",
 1
 ],
 [
 "30375",
-"peyvand tejarat atiyeh iranian company",
+"atiyeh company iranian peyvand tejarat",
 1
 ],
 [
@@ -1744,62 +1679,42 @@
 ],
 [
 "8594",
-"sulaiman mohammed ibrahim",
+"ibrahim mohamed suleiman",
 1
 ],
 [
 "25837",
-"moment investment limited",
-1
-],
-[
-"9596",
-"abdrabba ghoma",
-1
-],
-[
-"11737",
-"abdullahi abshir",
+"investment ltd moment",
 1
 ],
 [
 "49672",
-"najibi seyyed mohammad masnaei",
+"masnaei mohammad najibi seyyed",
 1
 ],
 [
 "33536",
-"myanmar war veteran organization",
+"myanmar organization veterans war",
 1
 ],
 [
-"35356",
-"jsc avangard",
-3
+"34337",
+"aktsionernoe fonda investitsi kompaniya obshchestvo pryamykh rossiskogo upravlyayushchaya",
+1
 ],
 [
 "48705",
-"labin victor guennadievitch",
+"guennadievitch labin victor",
 1
 ],
 [
 "11749",
-"jaysh rajal al tariqah al naqshbandia",
+"army naqshbandi",
 1
-],
-[
-"42016",
-"midas ressources",
-1
-],
-[
-"9550",
-"hatkaew company ltd",
-2
 ],
 [
 "45850",
-"khaled gulsah",
+"gulshah khaled",
 1
 ],
 [
@@ -1809,107 +1724,112 @@
 ],
 [
 "33986",
-"pp babudovac bi",
+"babudovac pp",
 1
 ],
 [
 "16958",
-"pushylin denis",
-1
-],
-[
-"29462",
-"ibrahim yasar",
-1
-],
-[
-"35334",
-"public joint stock company odk kuznetsov",
+"denis pushylin",
 1
 ],
 [
 "41480",
-"ostrowsky alexander",
+"alexander ostrowsky",
 1
 ],
 [
 "45722",
-"homsi hosein",
+"hemsi hosein",
 1
 ],
 [
 "54614",
-"moon imp and exp co limited",
+"co exp imp limited moon",
 1
 ],
 [
 "36368",
-"markov ilya anatolyevich",
+"anatolyevich ilya markov",
 1
 ],
 [
 "17427",
-"mozhovy oleksiy",
+"mozgovy oleksiy",
 1
 ],
 [
 "51289",
-"superwave group llc",
+"group superwave",
 1
 ],
 [
 "42983",
-"buechel pascal dominik",
+"buechel dominik pascal",
+1
+],
+[
+"40217",
+"ahmed ali naji",
+1
+],
+[
+"18447",
+"mibrak yazid",
 1
 ],
 [
 "26581",
-"kimiya pakhsh shargh co ltd",
+"kimia pakhsh shargh",
 1
 ],
 [
 "24183",
-"rotenberg igor arkadiyevich",
-1
-],
-[
-"49943",
-"skb piranha",
+"arkadiiovych ihor rotenberg",
 1
 ],
 [
 "28925",
-"rahmani fazli abd al reza",
+"abdol fazli rahmani reza",
+1
+],
+[
+"55009",
+"arian company dotis qeshm software",
+1
+],
+[
+"17177",
+"berezin fyodor",
 1
 ],
 [
 "41072",
-"osipov aleksander mikhailovich",
+"alexander mikhaylovich osipov",
 1
 ],
 [
 "40758",
-"simorgh petrochemical company",
+"company petrochemical simorgh",
 1
 ],
 [
 "50731",
-"federal state budgetary institution russian academy of rocket and artillery sciences",
+"academy and artillery budgetary federal institution missile of russian sciences state",
+1
+],
+[
+"39636",
+"cabdiraxman cumar maxamed",
 1
 ],
 [
 "9338",
-"arriola marquez miguel angel",
+"angel arriola marquez miguel",
 1
 ],
 [
 "35075",
-"ostozhenka 19 ooo",
-1
-],
-[
-"49150",
-"mohameds enterprise",
+"19 ooo ostozhenka",
 1
 ],
 [
@@ -1923,158 +1843,193 @@
 1
 ],
 [
-"58284",
-"kayvanpour siavash",
+"19428",
+"ali haji khatibu",
 1
 ],
 [
 "39202",
-"trofimov andrei yurievich",
+"andrei trofimov yurievich",
 1
 ],
 [
 "35968",
-"braverman anatoli aleksandrovich",
+"alexandrovich anatoly braverman",
 1
 ],
 [
 "48986",
-"gazaryan rafael anatolevich",
+"anatolievich gazaryan rafael",
 1
 ],
 [
 "16676",
-"fursenko andrei",
+"andrei fursenko",
+1
+],
+[
+"44038",
+"arsenal mz pao",
 1
 ],
 [
 "55760",
-"qingdao union credit international shipping agency co ltd",
-3
+"agency co hexin international ltd qingdao shipping united",
+1
+],
+[
+"26539",
+"asadollah seifi",
+1
+],
+[
+"7324",
+"combatant group islamic moroccan",
+1
+],
+[
+"34752",
+"and bank belarussian company development joint of reconstruction stock",
+1
+],
+[
+"16475",
+"al ansar shariah",
+4
+],
+[
+"30610",
+"after akhmat fund haji hero kadyrov named of public regional russia",
+1
 ],
 [
 "51362",
-"lufindo holding ltd",
+"holding limited lufindo",
 1
 ],
 [
 "40479",
-"aung htun",
-1
+"aung tun",
+2
 ],
 [
 "49101",
-"mining industries sarlu",
+"industries mining sarlu",
+1
+],
+[
+"11375",
+"javed nasar",
 1
 ],
 [
 "11937",
-"galarza coronado antonio",
+"antonio coronado galarza",
 1
 ],
 [
-"9451",
-"saleh dr abdul latif",
+"11884",
+"ahmad al alissawi dulaymi khalaf shabib",
 1
 ],
 [
 "29840",
-"sedaghat mostafa",
+"mostafa sedaghati",
 1
 ],
 [
 "40248",
-"bocharov andrey ivanovich",
+"andrey bocharov ivanovich",
+1
+],
+[
+"35747",
+"a alexander mikheev",
 1
 ],
 [
 "45698",
-"ao baltiiskaya promyshlennaya kompaniya",
+"ao baltiiskaya kompaniya promyshlennaya",
 1
 ],
 [
 "35240",
-"chuychenko konstantin anatolyevich",
+"anatolyevich chuichenko konstantin",
 1
 ],
 [
 "45748",
-"golovtchenko andrei",
+"andrei golovtchenko",
+1
+],
+[
+"58222",
+"co freight international ltd shanghai wings",
 1
 ],
 [
 "38641",
-"sinno electronics co limited",
+"co electronic ltd sinno",
 1
 ],
 [
-"17765",
-"rashid baloch abdul",
-1
-],
-[
-"18027",
-"seaport of kerch",
+"17188",
+"aleksandr khryakov vitaliyovych",
 1
 ],
 [
 "50277",
-"aksonov ihor borysovych",
+"aksonov borysovych ihor",
 1
 ],
 [
-"45650",
-"wejjang joseph monytuil",
-1
-],
-[
-"36356",
-"mijalkov sasa",
-1
-],
-[
-"12592",
-"mohamed kol mohammed noor",
-1
-],
-[
-"28044",
-"mds import export co ltd",
+"17269",
+"ahmar hilal indonesia society",
 1
 ],
 [
 "19950",
-"tariq afridi group",
+"geedar group tariq",
 1
 ],
 [
 "36826",
-"mayorov aleksey petrovich",
+"aleksey mayorov petrovich",
 1
 ],
 [
 "37499",
-"mordashov alexey aleksandrovich",
+"alexandrovits alexey mordaschov",
+1
+],
+[
+"18744",
+"finance llc sberbank",
 1
 ],
 [
 "16680",
-"kovalchuk yuriy valentynovych",
+"kovalchuk valentinovich yuri",
+1
+],
+[
+"41061",
+"alexey russkikh yuryevich",
 1
 ],
 [
 "16673",
-"rizhkov nikolay ivanovich",
+"ivanovich nikolay rizhkov",
 1
 ],
 [
 "29071",
-"al dabas rania raslan",
+"dabbas rania raslan",
 1
 ],
 [
 "54839",
-"milavous group ltd",
+"group ltd milavous",
 1
 ],
 [
@@ -2084,108 +2039,103 @@
 ],
 [
 "29782",
-"daras ali",
+"ali darassa mahamant",
 1
 ],
 [
 "27157",
-"asr e sanat eshragh",
+"asr company e engineering eshragh ltd sanat",
 1
 ],
 [
 "42217",
-"g s diamond fze",
+"diamond fze g s",
 1
 ],
 [
 "28701",
-"bakhtiari mashallah",
+"bakhtiari mashaallah",
 1
 ],
 [
 "42576",
-"sayyedoshohada ahmad khadem",
+"ahmad khadem seyedoshohada",
 1
 ],
 [
 "7859",
-"al tikriti hamid raja shalah hassum",
+"al hamid raja shalah tikriti",
 1
+],
+[
+"32732",
+"energo oil szao",
+2
 ],
 [
 "57462",
-"ruiz villagomez jose refugio",
+"jose refugio ruiz villagomez",
 1
 ],
 [
-"19276",
-"spectrum investment group holding",
+"45015",
+"abbasali mohammadian mousaabadi",
 1
 ],
 [
-"37697",
-"public joint stock company research and production corporation istok named after ai shokin",
+"28295",
+"co ghadir iranian iron steel",
+1
+],
+[
+"54588",
+"ahmad ali kresht",
+1
+],
+[
+"20841",
+"abd al muhammad rabbuh salih umgy",
 1
 ],
 [
 "13156",
-"ministry of defense logistics export",
+"defense export legion ministry of",
 1
 ],
 [
 "55897",
-"hengyang petrochemical logistics co limited",
-1
-],
-[
-"17673",
-"gonzalez valencia abigael",
+"co hengyang limited logistics petrochemical",
 1
 ],
 [
 "25432",
-"islamic republic of iran shipping lines investment",
+"company investment iran islamic lines of republic shipping",
 1
 ],
 [
-"24472",
-"bordbarsheramin javad",
-1
-],
-[
-"26567",
-"pulse niru co",
+"42306",
+"bachir kalif moussa",
 1
 ],
 [
 "35132",
-"sinelin mihail anatolevich",
+"anatolevich mihail sinelin",
 1
 ],
 [
 "29118",
-"shen yang jing cheng machinery impandexp co limited",
-1
-],
-[
-"31674",
-"karpiankou mikalai",
+"cheng co exp imp jing limited machinery shen yang",
 1
 ],
 [
 "45744",
-"bosphorus gate dis ticaret limsted sirketi",
+"bosphorus dis gate limited sirketi ticaret",
 1
 ],
 [
 "56894",
-"valizadeh sharak ghorban mohammad",
+"ghorban mohammad valizadeh",
 1
-],
-[
-"6912",
-"maymar trust",
-2
 ],
 [
 "17083",
@@ -2193,23 +2143,18 @@
 1
 ],
 [
-"17151",
-"abd al basir haji",
-2
-],
-[
 "46623",
-"closed joint stock company promteh servis",
+"company joint promtech service stock",
 2
 ],
 [
 "43243",
-"kesaev igor albertovich",
+"albertovich igor kesayev",
 1
 ],
 [
 "32796",
-"dhere ali",
+"ali mohammed rage",
 1
 ],
 [
@@ -2219,547 +2164,587 @@
 ],
 [
 "41236",
-"chaharmahali ali",
+"ali chaharmahali",
 1
 ],
 [
 "31933",
-"htet u hein",
+"hein htet",
 1
 ],
 [
 "57533",
-"al bhadli moustafa hachem lazem",
+"al bahadli hashim lazem mustafa",
 1
 ],
 [
 "32060",
-"zhelyazkov ilko dmitrov",
+"dimitrov ilko zhelyazkov",
 1
 ],
 [
-"26568",
-"attaran mohammad mahdi daemi",
+"11305",
+"electronic hong industries limited pang",
 1
 ],
 [
 "17763",
-"lyahin roman",
+"lyagin roman",
 1
 ],
 [
 "15770",
-"ju kyu chang",
-1
+"chang chu kyu",
+2
 ],
 [
 "16949",
-"kozyura oleg grigoryevich",
+"grigorievich kozyura oleg",
 1
 ],
 [
 "51395",
-"carrillo sapien ildelfonso",
+"carrillo ildelfonso sapien",
 1
 ],
 [
 "46468",
-"barakah ali",
+"ali barakah",
 1
 ],
 [
 "40213",
-"fujian nanan import and export corporation",
+"and corporation export fujian import nanan",
+1
+],
+[
+"16226",
+"kawtharani mohammad",
 1
 ],
 [
 "8272",
-"loubiri habib ben ahmed",
+"ahmed al ben habib loubiri",
 1
 ],
 [
 "52607",
-"shenzhen unison bio tech co ltd",
+"bio co ltd shenzhen tech unison",
 1
 ],
 [
 "28051",
-"try pheap travel and tours co ltd",
+"co ltd pheap tours travel try",
 1
 ],
 [
 "32027",
-"lottery distributions ltd",
+"distributions lottery ood",
 1
 ],
 [
 "6707",
-"caro quintero rafael",
+"caro quintero raphael",
 1
 ],
 [
 "42315",
-"red sea maritimes surveyors sarl",
+"and red sea transit transport",
 1
 ],
 [
 "13097",
-"bashir rosyid ridho",
+"baasyir ridho rosyid",
+1
+],
+[
+"34140",
+"khodadadi soghra taghanake",
 1
 ],
 [
 "40932",
-"melikal for medical medicine trading co limited",
+"and co for limited medical medicine melikal trading",
 1
 ],
 [
 "51823",
-"salina ship management pvt ltd",
-1
-],
-[
-"29899",
-"sytyi dmitry",
+"limited management private salina ship",
 1
 ],
 [
 "54207",
-"sarmadi roudabeh",
+"roudabeh sarmadi",
 1
 ],
 [
 "29850",
-"taher khader ali",
+"ali khider taher",
 1
 ],
 [
 "34666",
-"tayza htoo htet",
-1
+"htet htoo tayza",
+2
 ],
 [
 "48331",
-"braim dmitry vladimirovich",
-1
-],
-[
-"20441",
-"jamous hussam",
+"braim dzmitryri uladzimiravich",
 1
 ],
 [
 "12976",
-"junior international sa",
+"international junior sa",
 1
 ],
 [
+"18784",
+"bank commercial company joint novikombank stock",
+1
+],
+[
+"47748",
+"bureau design sokol",
+0
+],
+[
 "53824",
-"asatryan gaik",
+"asatryan gayk",
 1
 ],
 [
 "10891",
-"nasr al din ghazi",
+"ghazi nassereddine",
 1
 ],
 [
 "47967",
-"limited liability company gs investments",
+"company hs investments liability limited",
 4
 ],
 [
 "46714",
-"autonomous noncommercial organization center for tests and certification promtechnocert",
+"and autonomous center certification nonprofit organization promtechnocert testing",
 1
 ],
 [
 "40264",
-"alikhanov anton andreevich",
+"alikhanov andreevich anton",
 1
 ],
 [
 "11932",
-"larmendez pitalua omar",
+"lormendez omar patalua",
+1
+],
+[
+"51706",
+"akibank bank commercial joint mortgage stock",
+1
+],
+[
+"10616",
+"arturo cazarez meza",
+1
+],
+[
+"42205",
+"ali asayran raaouf",
 1
 ],
 [
 "15949",
-"bujar farhad",
+"boujar farhad",
 1
 ],
 [
 "7935",
-"bin zukepli marzuki",
+"marzuki zulkifli",
 1
 ],
 [
 "54764",
-"korea sobaeksu united co",
+"corp sobaeku united",
+1
+],
+[
+"18709",
+"cjsc leasing sberbank",
 1
 ],
 [
 "54743",
-"ya tai international holding group company limited",
+"company group holding international limited tai ya",
 2
 ],
 [
 "51242",
-"limited liability company berg engineering",
+"berg company inzhiniring liability limited",
 1
 ],
 [
 "47584",
-"fawaris limited liability company",
+"company favaris liability limited",
 1
 ],
 [
 "27531",
-"always smooth limited",
+"always ltd smooth",
 1
 ],
 [
 "48807",
-"mornsun guangzhou science technology co ltd",
-1
-],
-[
-"47088",
-"al rawda exchange and money transfers company",
+"co guangzhou ltd mornsun science technology",
 1
 ],
 [
 "36781",
-"epifanova olga nikolayevna",
+"epifanova nikolayevna olga",
 1
 ],
 [
 "21643",
-"luqman abu",
-3
+"farid saal",
+4
+],
+[
+"12667",
+"aspiazu de garikoitz miguel urbina",
+1
 ],
 [
 "42066",
-"vassiliadou anna maria",
+"anna maria vassiliades",
 1
 ],
 [
 "48256",
-"ismailov olimxon",
+"ismailov olimkhon",
 1
 ],
 [
 "50144",
-"rodriguez malaquias",
+"gil malaquias rodriguez",
 1
 ],
 [
 "16023",
-"rafsanjan cement company",
+"cement company rafsanjan zarin",
 1
 ],
 [
 "6931",
-"taher abdul rahman s",
+"abdul rahman said yasin",
+1
+],
+[
+"23552",
+"lengiproneftekhim ooo",
 1
 ],
 [
 "56032",
-"aung saw sang",
+"aung sang saw",
 1
 ],
 [
 "22523",
-"al binali mohammed isa",
+"al binali isa mohamed",
 1
 ],
 [
 "11181",
-"iran communications industries group",
+"communication industries iran",
 1
 ],
 [
-"17368",
-"al houthi abdul khaliq badreddin",
+"36389",
+"alekseyev mikhail yurievich",
 1
 ],
 [
 "25472",
-"mosakhkhar e darya shipping",
+"darya e mosakhkhar shipping",
 1
 ],
 [
 "48089",
-"celulandia taller store slrc",
+"celulandia slrc",
 1
 ],
 [
-"18222",
-"car care center ccc",
-1
+"18741",
+"aukcion company liability limited",
+2
 ],
 [
 "26550",
-"hajjlu jalal emami ghareh",
+"emami ghareh hajlou jalal",
 1
 ],
 [
 "38836",
-"astanin eddie vladimirovich",
+"astanin eddi vladimirovich",
 1
 ],
 [
 "15961",
-"jashnsaz seyfollah",
+"jashn saz seifollah",
 1
 ],
 [
 "10725",
-"makhlouf rami bin mohammed",
+"bin makhlouf mohammed rami",
 1
 ],
 [
 "11270",
-"khine u oo oo",
+"khine oo",
+1
+],
+[
+"16085",
+"bank credit taedong",
 1
 ],
 [
 "39280",
-"tibalaji petrochem pvt ltd",
+"limited petrochem private tibalaji",
 1
 ],
 [
 "54270",
-"kuhi fatemeh sarlak",
+"fatemeh kuhi sarlak",
 1
 ],
 [
 "44972",
-"kochkin aleksander viktorovich",
+"aleksander kochkin viktorovich",
 1
 ],
 [
 "57202",
-"kep hydropower svtk msrc co ltd",
+"and co hydropower kep ltd msrc svtk",
 1
 ],
 [
 "39298",
-"afgooye hassan",
+"afgoye hassan",
 1
 ],
 [
 "44780",
-"pourjamshidian ali akbar",
+"aliakbar pourjamshidian",
 1
 ],
 [
-"23924",
-"ali shaykh ahmad iman",
+"46889",
+"dastjani farahani majid",
 1
 ],
 [
 "51959",
-"rebrov ilya vasilyevich",
-1
-],
-[
-"25000",
-"sia falcon international group",
+"ilya rebrov vasilyevich",
 1
 ],
 [
 "41108",
-"bezdudniy yuriy vasilevich",
+"bezdudny vasilevich yury",
 1
 ],
 [
-"38437",
-"hajihosseini mojtaba",
-2
+"40186",
+"company military private redut",
+1
 ],
 [
 "58142",
-"namazi behrouz",
+"behruz namazi",
 1
 ],
 [
 "47128",
-"herzallah company for money",
-1
+"co exchange herzalla",
+3
 ],
 [
 "39363",
-"chernyshenko dmitriy nikolaevich",
+"chernyshenko dmitriy nikolayevich",
 1
 ],
 [
 "55288",
-"taamin sanat amen company",
+"amen company sanat tamin",
 1
 ],
 [
 "16934",
-"menyailo sergey",
+"menyailo sergei",
+1
+],
+[
+"20900",
+"abdoulaye issene",
 1
 ],
 [
 "16996",
-"experts partners",
+"expert partners",
 1
 ],
 [
 "47277",
-"myanmar five star line",
+"five line myanmar star",
 1
 ],
 [
 "20780",
-"tabatabai abu ali",
+"abu al ali tabatabai",
 1
 ],
 [
 "23147",
-"sajaddinia mohsen",
+"mohsen sajjadinia",
 1
 ],
 [
 "22286",
-"kim sou gwang",
+"kim kwang sou",
 1
 ],
 [
 "17870",
-"beattie briones myriam susana",
+"beattie briones de myriam susana",
 1
 ],
 [
 "47339",
-"al qadiri muhammad ali",
+"al ali muhammad qadiri",
 1
 ],
 [
-"43421",
-"wong jack",
+"38638",
+"alexandrova beglova olga",
 1
 ],
 [
 "26084",
-"alshehri waleed abdullah m",
-1
-],
-[
-"7157",
-"farmacia vida",
+"abdullah alsehri m waleed",
 1
 ],
 [
 "36758",
-"akhmadov mohmad isaevich",
+"akhmadov isaevich mohmad",
 1
 ],
 [
 "9533",
-"kradoomporn chinwong",
+"krapumporn somboon",
+1
+],
+[
+"9530",
+"apinya chantaraprapaporn",
+1
+],
+[
+"25477",
+"and development information marine technology",
 1
 ],
 [
 "52679",
-"austinship management private limited",
-3
-],
-[
-"22554",
-"holding security structure wolf",
+"austinship ltd management pvt",
 1
 ],
 [
 "34758",
-"llc belinvest engineering",
+"belinvest engineering",
 1
 ],
 [
 "8107",
-"al haramayn",
-0
+"al foundation haramayn humanitarian",
+5
 ],
 [
 "40258",
-"golubev vasily yurievich",
+"golubev vasiliy yuryevich",
 1
 ],
 [
 "44471",
-"white beach watersports",
-1
-],
-[
-"27588",
-"ajing ater kur kur",
+"beach watersports white",
 1
 ],
 [
 "46211",
-"condos and vacations buildings sale and maintenance sa de cv",
+"buildings condos cv de maintenance sa sale vacations",
 1
 ],
 [
 "35332",
-"slyusar yuri borisovich",
+"borisovich slyusar yury",
 1
 ],
 [
 "12313",
-"korea daesong trading company",
-2
+"company daesong trading",
+3
+],
+[
+"15006",
+"exchange haji khairullah money",
+1
 ],
 [
 "57396",
-"mahdian mohammad hosein",
+"hossein mahdian mohammad",
 1
 ],
 [
 "51328",
-"kim myong jin",
-3
+"chin kim myong",
+4
 ],
 [
 "39500",
-"chilsung trading company",
-1
+"chilsong corp trading",
+2
 ],
 [
 "51760",
-"russita bank",
+"bank russita",
+1
+],
+[
+"15582",
+"khalim musa",
 1
 ],
 [
 "23087",
-"shin yong il",
+"il sin yong",
 1
 ],
 [
 "51104",
-"scatman hatman corp sapi de cv",
+"and corp cv de hatman sapi scatman",
 1
 ],
 [
-"48882",
-"eco shipping llc rus",
+"46168",
+"jihat yaghmur",
 1
 ],
 [
 "23083",
-"external construction bureau",
+"bureau construction external",
 2
 ],
 [
-"57056",
-"amnokgang technology development corporation",
-1
-],
-[
 "19100",
-"lords resistance movement",
+"lords movement resistance",
 1
 ],
 [
@@ -2768,148 +2753,148 @@
 1
 ],
 [
+"34958",
+"aurum management ship",
+1
+],
+[
 "47834",
-"barkhatnova alla viktorovna",
+"alla barkhatnova viktorivna",
+1
+],
+[
+"7847",
+"al ali general hassan majid",
 1
 ],
 [
 "41159",
-"sukhodolov aleksei borisovich",
-1
-],
-[
-"7135",
-"majeed abdul",
+"alexey borisovich sukhodolov",
 1
 ],
 [
 "52185",
-"zhejiang mercox international trade co ltd",
+"co international ltd marquis trading zhejiang",
+1
+],
+[
+"24541",
+"aras habib kareem",
+1
+],
+[
+"44622",
+"al din jassim saif",
 1
 ],
 [
 "29526",
-"sino energy shipping hongkong limited",
+"energy hong kong shipping sino",
+1
+],
+[
+"34657",
+"directorate of procurement",
 1
 ],
 [
 "46879",
-"hodroj bilal",
+"bilal hodroj",
 1
 ],
 [
 "27865",
-"kouffa hamadou",
-1
-],
-[
-"15645",
-"kalachov zakhar",
-1
-],
-[
-"28344",
-"gotsaniuk jurij mikhailovich",
+"hamadoun kouffa",
 1
 ],
 [
 "58554",
-"zahreddine marwa jamil",
-1
-],
-[
-"33537",
-"myanmar defense products industry",
+"jamil mervat zahreldine",
 1
 ],
 [
 "24758",
-"jabbar abdul",
+"abdul jabar",
 1
 ],
 [
 "47418",
-"regionalny kredit",
+"credit regional",
 0
 ],
 [
 "58409",
-"tsoris almpertos",
+"alberto tsoris",
 1
 ],
 [
 "37109",
-"golodets olga yurevna",
+"golodets olga yuryevna",
 1
 ],
 [
-"23550",
-"malgin pavlo volodymirovich",
+"37729",
+"lashkareva nadezhda vitalevna",
 1
 ],
 [
 "32232",
-"moe banya aung",
+"aung banyar moe nai",
+1
+],
+[
+"30622",
+"achref ben fethi guizani mabrouk",
 1
 ],
 [
 "52497",
-"emamjome asadollah",
-1
-],
-[
-"16649",
-"rogozin dmitriy",
+"asadollah emamjome seyed",
 1
 ],
 [
 "10854",
-"pareja dinno amor rosalejos",
+"kahlil pareja",
 1
 ],
 [
 "28704",
-"vorobyov stanislav",
+"stanislav vorobev",
 1
 ],
 [
 "50330",
-"limited liability company shahta n 12",
+"12 company liability limited n shahta",
 1
 ],
 [
 "37222",
-"nord marin inzhiniring",
+"inzhiniring marin nord ooo",
 1
 ],
 [
 "9762",
-"zimowsky aleksandr leonidovich",
+"alaksandr leanidavich zimouski",
 1
 ],
 [
 "10848",
-"trinidad khalil",
+"angelo ramirez trinidad y",
 1
 ],
 [
 "30042",
-"rodriguez lopez calleja luis alberto",
+"alberto callejas lopez luis rodriguez",
 1
 ],
 [
 "45248",
-"vacich misha",
+"misha vacich",
 1
 ],
 [
 "54406",
-"vs oil terminal",
-1
-],
-[
-"35880",
-"scientific research institute for mechanical engineering jsc in the name of vv bakhirev",
+"oil terminal vs",
 1
 ],
 [
@@ -2919,22 +2904,17 @@
 ],
 [
 "41699",
-"al israa import and export establishment",
+"al and establishment export import israa",
 1
 ],
 [
 "36501",
-"savelyev vitaly gennadyevich",
-1
-],
-[
-"23284",
-"partizan arms",
+"gennadyevich saveliev vitaly",
 1
 ],
 [
 "23548",
-"malakhova svetlana anatolyevna",
+"anatolievna malakhova svetlana",
 1
 ],
 [
@@ -2944,42 +2924,32 @@
 ],
 [
 "47132",
-"harzallah mohamed",
+"falah herzallah mohammed",
 1
 ],
 [
 "58654",
-"tabatabaei seyed asghar alizadeh",
+"alizadeh asghar seyyed tabatabai",
 1
-],
-[
-"11238",
-"amezcua contreras patty",
-3
 ],
 [
 "36881",
-"vysokinsky alexander gennadyevich",
+"aleksandr gennadyevich vysokinsky",
 1
 ],
 [
-"55010",
-"arvand arian pasargad communications and information technology payment company",
-3
-],
-[
 "16452",
-"fawaz mustafa",
+"darwish fawaz mustapha reda",
 1
 ],
 [
 "11299",
-"hong pang gems jewellery company limited",
+"company gems hong jewellery limited pang",
 1
 ],
 [
 "32356",
-"sednaya prison",
+"military prison saydnaya",
 1
 ],
 [
@@ -2989,72 +2959,97 @@
 ],
 [
 "53831",
-"akbari hossein",
+"akbari hosseyn",
 1
 ],
 [
 "40803",
-"trilemma consulting ltd eood",
+"consulting ltd trilemma",
 1
 ],
 [
 "25466",
-"fifteenth ocean gmbh and co kg",
+"co fifteenth gmbh kg ocean",
 1
 ],
 [
 "36884",
-"varfolomeev alexander georgyevich",
+"alexander georgyevich varfolomeev",
 1
 ],
 [
 "37438",
-"nabi kamaluddin gulam",
+"gulam kamaluddin nabizada",
+1
+],
+[
+"43557",
+"and bank commerical investment myanma",
 1
 ],
 [
 "30620",
-"martynov daniil vasilievich",
+"daniil martynov vasilievich",
 1
 ],
 [
 "21569",
-"avila rocha maria monserrat",
+"avila maria monserrat rocha",
 1
 ],
 [
 "54395",
-"kvy bucerias sa de cv",
+"bucerias cv de kkvy sa",
 1
 ],
 [
 "36835",
-"nikitin alexander valeryevich",
+"aleksandr nikitin valeryevich",
 1
 ],
 [
 "36297",
-"korea sungrisan trading corporation",
-1
+"corporation sungnisan trading",
+5
 ],
 [
-"19669",
-"safarash muhammad ijaz",
+"10374",
+"ahmad al hasan ibrahim tikriti watban",
 1
 ],
 [
 "8389",
-"mubarak umid midhat",
+"medhat mubarak umid",
 1
 ],
 [
 "39297",
-"cadale qaliif",
+"abdale qaaliif",
 1
 ],
 [
+"16755",
+"gennadyevich yuriy zherebtsov",
+1
+],
+[
+"34776",
+"belspetsvneshtechnika gvtup",
+3
+],
+[
 "30062",
-"kulyk konstantin",
+"kostyantyn kulyk",
+1
+],
+[
+"47935",
+"oao vniizarubezhgeologiya vzg",
+0
+],
+[
+"16364",
+"ansarul biladis fi muslimina sudan",
 1
 ],
 [
@@ -3063,28 +3058,28 @@
 1
 ],
 [
-"18645",
-"abu muthanna al yemeni",
-1
-],
-[
-"35347",
-"aviastar sp",
-1
-],
-[
-"23256",
-"groupe fleurette",
-1
-],
-[
 "47270",
-"saba trade investment sro",
+"and investment saba sro trade",
 1
 ],
 [
 "38216",
-"guryev andrey grigoryevich",
+"andrey grigoryevich guriev",
+1
+],
+[
+"44601",
+"and co development estate gmbh kg ozean real",
+1
+],
+[
+"26149",
+"barbaro records srl",
+1
+],
+[
+"24527",
+"dehghani tooraj zanganeh",
 1
 ]
 ]

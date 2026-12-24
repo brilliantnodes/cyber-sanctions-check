@@ -23,7 +23,7 @@ def test_every_real_entry_is_read_as_another_parser_reads_it(E):
         kind, names, xml = entries[texts(e, "uid")[0]]
         r = E.list_record(xml)
         name = lambda n: ", ".join(texts(n, "lastName") + texts(n, "firstName"))
-        assert r["names"] == [name(e)] + [name(a) for a in e.findall(f"{NS}akaList/{NS}aka")] and names == sorted({E.words(n) for n in r["names"]})
+        assert r["names"] == [name(e)] + [name(a) for a in e.findall(f"{NS}akaList/{NS}aka")] and names == sorted({E.form(n) for n in r["names"]})
         assert (kind, r["type"], r["programs"]) == (texts(e, "sdnType")[0], kind, texts(e, "programList/program"))
         assert [p[1] for p in r["papers"]] == texts(e, "idList/id/idNumber") and [p[2] for p in r["papers"] if p[2]] == texts(e, "idList/id/idCountry")
         assert [t for k, t in r["rows"] if k == "born"] == texts(e, "dateOfBirthList/dateOfBirthItem/dateOfBirth")
@@ -102,7 +102,7 @@ def test_the_nearest_names(E):
     N = E.Nearness(entries)
 
     def first(name):
-        s = N.scores([E.words(name)])
+        s = N.scores({E.form(name)})
         return max(s, key=lambda n: (s[n], -int(n))), max(s.values())
 
     for name in ("ZVEZDOCHKA OPTICAL WORKS", "WORKS OPTICAL ZVEZDOCHKA", "OAO ZVEZDOCHKA OPTICAL WORKS", "ZVIOZDOCHKA OPTICAL WORK", "ZVEZDO CHKA OPTICAL WORKS", "ZVEZDOCHKAOPTICAL WORKS", "Zvezdotchka Optikal Works Ltd"):
@@ -192,30 +192,40 @@ def test_blocks(E):
     assert len(look(five, whole=empty)["neighbours"]) == 5 and look(five[:4], whole=empty) == {"state": "TOO_FEW"}      # each of them only through a word that many entries have, the rarest one of the name
 
 
-def test_there_are_always_five(E):
-    """Also for a name without any word that is like one on the list. The real removal of NUTRISHOP, S.A. in change file 1123 is one with fewer than five others."""
-    for name in ("NUTRISHOP, S.A.", "TDPMOLDS", "QXZW", "BELVNESHPROMSERVICE S.A."):
-        r = near(E, WHOLE, ORBITAL.but(name=name, aka=()))
-        assert len(r) == 5 and all(n["score"] <= 60 for n in r), name
-    here = Party("80001", "TDPMOULDINGS")
-    r = near(E, the_list(here), ORBITAL.but(name="TDPMOLDS", aka=()))
-    assert r[0]["number"] == "80001" and all(r[0]["score"] >= n["score"] > 0 for n in r)          # the ones that fill up have their score too
-    empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
-    few = [Party("81000", "LANTERN QQ"), Party("81001", "LANTERN XX")] + [Party(str(81002 + i), "HARBOUR " + w) for i, w in enumerate(("QQ", "XX", "ZZ"))]
-    assert [n["number"] for n in near(E, the_list(*few, base=empty), Party("70001", "LANTERN HARBOUR"))] == ["81000", "81001", "81002", "81003", "81004"]     # HARBOUR is not the rarest word of the name
+def test_a_name_is_the_set_of_its_words(E):
+    """The same form is used for the score, for the same name and for "two words or more"."""
+    for one, two in (("MOHAMED, Mire Mohamed", "MIRE, Mohamed"), ("TIKRITI, Hani 'Abd al-Latif Tilfah", "AL-TIKRITI, Hani abd-al-Latif Tilfah"), ("HARBOUR S.A.", "sa Harbour SA"), ("\u0141\u00d3D\u0179 \u00d8ST", "ost lodz")):
+        assert E.form(one) == E.form(two) and len(E.form(one)) >= 2
+    assert E.form("AHMED, Ahmed") == ("ahmed",) and E.form("Zeta alpha") == ("alpha", "zeta") and E.form(" - ") == ()
+    man = lambda number, last, first: Party(number, last, first, "Individual", born=("1962",))
+    row = lambda gone, here: next(n for n in near(E, the_list(here), gone) if n["number"] == here.number)
+    for gone, here, blocked in ((("MOHAMED", "Mire Mohamed"), ("MIRE", "Mohamed"), True), (("MIRE", "Mohamed"), ("MOHAMED", "Mire Mohamed"), True), (("MIRE MIRE", "Mohamed"), ("MOHAMED", "Mire Mohamed"), True),
+                                (("HUSSEIN", "Hussein"), ("HUSSEIN", "Hussein"), False), (("HUSSEIN", "Hussein"), ("HUSSEIN", ""), False), (("MIRE", "Mohamed"), ("MIRE", "Mohamed Ali"), False)):
+        n = row(man("70001", *gone), man("80001", *here))
+        assert n["blocks"] == (["SAME_NAME_AND_DATE"] if blocked else []) and n["score"] == max(x["score"] for x in near(E, the_list(man("80001", *here)), man("70001", *gone))), (gone, here)
+        assert not blocked or n["score"] == row(man("70001", *here), man("80001", *here))["score"]         # and the score is that of the very same name
 
 
-def test_the_ordinary_way_comes_first(E):
-    """Entries found in the ordinary way keep their score and their place before the ones that only fill up."""
+def test_fewer_than_five(E):
+    """Nothing is stored when fewer than five entries have a score above 0. On the whole list that happens only with names in another alphabet."""
     empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
-    look = lambda parties, name: [(n["number"], n["score"]) for n in near(E, the_list(*parties, base=empty), Party("70001", name))]
-    five = [Party(str(81000 + i), f"HARBOUR ONE{i}A TWO{i}B THREE{i}C FOUR{i}D FIVE{i}E") for i in range(5)]
-    r = look(five + [Party("80001", "NORTEN")], "HARBOUR LANTERN")                             # NORTEN is a little like LANTERN and would have a higher score, but five have HARBOUR
-    assert [n for n, _s in r] == ["81000", "81001", "81002", "81003", "81004"]
-    parties = [Party("81000", "TDPMOULDINGS LANTERN")] + [Party(str(81001 + i), "ORTE" + w) for i, w in enumerate(("QQ", "XX", "ZZ", "WW"))]
-    r, N = look(parties, "TDPMOLDS NORTEN"), E.Nearness(E.read_list(the_list(*parties, base=empty))[1])
-    ordinary = N.scores([("tdpmolds", "norten")])
-    assert len(ordinary) < 5 and len(r) == 5 and {n: s for n, s in r if n in ordinary} == ordinary and r[0][0] == "81000"
+    five = [Party(str(81000 + i), w) for i, w in enumerate(("LANTERN QQ", "LANTERN XX", "HARBOUR QQ", "HARBOUR XX", "HARBOUR ZZ"))]
+    assert [n["number"] for n in near(E, the_list(*five, base=empty), Party("70001", "LANTERN HARBOUR"))] == ["81000", "81001", "81002", "81003", "81004"]
+    assert near(E, the_list(*five[:4], Party("81009", "ZZZZ"), base=empty), Party("70001", "LANTERN HARBOUR")) == []
+    assert near(E, WHOLE, ORBITAL.but(name="\u041e\u0420\u0411\u0418\u0422\u0410", aka=())) == [] == near(E, WHOLE, ORBITAL.but(name="-", aka=()))
+    assert len(near(E, WHOLE, ORBITAL.but(name="\u041e\u0420\u0411\u0418\u0422\u0410", aka=("ORBITAL LTD",)))) == 5
+
+
+def test_every_neighbour_has_its_own_score(E):
+    """Also one that is there for a number or because the model once called it the same party: the score is what its names give, whatever brought it here."""
+    site = ("Website", "www.lantern.example", "")
+    one, two = Party("80001", "COMPLETELY OTHER WORDS", rows=(site,)), Party("80002", "LTD")
+    record, wanted = E.change_record(ORBITAL.but(name="HARBOUR LANTERN LTD", aka=(), rows=(site,)).removed())
+    entries = E.read_list(the_list(one, two))[1]
+    scores = E.Nearness({n: e for n, e in entries.items() if e[0] in E.PARTIES}).scores({E.form("HARBOUR LANTERN LTD")})
+    r = E.neighbours(record, wanted, entries, ["80002", "80003"])
+    assert {n["number"] for n in r} >= {"80001", "80002"} and all(n["score"] == scores.get(n["number"], 0) for n in r) and scores["80002"] > 0 and "80001" not in scores
+    assert [n["number"] for n in r] == sorted((n["number"] for n in r), key=lambda n: (-scores.get(n, 0), int(n)))
 
 
 def test_the_question(E):
