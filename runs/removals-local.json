@@ -1,15 +1,17 @@
 {
  "list": "2026-12-18",
- "change_files": 106,
+ "change_files": 111,
  "answers": {
-  "REMOVED": 1501,
+  "REMOVED": 1517,
   "OTHER_TYPE": 115,
   "NOT_SDN": 8
  },
- "entries": 1501,
- "with_a_block": 16,
+ "entries": 1517,
+ "with_a_block": 17,
  "blocked": {
   "45030": { "change_file": "157", "published": "2023-11-02", "name": "PUBLIC JOINT STOCK COMPANY ODK SATURN", "type": "Entity", "neighbours": [ { "number": "35338", "name": "ODK-SATURN PUBLIC JOINT-STOCK COMPANY", "score": 85, "blocks": [ "SAME_NUMBER", "SAME_NAME" ], "fits": [], "shared": [ "Registration Number 1027601106169 (Russia)", "Tax ID No. 7610052644 (Russia)" ] }, { "number": "35334", "name": "PUBLIC JOINT-STOCK COMPANY ODK-KUZNETSOV", "score": 61, "blocks": [], "fits": [], "shared": [] }, { "number": "35353", "name": "PUBLIC JOINT-STOCK COMPANY ODK-UFIMSKOYE MOTOROSTROITELNOYE PRODUCTION ASSOCIATION", "score": 59, "blocks": [], "fits": [], "shared": [] }, { "number": "45632", "name": "PUBLIC JOINT STOCK COMPANY SASTA", "score": 53, "blocks": [], "fits": [], "shared": [] }, { "number": "35336", "name": "JOINT STOCK COMPANY ODK-KLIMOV", "score": 50, "blocks": [], "fits": [], "shared": [] } ]
+  },
+  "49191": { "change_file": "309", "published": "2024-08-23", "name": "JOINT STOCK COMPANY OMSKIY NAUCHNO ISSLEDOVATELSKIY INSTITUT PRIBOROSTROENIYA", "type": "Entity", "neighbours": [ { "number": "49396", "name": "JOINT STOCK COMPANY OMSKIY NAUCHNO ISSLEDOVATELSKIY INSTITUT PRIBOROSTROENIYA", "score": 89, "blocks": [ "SAME_NUMBER", "SAME_NAME" ], "fits": [], "shared": [ "Registration Number 1115543024574 (Russia)", "Tax ID No. 5506218498 (Russia)" ] }, { "number": "17251", "name": "JSC V. TIKHOMIROV SCIENTIFIC RESEARCH INSTITUTE OF INSTRUMENT DESIGN", "score": 64, "blocks": [], "fits": [], "shared": [] }, { "number": "50884", "name": "JOINT STOCK COMPANY RESEARCH INSTITUTE OF SEMICONDUCTOR DEVICES", "score": 64, "blocks": [], "fits": [], "shared": [] }, { "number": "50423", "name": "JOINT STOCK COMPANY NAUCHNO ISSLEDOVATELSKII INSTITUT STALI", "score": 56, "blocks": [], "fits": [], "shared": [] }, { "number": "47283", "name": "JOINT STOCK COMPANY STATE RESEARCH INSTITUTE OF INSTRUMENT ENGINEERING", "score": 49, "blocks": [], "fits": [], "shared": [] } ]
   },
   "22260": { "change_file": "700", "published": "2025-06-30", "name": "MAKHLUF, Ihab", "type": "Individual", "neighbours": [ { "number": "10569", "name": "MAKHLUF, Hafiz", "score": 38, "blocks": [], "fits": [], "shared": [] }, { "number": "22259", "name": "MAKHLUF, Iyad", "score": 38, "blocks": [ "SAME_BIRTH_DATE" ], "fits": [ "born: 21 Jan 1973", "address: Damascus, Syria" ], "shared": [] }, { "number": "10725", "name": "MAKHLUF, Rami", "score": 37, "blocks": [], "fits": [], "shared": [] }, { "number": "20952", "name": "MAKHLUF, Talal Shafiq", "score": 37, "blocks": [], "fits": [], "shared": [] }, { "number": "11884", "name": "AL-DULAYMI, Ahmad Khalaf Shabib", "score": 32, "blocks": [], "fits": [], "shared": [] } ]
   },
@@ -694,6 +696,8 @@
   "35974": [ "279", "PANFEROV, Alexey Valeryevich", { "42196": [ 46, [] ], "36479": [ 45, [] ], "39365": [ 45, [] ], "26179": [ 43, [] ], "32745": [ 43, [] ] }
   ],
   "18533": [ "289", "AWAD, Mohammed Reda Mohammed Anwar", { "11378": [ 49, [] ], "57424": [ 42, [] ], "50722": [ 41, [] ], "9598": [ 40, [] ], "28054": [ 40, [] ] }
+  ],
+  "49191": [ "309", "JOINT STOCK COMPANY OMSKIY NAUCHNO ISSLEDOVATELSKIY INSTITUT PRIBOROSTROENIYA", { "49396": [ 89, [ "SAME_NUMBER", "SAME_NAME" ] ], "17251": [ 64, [] ], "50884": [ 64, [] ], "50423": [ 56, [] ], "47283": [ 49, [] ] }
   ],
   "35971": [ "311", "BRODSKIY, Ilya Borisovich", { "35563": [ 35, [] ], "41185": [ 35, [] ], "36058": [ 33, [] ], "51959": [ 33, [] ], "27144": [ 32, [] ] }
   ],
@@ -1824,6 +1828,36 @@
   "27966": [ "704", "ACL ITHALAT IHRACAT", { "27963": [ 48, [] ], "27126": [ 38, [] ], "50918": [ 36, [] ], "15648": [ 35, [] ], "28044": [ 35, [] ] }
   ],
   "40882": [ "704", "SWEDISH MANAGEMENT CO SA", { "49260": [ 41, [] ], "37787": [ 35, [] ], "55221": [ 34, [] ], "30378": [ 32, [] ], "53319": [ 32, [] ] }
+  ],
+  "34659": [ "709", "KT SERVICES & LOGISTICS KTSL COMPANY LIMITED", { "45075": [ 38, [] ], "50141": [ 38, [] ], "51246": [ 38, [] ], "56690": [ 38, [] ], "24450": [ 37, [] ] }
+  ],
+  "34660": [ "709", "THAUNG, Jonathan Myo Kyaw", { "31172": [ 46, [] ], "18559": [ 42, [] ], "53176": [ 42, [] ], "24808": [ 41, [] ], "23646": [ 40, [] ] }
+  ],
+  "35738": [ "709", "OO, Aung Hlaing", { "32292": [ 69, [] ], "27225": [ 55, [] ], "55454": [ 52, [] ], "32370": [ 51, [] ], "11277": [ 46, [] ] }
+  ],
+  "35739": [ "709", "MYANMAR CHEMICAL AND MACHINERY COMPANY LIMITED", { "43557": [ 41, [] ], "45764": [ 40, [] ], "31332": [ 37, [] ], "31135": [ 35, [] ], "40989": [ 35, [] ] }
+  ],
+  "35743": [ "709", "AUNG, Sit Taing", { "11273": [ 42, [] ], "12696": [ 39, [] ], "32292": [ 39, [] ], "54178": [ 39, [] ], "27225": [ 38, [] ] }
+  ],
+  "40201": [ "709", "JADHAV, Deepak", { "56362": [ 33, [] ], "7156": [ 29, [] ], "10761": [ 29, [] ], "27189": [ 29, [] ], "27331": [ 28, [] ] }
+  ],
+  "40202": [ "709", "FUNSAGA PTE LTD.", { "49492": [ 35, [] ], "24516": [ 34, [] ], "24567": [ 34, [] ], "35036": [ 34, [] ], "36277": [ 34, [] ] }
+  ],
+  "45468": [ "709", "SUNTAC TECHNOLOGIES COMPANY LIMITED", { "22687": [ 47, [] ], "48702": [ 44, [] ], "49305": [ 44, [] ], "16852": [ 43, [] ], "50927": [ 41, [] ] }
+  ],
+  "45791": [ "709", "SUNTAC INTERNATIONAL TRADING COMPANY LIMITED", { "48655": [ 54, [] ], "53149": [ 52, [] ], "35765": [ 50, [] ], "39217": [ 49, [] ], "41068": [ 49, [] ] }
+  ],
+  "47352": [ "709", "MIN, Tin Latt", { "41187": [ 75, [] ], "49389": [ 45, [] ], "54749": [ 45, [] ], "44659": [ 42, [] ], "19892": [ 37, [] ] }
+  ],
+  "20156": [ "730", "VARGAS GIRALDO, Claudia Mercedes", { "20209": [ 61, [] ], "19138": [ 37, [] ], "11798": [ 35, [] ], "40143": [ 30, [] ], "26226": [ 27, [] ] }
+  ],
+  "32727": [ "733", "DANA HOLDINGS LIMITED", { "46722": [ 54, [] ], "40209": [ 50, [] ], "47420": [ 42, [] ], "47808": [ 42, [] ], "49600": [ 39, [] ] }
+  ],
+  "32728": [ "733", "KARIC, Nebojsa", { "28113": [ 40, [] ], "27320": [ 33, [] ], "21729": [ 32, [] ], "7672": [ 31, [] ], "51439": [ 30, [] ] }
+  ],
+  "28298": [ "737", "WADI, Musbah Mohamad M", { "28297": [ 54, [] ], "28299": [ 47, [] ], "26090": [ 37, [] ], "10612": [ 35, [] ], "13125": [ 34, [] ] }
+  ],
+  "39856": [ "737", "LITVINIUK, Iryna", { "16393": [ 37, [] ], "38656": [ 37, [] ], "31948": [ 36, [] ], "37396": [ 34, [] ], "35402": [ 32, [] ] }
   ],
   "40537": [ "754", "TABACOS USA INC.", { "10575": [ 46, [] ], "8254": [ 42, [] ], "7321": [ 32, [] ], "26234": [ 31, [] ], "56334": [ 31, [] ] }
   ],

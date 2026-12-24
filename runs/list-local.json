@@ -6,12 +6,12 @@
  },
  "with_a_block": {
   "Entity": 92,
-  "Individual": 62
+  "Individual": 60
  },
  "pairs_by_blocks": {
   "SAME_NAME": 102,
-  "SAME_BIRTH_DATE": 8,
-  "SAME_BIRTH_YEAR_AND_PLACE": 13,
+  "SAME_BIRTH_DATE": 7,
+  "SAME_BIRTH_YEAR_AND_PLACE": 12,
   "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME": 5,
   "SAME_NAME SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME": 1,
   "SAME_BIRTH_DATE SAME_BIRTH_YEAR_AND_PLACE": 3
@@ -267,8 +267,6 @@
   ],
   [ "10477", "AL-TALHI, Abdul Rahim", "25401", "MANAN, Abdul Rahim", [ "SAME_NAME" ]
   ],
-  [ "10583", "ESMAELI, Reza-Gholi", "12057", "NAQDI, Mohammad Reza", [ "SAME_BIRTH_YEAR_AND_PLACE" ]
-  ],
   [ "10650", "SIN-MEX IMPORTADORA, S.A. DE C.V.", "10654", "COMERCIALIZADORA JALSIN, S.A. DE C.V.", [ "SAME_NAME" ]
   ],
   [ "10654", "COMERCIALIZADORA JALSIN, S.A. DE C.V.", "10650", "SIN-MEX IMPORTADORA, S.A. DE C.V.", [ "SAME_NAME" ]
@@ -506,8 +504,6 @@
   [ "57149", "MOSLEHI, Ehsan", "57491", "TAHAYYORI, Ehsan", [ "SAME_BIRTH_YEAR_AND_PLACE" ]
   ],
   [ "57521", "QIU, Weiren", "58575", "QIU, Yong", [ "SAME_BIRTH_YEAR_AND_PLACE" ]
-  ],
-  [ "57858", "ZADA, Sarbaz Abdul", "55189", "AL SHARAFI, Zaid Ali Yahya", [ "SAME_BIRTH_DATE" ]
   ],
   [ "57904", "CASTRO CALIS, Raul Alejandro", "58491", "CASTRO CALIS, Fidel Ernesto", [ "SAME_BIRTH_DATE" ]
   ],

@@ -1,0 +1,3885 @@
+{
+ "tag": "d7a",
+ "address": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+ "deploy_tx": "0x1c740357b9c51668f56416b09fe94e5774736a9ab3441e31578e1b04c8a54c92",
+ "rehearsal_address": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+ "rehearsal_tx": "0x0a8177fcd823ec479c3e127e6c75880580b57d693aa2c4c148c09a5081b99322",
+ "accounts": {
+  "owner": "0x9e15D493e370212F849c7845e32bA000edfE9799",
+  "payer": "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+  "person": "0x4eA30b1cAce4B6bfc0c0A600a4f4e627CD95b1aA",
+  "payer2": "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+  "person2": "0x6A8D535452E043a1C037c701166D614306FF06F5"
+ },
+ "started": "2026-12-24 23:12:14",
+ "cases": [
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "31212"
+   ],
+   "want": "LISTED_CYBER",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x3af3fc71f3e8cce506b2d3acaa6b3f781685327d1438465969fdc3d63e0c9c0d",
+   "at": "2026-12-24 23:12:35",
+   "seconds": 20,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 1,
+    "list_date": "2026-12-18",
+    "name": "SOUTHFRONT",
+    "outcome": "LISTED_CYBER",
+    "programs": [
+     "CYBER2",
+     "ELECTION-EO13848",
+     "NPWMD"
+    ]
+   },
+   "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "6863",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x943a5362ec0ce2d5d5f99dd6646691289b3902d12c9908d745280c2d9e70ac4b",
+   "at": "2026-12-24 23:12:39",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 1,
+    "list_date": "2026-12-18",
+    "name": "HIGUERA GUERRERO, Ismael",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    1,
+    "HIGUERA GUERRERO, Ismael",
+    "payment 6863",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x1230317bfde5db24262684a090e5d66e1cdadd3f25cbfd1eca2259a36751be0d",
+   "at": "2026-12-24 23:12:46",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 1,
+    "name": "HIGUERA GUERRERO, Ismael",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "36216"
+   ],
+   "want": "LISTED_CYBER",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x238f4555bcdc18df242af89f794655219c877b68f4443d09e3e1782a427ece53",
+   "at": "2026-12-24 23:13:00",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 2,
+    "list_date": "2026-12-18",
+    "name": "HYDRA MARKET",
+    "outcome": "LISTED_CYBER",
+    "programs": [
+     "CYBER2"
+    ]
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "12487",
+    "1116"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x9a4bef222cb877d660be4c78a1b189a61b5783968fd1e5e63daf1391c9cb2b98",
+   "at": "2026-12-24 23:13:15",
+   "seconds": 29,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 2,
+    "list_date": "2026-12-18",
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "49247"
+   ],
+   "want": "LISTED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x688ea73c63ce1bc16c77219c0f941bc7ea614d7a62dfd860fce38d38c8d9e352",
+   "at": "2026-12-24 23:13:25",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 3,
+    "list_date": "2026-12-18",
+    "name": "JOINT STOCK COMPANY POLEMA",
+    "outcome": "LISTED",
+    "programs": [
+     "RUSSIA-EO14024"
+    ]
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    2,
+    "RODRIGUEZ OLIVERA, Miguel",
+    "payment 12487",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xfd38f15bf7927b68f8231b0b6de1f6b4204a8003bf1f0e85979b3c49cb27496f",
+   "at": "2026-12-24 23:13:27",
+   "seconds": 12,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 2,
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "999999"
+   ],
+   "want": "refused: NOT_ON_LIST",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x13b7aad55278f30afadb57c448690dddd4f457f6a69beed249ca8d3fbcf77a86",
+   "at": "2026-12-24 23:13:50",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "NOT_ON_LIST: the SDN List has no entry with this number now; that says nothing about any party (list of 2026-12-18); nothing was stored",
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "34558",
+    "884"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x959c735922bc0d5a7018dae50218120b32c993b46755ea65124bf1af53b0d0f4",
+   "at": "2026-12-24 23:13:57",
+   "seconds": 30,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 3,
+    "list_date": "2026-12-18",
+    "name": "SECHIN, Ivan Igorevich",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: St. Petersburg, Russia",
+       "nationality: Russia",
+       "address: Moscow, Russia"
+      ],
+      "name": "SECHIN, Igor Ivanovich",
+      "number": "16692",
+      "score": 58,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "ISAYKIN, Alexey Ivanovich",
+      "number": "50248",
+      "score": 39,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHISHKIN, Andrei Nikolaevich",
+      "number": "36061",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHEIKIN, Artem Gennadyevich",
+      "number": "36866",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "SKRIABIN, Yevhen",
+      "number": "51309",
+      "score": 36,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-05-28"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    3,
+    "SECHIN, Ivan Igorevich",
+    "payment 34558",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xa2c218e3e4d296c502da89b23dae3c77a83324d26d69a5acb6ac13a73178c5c9",
+   "at": "2026-12-24 23:14:04",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 3,
+    "name": "SECHIN, Ivan Igorevich",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "15084"
+   ],
+   "want": "refused: OTHER_TYPE",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x99056c3243a3589503a2cddf07d6118eb890a90aaaec0fc5942f46e2a2ed7e31",
+   "at": "2026-12-24 23:14:15",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "OTHER_TYPE: this entry is a ship or an aircraft; this contract is about persons and companies (list of 2026-12-18); nothing was stored",
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "40205",
+    "1123"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xb03d4af7efb4136ba1fecb3ede4178d948d9957f0055f6031e3ab6466f658b74",
+   "at": "2026-12-24 23:14:30",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 4,
+    "list_date": "2026-12-18",
+    "name": "KIM, Myong Chol",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "12211",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "17614",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Song Chol",
+      "number": "19531",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong-chol",
+      "number": "22702",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong Chol",
+      "number": "22996",
+      "score": 64,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-16"
+   },
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    4,
+    "KIM, Myong Chol",
+    "payment 40205",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x8974b552a8e5387de40bbbef63259b355083731f3e749e933c105a6d536d06d7",
+   "at": "2026-12-24 23:14:37",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 4,
+    "name": "KIM, Myong Chol",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "check",
+   "args": [
+    "6863"
+   ],
+   "want": "refused: NOT_ON_LIST",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x1896cbd5c989d127d80e56563f756c2a28d3623c8ef38dc849a3b4948189e1c2",
+   "at": "2026-12-24 23:14:39",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "NOT_ON_LIST: the SDN List has no entry with this number now; that says nothing about any party (list of 2026-12-18); nothing was stored",
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "open_hold",
+   "args": [
+    1,
+    "SOUTHFRONT",
+    "invoice 1",
+    "0x4eA30b1cAce4B6bfc0c0A600a4f4e627CD95b1aA"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xb1a5c42516bd18cd82b7904611ccf7b3fc49d36a03bffce41f00cbff9872d3be",
+   "at": "2026-12-24 23:14:46",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 1,
+    "name": "SOUTHFRONT",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "36397",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x862a58988ca83b4b487216c333a4a7ef3b2064e3b6044e45588320f2e8600e93",
+   "at": "2026-12-24 23:15:13",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 4,
+    "list_date": "2026-12-18",
+    "name": "USTINOV, Vladimir Vasilyevich",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME",
+       "SAME_BIRTH_DATE",
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: 25 Feb 1953",
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "USTINOV, Vladimir Vasilyevich",
+      "number": "24143",
+      "score": 81,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KONSTANTINOV, Vladimir Andreyevich",
+      "number": "16648",
+      "score": 50,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "SHAMANOV, Vladimir Anatolievich",
+      "number": "37392",
+      "score": 47,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "BOGDANOV, Vladimir Mikhaylovich",
+      "number": "32754",
+      "score": 46,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "IVANOV, Vladimir Valeryevich",
+      "number": "35621",
+      "score": 46,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "52293",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xc3b2bef3431ee187afbe9970cc65bddb496f1ebc86777576a8e37bb680d34570",
+   "at": "2026-12-24 23:15:15",
+   "seconds": 38,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 5,
+    "list_date": "2026-12-18",
+    "name": "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME"
+      ],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "KOREA TANGUN TRADING CORPORATION",
+      "number": "11599",
+      "score": 90,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA RYONGWANG TRADING CORPORATION",
+      "number": "9525",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "NAMCHONGANG TRADING CORPORATION",
+      "number": "11532",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "number": "30082",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "SECOND ACADEMY OF NATURAL SCIENCES",
+      "number": "12215",
+      "score": 68,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    5,
+    "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+    "payment 52293",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x873922025989902cf3a8889d44f0916eb784608b88a55cac5b3ca98d5d4f19d0",
+   "at": "2026-12-24 23:15:24",
+   "seconds": 9,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 5,
+    "name": "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "6863",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x0554de0cdfde56f69239b4cb0172dc9f46f521bd3be8b14c5db67168cc8820b5",
+   "at": "2026-12-24 23:15:38",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 5,
+    "list_date": "2026-12-18",
+    "name": "HIGUERA GUERRERO, Ismael",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "8378",
+    "1046"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x2904db65bcfd10c257524ef70ff3b8ae3e7bd278193ef353be0fc23e30dfff23",
+   "at": "2026-12-24 23:15:48",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 6,
+    "list_date": "2026-12-18",
+    "name": "JASIM, Latif Nusayyif",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: circa 1941"
+      ],
+      "name": "AL-DULAYMI, Latif Nusayyif Jasim",
+      "number": "7860",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "BARAKAT, Nasif",
+      "number": "24038",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "QASIR, Ali",
+      "number": "27273",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-JASIM, Walid Hussein",
+      "number": "44622",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-HAMIDAWI, Shaykh 'Adnan",
+      "number": "28690",
+      "score": 31,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-10-05"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "open_hold",
+   "args": [
+    6,
+    "JASIM, Latif Nusayyif",
+    "payment 8378",
+    "0x6A8D535452E043a1C037c701166D614306FF06F5"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x9d4e929bec5284b535fe6ff8d995a219a51eaa292fb6e53e3a266b492fb2d8e0",
+   "at": "2026-12-24 23:16:00",
+   "seconds": 12,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 6,
+    "name": "JASIM, Latif Nusayyif",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "49463",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x04a3577f8d95d3b38f142f92c0001cdfa05cbbe71838f389167d4b9fddbbbe07",
+   "at": "2026-12-24 23:16:12",
+   "seconds": 34,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 6,
+    "list_date": "2026-12-18",
+    "name": "JOINT STOCK COMPANY POLEMA",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NUMBER",
+       "SAME_NAME"
+      ],
+      "fits": [],
+      "name": "JOINT STOCK COMPANY POLEMA",
+      "number": "49247",
+      "score": 78,
+      "shared": [
+       "Registration Number 1027100684050 (Russia)",
+       "Tax ID No. 7105008070 (Russia)"
+      ]
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JOINT STOCK COMPANY PLASMA",
+      "number": "37777",
+      "score": 59,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JOINT STOCK COMPANY POLIMER",
+      "number": "46527",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JOINT STOCK COMPANY POLIMETALL",
+      "number": "43096",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "PUBLIC JOINT STOCK COMPANY POLYUS",
+      "number": "43097",
+      "score": 49,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "6863",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x574b8d2b94da8743f76abeaac39ca2fb5a4610d6fce9df3cea31ccc71a29f664",
+   "at": "2026-12-24 23:16:20",
+   "seconds": 21,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 7,
+    "list_date": "2026-12-18",
+    "name": "HIGUERA GUERRERO, Ismael",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    1,
+    "8801, 15655, 51392, 32498",
+    "one is missing"
+   ],
+   "want": "refused: compare the payee with every neighbour",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xdec919f7dc2c3dfc42178c9ed5bdf37381be4a51f64418cf5ea84b3277addf76",
+   "at": "2026-12-24 23:16:28",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "compare the payee with every neighbour that hold_file shows, and type all their entry numbers, separated by commas",
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    1,
+    "8801, 15655, 51392, 32498, 33452",
+    "rehearsal: compared all of them"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xc93e72aaaca270b6210f119834abbda3b6e1fedbed2518ef4d3625b2b4a5903c",
+   "at": "2026-12-24 23:16:36",
+   "seconds": 8,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 1,
+    "status": "RELEASED",
+    "valid_until": "2026-12-25T23:16:30Z"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "19175",
+    "1123"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x56889e054f2bfc000dba66616bc7f256c6e890cf67cea42eb72d0a55f4a74af1",
+   "at": "2026-12-24 23:16:46",
+   "seconds": 34,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 7,
+    "list_date": "2026-12-18",
+    "name": "NUTRISHOP, S.A.",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "NUEVA INDUSTRIA DE GANADEROS DE CULIACAN S.A. DE C.V.",
+      "number": "10366",
+      "score": 26,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GAZPROMNEFT TECHNOLOGICAL PARTNERSHIPS LIMITED LIABILITY COMPANY",
+      "number": "51590",
+      "score": 24,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "BREIHMATT, Salem ould",
+      "number": "32795",
+      "score": 22,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "ANDRESOV, Yuriy Nikolaevich",
+      "number": "35764",
+      "score": 22,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "INTRACORP COMPANY LIMITED",
+      "number": "50862",
+      "score": 22,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-16"
+   },
+   "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "12487",
+    "1116"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x5dc225b903cdf4d3b1e0b2ed0e313e5f6c0dc2afc4a9ecb54de2d8f66f014770",
+   "at": "2026-12-24 23:17:02",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 8,
+    "list_date": "2026-12-18",
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "48640",
+    "789"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x6a2c42ee27305baaddbe5ff9ac354367d3c9bb9c48ce83888b9f143f9b73c15e",
+   "at": "2026-12-24 23:17:11",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 8,
+    "list_date": "2026-12-18",
+    "name": "ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "YMV KREYN VE MAKINA SISTEMLERI SANAYI TICARET ANONIM SIRKETI",
+      "number": "52690",
+      "score": 48,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "OSHIDA PETROKIMYA URUNLERI SANAYI VE TICARET ANONIM SIRKETI",
+      "number": "58436",
+      "score": 43,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "OZKAYA OTOMOTIV MAMULLERI PAZARLAMA SANAYI VE TICARET ANONIM SIRKETI",
+      "number": "46634",
+      "score": 42,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "TAHA SAVUNMA SANAYI VE TICARET ANONIM SIRKETI",
+      "number": "50193",
+      "score": 42,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "BASLAM PETROL SANAYI VE TICARET ANONIM SIRKETI",
+      "number": "36009",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LIMITED LIABILITY COMPANY VELESSTORE",
+      "number": "47485",
+      "score": 0,
+      "shared": [
+       "Tax ID No. 7838098822 (Russia)"
+      ]
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2025-12-18"
+   },
+   "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    2,
+    "12486, 12483, 15678, 12784, 4108",
+    "rehearsal: compared all of them"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x9dd85cfd29e3a893308a870f9e337956fe5e951927ab12140df540193e1e821b",
+   "at": "2026-12-24 23:17:15",
+   "seconds": 12,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 2,
+    "status": "RELEASED",
+    "valid_until": "2026-12-25T23:17:05Z"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "54707",
+    "872"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x35e0fad7268aa74a79861ae88f6162e4bb6d7b647fa9f4046238b79d793f8e96",
+   "at": "2026-12-24 23:17:36",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 9,
+    "list_date": "2026-12-18",
+    "name": "ALBANESE, Francesca Paola",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NUMBER",
+       "SAME_NAME",
+       "SAME_BIRTH_DATE",
+       "SAME_BIRTH_YEAR_AND_PLACE",
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: 30 Mar 1977",
+       "place of birth: Ariano Irpino, Italy",
+       "nationality: Italy",
+       "address: Tunis, Tunisia"
+      ],
+      "name": "ALBANESE, Francesca Paola",
+      "number": "57795",
+      "score": 85,
+      "shared": [
+       "Passport YA4652441 (Italy)"
+      ]
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIZBALLAH",
+      "number": "4697",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "FAVELA LOPEZ, Francisco",
+      "number": "54667",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JONES, Sally-Anne Frances",
+      "number": "18630",
+      "score": 34,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "PRINCE HAPPINESS PLAZA CO. LTD.",
+      "number": "55864",
+      "score": 33,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-05-20"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "34558",
+    "884"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x68cdc8e2834b8516122f5fe809e2f73b817257123945732ad57c85f3568a8a6a",
+   "at": "2026-12-24 23:17:50",
+   "seconds": 33,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 9,
+    "list_date": "2026-12-18",
+    "name": "SECHIN, Ivan Igorevich",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: St. Petersburg, Russia",
+       "nationality: Russia",
+       "address: Moscow, Russia"
+      ],
+      "name": "SECHIN, Igor Ivanovich",
+      "number": "16692",
+      "score": 58,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "ISAYKIN, Alexey Ivanovich",
+      "number": "50248",
+      "score": 39,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHISHKIN, Andrei Nikolaevich",
+      "number": "36061",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHEIKIN, Artem Gennadyevich",
+      "number": "36866",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "SKRIABIN, Yevhen",
+      "number": "51309",
+      "score": 36,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-05-28"
+   },
+   "votes": {
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    3,
+    "16692, 50248, 36061, 36866, 51309",
+    "rehearsal: compared all of them"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x4958fbe14b99b8d220287b36093fc90021fde9759b245f86c3d17f9255788cf2",
+   "at": "2026-12-24 23:17:58",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 3,
+    "status": "RELEASED",
+    "valid_until": "2026-12-25T23:17:53Z"
+   },
+   "votes": {
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "22260",
+    "700"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xcad8003936aa3cf644bae0d72cfe27f5e167e793516506c0e2bbe58917564352",
+   "at": "2026-12-24 23:18:05",
+   "seconds": 29,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 10,
+    "list_date": "2026-12-18",
+    "name": "MAKHLUF, Ihab",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "MAKHLUF, Hafiz",
+      "number": "10569",
+      "score": 38,
+      "shared": []
+     },
+     {
+      "blocks": [
+       "SAME_BIRTH_DATE"
+      ],
+      "fits": [
+       "born: 21 Jan 1973",
+       "address: Damascus, Syria"
+      ],
+      "name": "MAKHLUF, Iyad",
+      "number": "22259",
+      "score": 38,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "MAKHLUF, Rami",
+      "number": "10725",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "MAKHLUF, Talal Shafiq",
+      "number": "20952",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-DULAYMI, Ahmad Khalaf Shabib",
+      "number": "11884",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2025-06-30"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "40205",
+    "1123"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x01a3663fe3b86753b3d7fc1bd0394d763070d9c2089bd12780dc09defc8b91cd",
+   "at": "2026-12-24 23:18:24",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 10,
+    "list_date": "2026-12-18",
+    "name": "KIM, Myong Chol",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "12211",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "17614",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Song Chol",
+      "number": "19531",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong-chol",
+      "number": "22702",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong Chol",
+      "number": "22996",
+      "score": 64,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-16"
+   },
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "22263",
+    "700"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x774d38f4a3b7e3c7c341c09008369bca1d5ee881b6f5cfc12cc75c87ac794842",
+   "at": "2026-12-24 23:18:30",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 11,
+    "list_date": "2026-12-18",
+    "name": "AL-AJNIHAH",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "WINGS PRIVATE JSC",
+      "number": "29052",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-FADEL EXCHANGE AND MONEY TRANSFER COMPANY",
+      "number": "43416",
+      "score": 43,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "CHAM WINGS AIRLINES",
+      "number": "21244",
+      "score": 39,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-JUHNI, 'Abd Al-Rahman Muhammad Zafir Al-Dubaysi",
+      "number": "16499",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-KA'BI, Sa'd bin Sa'd Muhammad Shariyan",
+      "number": "18047",
+      "score": 37,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2025-06-30"
+   },
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    4,
+    "12211, 17614, 19531, 22702, 22996",
+    "rehearsal: compared all of them"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xcc8a40d18da3418d882caae1ed5b25dabac1302caa0b592332986f119e311f49",
+   "at": "2026-12-24 23:18:32",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 4,
+    "status": "RELEASED",
+    "valid_until": "2026-12-25T23:18:27Z"
+   },
+   "votes": {
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "24143",
+    "929"
+   ],
+   "want": "refused: NOT_IN_FILE",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xa8918cf65552d794dd05fc30d07883d8ab90481d11ca32bf118e115f0e79f912",
+   "at": "2026-12-24 23:18:46",
+   "seconds": 16,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "NOT_IN_FILE: this change file does not remove this entry number, or has it more than once; nothing was stored",
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "31212",
+    "930"
+   ],
+   "want": "refused: NO_FILE",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x08dcd72ef840a175e0e43025ab240cf2dbcf60850a31a7ee33a12c1d6639a768",
+   "at": "2026-12-24 23:18:58",
+   "seconds": 12,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "NO_FILE: the Treasury has no change file with this publication number; nothing was stored",
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "9639",
+    "929"
+   ],
+   "want": "refused: NOT_SDN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x90532f143c12f75115306876bd35d7c84db092b2f6d33b298c9d35fc988e5d8f",
+   "at": "2026-12-24 23:19:10",
+   "seconds": 12,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "NOT_SDN: this change file removes the entry from another list, not from the SDN List; nothing was stored",
+   "votes": {
+    "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "52293",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x8fe6840895af704989095554bf8b273dd5c6d8fa73f7cdb02e0a679d66296a14",
+   "at": "2026-12-24 23:19:16",
+   "seconds": 42,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 11,
+    "list_date": "2026-12-18",
+    "name": "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME"
+      ],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "KOREA TANGUN TRADING CORPORATION",
+      "number": "11599",
+      "score": 90,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA RYONGWANG TRADING CORPORATION",
+      "number": "9525",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "NAMCHONGANG TRADING CORPORATION",
+      "number": "11532",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "number": "30082",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "SECOND ACADEMY OF NATURAL SCIENCES",
+      "number": "12215",
+      "score": 68,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "52327",
+    "929"
+   ],
+   "want": "refused: OTHER_TYPE",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x024bc5a0e60f490b157a46872a6074f8ca132133312138b6c233def5925a3cee",
+   "at": "2026-12-24 23:19:21",
+   "seconds": 11,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "OTHER_TYPE: this entry is a ship or an aircraft; this contract is about persons and companies; nothing was stored",
+   "votes": {
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    5,
+    "11599, 9525, 11532, 30082, 12215",
+    "rehearsal: compared all of them"
+   ],
+   "want": "refused: not released: SAME_NAME:11599",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xb4ba5545c140ccc0204922848ba06e212f1ae0eca0eaf187ca7544aadc438349",
+   "at": "2026-12-24 23:19:24",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "not released: SAME_NAME:11599",
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "read_removal",
+   "args": [
+    "8378",
+    "1046"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x9842a30d433dfc7959e53c50a0a098f43903ae482b4c96b05b69fa2aa31ee6da",
+   "at": "2026-12-24 23:19:46",
+   "seconds": 21,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 12,
+    "list_date": "2026-12-18",
+    "name": "JASIM, Latif Nusayyif",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: circa 1941"
+      ],
+      "name": "AL-DULAYMI, Latif Nusayyif Jasim",
+      "number": "7860",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "BARAKAT, Nasif",
+      "number": "24038",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "QASIR, Ali",
+      "number": "27273",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-JASIM, Walid Hussein",
+      "number": "44622",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-HAMIDAWI, Shaykh 'Adnan",
+      "number": "28690",
+      "score": 31,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-10-05"
+   },
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "8397",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xcd26aea50d7baa465c1a39e92eaf62fdebd8a666178da9c654b8f1a9f54a270c",
+   "at": "2026-12-24 23:19:47",
+   "seconds": 26,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 12,
+    "list_date": "2026-12-18",
+    "name": "REYNOLDS AND WILSON, LTD.",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTIU REINOLDS",
+      "number": "50269",
+      "score": 42,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "REINOLDS INZHINIRING",
+      "number": "50270",
+      "score": 38,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "WANG, Yunhe",
+      "number": "43421",
+      "score": 34,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JOSEPH, Wilson",
+      "number": "46475",
+      "score": 34,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JAMES WILSON, Alejandro Antonio",
+      "number": "54686",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "call": "release",
+   "args": [
+    6,
+    "7860, 24038, 27273, 44622, 28690",
+    "rehearsal: compared all of them"
+   ],
+   "want": "refused: not released: SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:7860",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x8894791d9fbe6b213bf88f66554caf83e24d2eb591194c4f0a22a1830d0e94a8",
+   "at": "2026-12-24 23:19:54",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "not released: SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:7860",
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "12751",
+    "1116"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xb75946ef6645934518308ac3e3d69938689e8e2caaf0f906b77dedcb11245200",
+   "at": "2026-12-24 23:20:17",
+   "seconds": 30,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 13,
+    "list_date": "2026-12-18",
+    "name": "TORRES FELIX, Manuel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "FELIX FELIX, Victor Manuel",
+      "number": "15016",
+      "score": 61,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Sinaloa, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "TORRES FELIX, Javier",
+      "number": "10351",
+      "score": 54,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "ALVAREZ VAZQUEZ, Jose Gerardo",
+      "number": "11240",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "ALCARAZ MORALES, Wilder de Jesus",
+      "number": "50638",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "citizenship: Mexico"
+      ],
+      "name": "FELIX BELTRAN, Victor Manuel",
+      "number": "16553",
+      "score": 52,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "8397",
+    "929"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xa8448c145da6a3a801df6ba65da6ae18e536d7d89cf2c75ac0971b700b61a7ce",
+   "at": "2026-12-24 23:20:42",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 14,
+    "list_date": "2026-12-18",
+    "name": "REYNOLDS AND WILSON, LTD.",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTIU REINOLDS",
+      "number": "50269",
+      "score": 42,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "REINOLDS INZHINIRING",
+      "number": "50270",
+      "score": 38,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "WANG, Yunhe",
+      "number": "43421",
+      "score": 34,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JOSEPH, Wilson",
+      "number": "46475",
+      "score": 34,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "JAMES WILSON, Alejandro Antonio",
+      "number": "54686",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "votes": {
+    "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "read_removal",
+   "args": [
+    "12751",
+    "1116"
+   ],
+   "want": "REMOVED",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x4d8e6820a96b9528df18e1fdad66fb696dbb976d9b958c85a0189e9432e9bcc6",
+   "at": "2026-12-24 23:21:08",
+   "seconds": 25,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "fact_id": 15,
+    "list_date": "2026-12-18",
+    "name": "TORRES FELIX, Manuel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "FELIX FELIX, Victor Manuel",
+      "number": "15016",
+      "score": 61,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Sinaloa, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "TORRES FELIX, Javier",
+      "number": "10351",
+      "score": 54,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "ALVAREZ VAZQUEZ, Jose Gerardo",
+      "number": "11240",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "ALCARAZ MORALES, Wilder de Jesus",
+      "number": "50638",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "citizenship: Mexico"
+      ],
+      "name": "FELIX BELTRAN, Victor Manuel",
+      "number": "16553",
+      "score": 52,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "open_hold",
+   "args": [
+    5,
+    "HIGUERA GUERRERO, Ismael",
+    "invoice 2",
+    "0x4eA30b1cAce4B6bfc0c0A600a4f4e627CD95b1aA"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xb20e69e55eaf61d04985fbe380b51d24a6fa433597fe21db5db87e6927910ba5",
+   "at": "2026-12-24 23:21:16",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 2,
+    "name": "HIGUERA GUERRERO, Ismael",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "release",
+   "args": [
+    2,
+    "8801, 15655, 51392, 32498, 33452",
+    "easy case"
+   ],
+   "want": "refused: not released: NOT_READ_TWICE_24_HOURS_APART",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0x76ae4c20c1f33802fdfaed1d412b90eb2de8b599dd07ee3f6f2f3450b15f2834",
+   "at": "2026-12-24 23:21:24",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "result": "not released: NOT_READ_TWICE_24_HOURS_APART, NOT_READ_SINCE_THE_HOLD",
+   "votes": {
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+    "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "open_hold",
+   "args": [
+    4,
+    "USTINOV, Vladimir Vasilyevich",
+    "invoice 3",
+    "0x4eA30b1cAce4B6bfc0c0A600a4f4e627CD95b1aA"
+   ],
+   "want": "OPEN",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xd4048c58299332738dc2d96eb5312ea51f9908014988306b4ecbf5a77445e692",
+   "at": "2026-12-24 23:21:31",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 3,
+    "name": "USTINOV, Vladimir Vasilyevich",
+    "status": "OPEN"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "call": "keep",
+   "args": [
+    1,
+    "easy case"
+   ],
+   "want": "KEPT",
+   "ok": true,
+   "failed_outside": false,
+   "tx": "0xdaec6bc4ba612db0e6135303ebf9e5c000f481cd1a25efe0f739996b95375f83",
+   "at": "2026-12-24 23:21:39",
+   "seconds": 7,
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "result": {
+    "hold_id": 1,
+    "status": "KEPT"
+   },
+   "votes": {
+    "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+    "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+   }
+  }
+ ],
+ "views": [
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 1"
+   ],
+   "want": "HOLD",
+   "ok": true,
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 1,
+    "valid_until": "",
+    "why": "OPEN"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "hold_file",
+   "args": [
+    1
+   ],
+   "want": [
+    "NOT_READ_AS_REMOVED"
+   ],
+   "ok": true,
+   "result": {
+    "first_reading": null,
+    "hold": {
+     "after": 3,
+     "at": "2026-12-24T23:14:41Z",
+     "entry_number": "31212",
+     "fact": 1,
+     "id": 1,
+     "kept": null,
+     "name": "SOUTHFRONT",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "invoice 1",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": null,
+    "listed": {
+     "at": "2026-12-24T23:12:16Z",
+     "fact": 1,
+     "list_date": "2026-12-18"
+    },
+    "missing": [
+     "NOT_READ_AS_REMOVED"
+    ],
+    "neighbours": []
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    1
+   ],
+   "want": [],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:12:16Z",
+     "fact": 1,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798153936
+    },
+    "hold": {
+     "after": 1,
+     "at": "2026-12-24T23:12:41Z",
+     "entry_number": "6863",
+     "fact": 1,
+     "id": 1,
+     "kept": null,
+     "name": "HIGUERA GUERRERO, Ismael",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 6863",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:16:02Z",
+     "fact": 7,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154162
+    },
+    "listed": null,
+    "missing": [],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 6863"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 1,
+    "valid_until": "2026-12-25T23:16:30Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    2
+   ],
+   "want": [],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:12:48Z",
+     "fact": 2,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798153968
+    },
+    "hold": {
+     "after": 2,
+     "at": "2026-12-24T23:13:18Z",
+     "entry_number": "12487",
+     "fact": 2,
+     "id": 2,
+     "kept": null,
+     "name": "RODRIGUEZ OLIVERA, Miguel",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 12487",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:16:39Z",
+     "fact": 8,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798154199
+    },
+    "listed": null,
+    "missing": [],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 12487"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 2,
+    "valid_until": "2026-12-25T23:17:05Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    3
+   ],
+   "want": [],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:13:29Z",
+     "fact": 3,
+     "publication": "884",
+     "published": "2026-05-28",
+     "seconds": 1798154009
+    },
+    "hold": {
+     "after": 3,
+     "at": "2026-12-24T23:13:59Z",
+     "entry_number": "34558",
+     "fact": 3,
+     "id": 3,
+     "kept": null,
+     "name": "SECHIN, Ivan Igorevich",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 34558",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:17:19Z",
+     "fact": 9,
+     "publication": "884",
+     "published": "2026-05-28",
+     "seconds": 1798154239
+    },
+    "listed": null,
+    "missing": [],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: St. Petersburg, Russia",
+       "nationality: Russia",
+       "address: Moscow, Russia"
+      ],
+      "name": "SECHIN, Igor Ivanovich",
+      "number": "16692",
+      "score": 58,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "ISAYKIN, Alexey Ivanovich",
+      "number": "50248",
+      "score": 39,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHISHKIN, Andrei Nikolaevich",
+      "number": "36061",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "SHEIKIN, Artem Gennadyevich",
+      "number": "36866",
+      "score": 36,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "SKRIABIN, Yevhen",
+      "number": "51309",
+      "score": 36,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 34558"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 3,
+    "valid_until": "2026-12-25T23:17:53Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    4
+   ],
+   "want": [],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:14:06Z",
+     "fact": 4,
+     "publication": "1123",
+     "published": "2026-12-16",
+     "seconds": 1798154046
+    },
+    "hold": {
+     "after": 4,
+     "at": "2026-12-24T23:14:32Z",
+     "entry_number": "40205",
+     "fact": 4,
+     "id": 4,
+     "kept": null,
+     "name": "KIM, Myong Chol",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 40205",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:18:01Z",
+     "fact": 10,
+     "publication": "1123",
+     "published": "2026-12-16",
+     "seconds": 1798154281
+    },
+    "listed": null,
+    "missing": [],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "12211",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Yong Chol",
+      "number": "17614",
+      "score": 67,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Song Chol",
+      "number": "19531",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong-chol",
+      "number": "22702",
+      "score": 64,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KIM, Tong Chol",
+      "number": "22996",
+      "score": 64,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 40205"
+   ],
+   "want": "RELEASED",
+   "ok": true,
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 4,
+    "valid_until": "2026-12-25T23:18:27Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    5
+   ],
+   "want": [
+    "SAME_NAME:11599"
+   ],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:14:39Z",
+     "fact": 5,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154079
+    },
+    "hold": {
+     "after": 5,
+     "at": "2026-12-24T23:15:18Z",
+     "entry_number": "52293",
+     "fact": 5,
+     "id": 5,
+     "kept": null,
+     "name": "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 52293",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:18:35Z",
+     "fact": 11,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154315
+    },
+    "listed": null,
+    "missing": [
+     "SAME_NAME:11599"
+    ],
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME"
+      ],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "KOREA TANGUN TRADING CORPORATION",
+      "number": "11599",
+      "score": 90,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA RYONGWANG TRADING CORPORATION",
+      "number": "9525",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "NAMCHONGANG TRADING CORPORATION",
+      "number": "11532",
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "number": "30082",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "address: Pyongyang, Korea, North"
+      ],
+      "name": "SECOND ACADEMY OF NATURAL SCIENCES",
+      "number": "12215",
+      "score": 68,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 52293"
+   ],
+   "want": "HOLD",
+   "ok": true,
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 5,
+    "valid_until": "",
+    "why": "OPEN"
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "hold_file",
+   "args": [
+    6
+   ],
+   "want": [
+    "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:7860"
+   ],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:15:26Z",
+     "fact": 6,
+     "publication": "1046",
+     "published": "2026-10-05",
+     "seconds": 1798154126
+    },
+    "hold": {
+     "after": 6,
+     "at": "2026-12-24T23:15:50Z",
+     "entry_number": "8378",
+     "fact": 6,
+     "id": 6,
+     "kept": null,
+     "name": "JASIM, Latif Nusayyif",
+     "opener": "0x9e2aeaa70f75b7b676c35a702dcb1ed8b076550c",
+     "payment_ref": "payment 8378",
+     "person": "0x6a8d535452e043a1c037c701166d614306ff06f5",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:19:27Z",
+     "fact": 12,
+     "publication": "1046",
+     "published": "2026-10-05",
+     "seconds": 1798154367
+    },
+    "listed": null,
+    "missing": [
+     "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:7860"
+    ],
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: circa 1941"
+      ],
+      "name": "AL-DULAYMI, Latif Nusayyif Jasim",
+      "number": "7860",
+      "score": 69,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "BARAKAT, Nasif",
+      "number": "24038",
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "QASIR, Ali",
+      "number": "27273",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-JASIM, Walid Hussein",
+      "number": "44622",
+      "score": 35,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "AL-HAMIDAWI, Shaykh 'Adnan",
+      "number": "28690",
+      "score": 31,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0x062706Fa59860D57F8b9b029b533FBB1E7c90357",
+   "view": "payment",
+   "args": [
+    "0x9E2AEaA70f75B7b676c35a702dcB1ed8B076550c",
+    "payment 8378"
+   ],
+   "want": "HOLD",
+   "ok": true,
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 6,
+    "valid_until": "",
+    "why": "OPEN"
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "get_fact",
+   "args": [
+    11
+   ],
+   "want": true,
+   "ok": true,
+   "result": {
+    "at": "2026-12-24T23:18:07Z",
+    "by": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+    "entries": 19635,
+    "entry_number": "22263",
+    "id": 11,
+    "list_date": "2026-12-18",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "number": "29052",
+      "record": {
+       "names": [
+        "WINGS PRIVATE JSC",
+        "WINGS PRIVATE JOINT STOCK COMPANY",
+        "AL-AJNAHA PRIVATE JOINT STOCK COMPANY",
+        "WINGS COMPANY"
+       ],
+       "number": "29052",
+       "papers": [
+        [
+         "Organization Type",
+         "Real estate activities with own or leased property",
+         ""
+        ]
+       ],
+       "programs": [
+        "PAARSSR-EO13894"
+       ],
+       "rows": [
+        [
+         "address",
+         "Rural Damascus, Syria"
+        ]
+       ],
+       "type": "Entity"
+      },
+      "score": 70,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "number": "43416",
+      "record": {
+       "names": [
+        "AL-FADEL EXCHANGE AND MONEY TRANSFER COMPANY",
+        "AL-FADEL MONEY TRANSFER AND EXCHANGE PRIVATE JSC",
+        "AL-FADEL EXCHANGE PRIVATE JOINT STOCK COMPANY",
+        "AL-FADEL EXCHANGE AND INTERNATIONAL TRANSFER COMPANY"
+       ],
+       "number": "43416",
+       "papers": [
+        [
+         "Website",
+         "https://alfadelex.com",
+         ""
+        ]
+       ],
+       "programs": [
+        "PAARSSR-EO13894"
+       ],
+       "rows": [
+        [
+         "address",
+         "Al-Fardous Street, Damascus, Syria"
+        ],
+        [
+         "address",
+         "March 8th Street, Al-Sarraj Building, Ground Floor, Lattakia, Syria"
+        ],
+        [
+         "address",
+         "Al-Express Street, Al-Farqan Quarter, Aleppo, Syria"
+        ],
+        [
+         "address",
+         "Al-Mazza Highway, Damascus, Syria"
+        ],
+        [
+         "address",
+         "Sayyida Zeynab, Damascus, Syria"
+        ],
+        [
+         "address",
+         "Main Street, Jeremana, Damascus, Syria"
+        ]
+       ],
+       "type": "Entity"
+      },
+      "score": 43,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "number": "21244",
+      "record": {
+       "names": [
+        "CHAM WINGS AIRLINES",
+        "AJNEHAT AL SHAM",
+        "SHAM WING AIRLINES",
+        "CHAM WINGS",
+        "AL-SHAM WINGS"
+       ],
+       "number": "21244",
+       "papers": [
+        [
+         "Registration ID",
+         "14683",
+         "Syria"
+        ],
+        [
+         "Secondary sanctions risk",
+         "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+         ""
+        ]
+       ],
+       "programs": [
+        "SDGT"
+       ],
+       "rows": [
+        [
+         "address",
+         "Al Fardous Street, Damascus, Syria"
+        ],
+        [
+         "address",
+         "Saadoon Street, Baghdad, Iraq"
+        ],
+        [
+         "address",
+         "8 March Street, Lattakia, Syria"
+        ],
+        [
+         "address",
+         "Hai Al Gharbi-Alraees Street, Kamishli, Syria"
+        ],
+        [
+         "address",
+         "P.O. Box 1620 Tal-Kurdi, Adra, Damascus, Syria"
+        ],
+        [
+         "remark",
+         "(Linked To: SHAMMOUT, Issam)"
+        ]
+       ],
+       "type": "Entity"
+      },
+      "score": 39,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "number": "16499",
+      "record": {
+       "names": [
+        "AL-JUHNI, 'Abd Al-Rahman Muhammad Zafir Al-Dubaysi",
+        "AL-JAHNI, 'Abd Al-Rahman Muhammad Zafir al-Dubaysi",
+        "AL-JAHANI, 'Abd Al-Rahman Muhammad Zafir al-Dubaysi",
+        "AL-JUHANI, 'Abd Al-Rahman Muhammad Zafir al-Dubaysi",
+        "ALJAHANI, Abdulrhman Mohammed D.",
+        "AL-JAHANI, Abd al-Rahman Muhammad Zafir al-Dabisi",
+        "AL-JAHNI, 'Abd al-Rahman Muhammad Thafir",
+        "AL-JUHANI, Abd al-Rahman Muhammad",
+        "AL-SAUDI, Abu Wafa",
+        "ABU AL-WAFA'",
+        "ABU ANAS"
+       ],
+       "number": "16499",
+       "papers": [
+        [
+         "National ID No.",
+         "1027508157",
+         "Saudi Arabia"
+        ],
+        [
+         "Passport",
+         "F508591",
+         "Saudi Arabia"
+        ],
+        [
+         "Secondary sanctions risk",
+         "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+         ""
+        ]
+       ],
+       "programs": [
+        "SDGT"
+       ],
+       "rows": [
+        [
+         "born",
+         "04 Dec 1971"
+        ],
+        [
+         "born",
+         "1977"
+        ],
+        [
+         "place of birth",
+         "Kharj, Saudi Arabia"
+        ],
+        [
+         "nationality",
+         "Saudi Arabia"
+        ]
+       ],
+       "type": "Individual"
+      },
+      "score": 37,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "number": "18047",
+      "record": {
+       "names": [
+        "AL-KA'BI, Sa'd bin Sa'd Muhammad Shariyan",
+        "AL-KA'BI, Sa'd Bin Sa'd Muhammad Shiryan",
+        "AL-KA'BI, Sa'd Sa'd Muhammad Shiryan",
+        "AL-KA'BI, Sa'd al-Sharyan",
+        "Abu Haza'",
+        "Abu Hazza'",
+        "'Umar al-Afghani",
+        "Abu Sa'd",
+        "Abu Suad"
+       ],
+       "number": "18047",
+       "papers": [
+        [
+         "Passport",
+         "00966737",
+         "Qatar"
+        ],
+        [
+         "Gender",
+         "Male",
+         ""
+        ],
+        [
+         "Secondary sanctions risk",
+         "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+         ""
+        ]
+       ],
+       "programs": [
+        "SDGT"
+       ],
+       "rows": [
+        [
+         "born",
+         "15 Feb 1972"
+        ],
+        [
+         "nationality",
+         "Qatar"
+        ],
+        [
+         "address",
+         "Qatar"
+        ],
+        [
+         "remark",
+         "(Linked To: AL QA'IDA)"
+        ]
+       ],
+       "type": "Individual"
+      },
+      "score": 37,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "publication": "700",
+    "published": "2025-06-30",
+    "removed": {
+     "names": [
+      "AL-AJNIHAH",
+      "AJJNEHA",
+      "AL-AJNIHAH PRIVATE JOINT STOCK CORPORATION",
+      "AL-AGNEHA COMPANY"
+     ],
+     "number": "22263",
+     "papers": [],
+     "programs": [
+      "SYRIA"
+     ],
+     "rows": [
+      [
+       "address",
+       "Damascus, Syria"
+      ],
+      [
+       "linked to",
+       "ABBAS, Muhammad (Owned or Controlled By)"
+      ]
+     ],
+     "type": "Entity"
+    },
+    "searched": []
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "hold_file",
+   "args": [
+    2
+   ],
+   "want": [
+    "NOT_READ_TWICE_24_HOURS_APART",
+    "NOT_READ_SINCE_THE_HOLD"
+   ],
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:15:15Z",
+     "fact": 5,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154115
+    },
+    "hold": {
+     "after": 15,
+     "at": "2026-12-24T23:21:11Z",
+     "entry_number": "6863",
+     "fact": 5,
+     "id": 2,
+     "kept": null,
+     "name": "HIGUERA GUERRERO, Ismael",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "invoice 2",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:15:15Z",
+     "fact": 5,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154115
+    },
+    "listed": null,
+    "missing": [
+     "NOT_READ_TWICE_24_HOURS_APART",
+     "NOT_READ_SINCE_THE_HOLD"
+    ],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "hold_file",
+   "args": [
+    3
+   ],
+   "want": true,
+   "ok": true,
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:14:50Z",
+     "fact": 4,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154090
+    },
+    "hold": {
+     "after": 15,
+     "at": "2026-12-24T23:21:26Z",
+     "entry_number": "36397",
+     "fact": 4,
+     "id": 3,
+     "kept": null,
+     "name": "USTINOV, Vladimir Vasilyevich",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "invoice 3",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-24T23:14:50Z",
+     "fact": 4,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154090
+    },
+    "listed": null,
+    "missing": [
+     "NOT_READ_TWICE_24_HOURS_APART",
+     "NOT_READ_SINCE_THE_HOLD",
+     "SAME_NAME:24143",
+     "SAME_BIRTH_DATE:24143",
+     "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:24143"
+    ],
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME",
+       "SAME_BIRTH_DATE",
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: 25 Feb 1953",
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "USTINOV, Vladimir Vasilyevich",
+      "number": "24143",
+      "score": 81,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KONSTANTINOV, Vladimir Andreyevich",
+      "number": "16648",
+      "score": 50,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "SHAMANOV, Vladimir Anatolievich",
+      "number": "37392",
+      "score": 47,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "BOGDANOV, Vladimir Mikhaylovich",
+      "number": "32754",
+      "score": 46,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "IVANOV, Vladimir Valeryevich",
+      "number": "35621",
+      "score": 46,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 1"
+   ],
+   "want": "KEPT",
+   "ok": true,
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 1,
+    "valid_until": "",
+    "why": "KEPT"
+   }
+  }
+ ],
+ "totals": {
+  "by_outcome": {
+   "LISTED": 1,
+   "LISTED_CYBER": 2,
+   "REMOVED": 12
+  },
+  "facts": 15,
+  "holds": 3,
+  "newest_list": "2026-12-18"
+ },
+ "rehearsal_totals": {
+  "by_outcome": {
+   "REMOVED": 12
+  },
+  "facts": 12,
+  "holds": 6,
+  "newest_list": "2026-12-18"
+ }
+}
