@@ -18,7 +18,7 @@ from studio import ACCTS, _backoff, _fees, log, result, wait  # noqa: E402
 
 CHECKS = [("31212", "LISTED_CYBER"), ("36216", "LISTED_CYBER"), ("49247", "LISTED"), ("999999", "refused: NOT_ON_LIST"), ("15084", "refused: OTHER_TYPE"), ("6863", "refused: NOT_ON_LIST")]
 # (entry number, change file, expected, the blocks that must be there)
-REMOVALS = [("36397", "929", "REMOVED", {"24143": ["SAME_NAME_AND_DATE"]}), ("6863", "929", "REMOVED", {}), ("49463", "929", "REMOVED", {"49247": ["SAME_NUMBER"]}), ("48640", "789", "REMOVED", {}),
+REMOVALS = [("36397", "929", "REMOVED", {"24143": ["SAME_NAME_AND_DATE"]}), ("6863", "929", "REMOVED", {}), ("49463", "929", "REMOVED", {"49247": ["SAME_NUMBER"]}), ("19175", "1123", "REMOVED", {}), ("48640", "789", "REMOVED", {}),
             ("54707", "872", "REMOVED", {"57795": ["SAME_NUMBER", "SAME_NAME_AND_DATE"]}), ("24143", "929", "refused: NOT_IN_FILE", {}), ("31212", "930", "refused: NO_FILE", {}), ("9639", "929", "refused: NOT_SDN", {}),
             ("52327", "929", "refused: OTHER_TYPE", {})]
 # Whole releases: (entry number, change file, name, what the model must say SAME about)

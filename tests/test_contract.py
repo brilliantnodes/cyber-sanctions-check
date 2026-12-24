@@ -159,6 +159,8 @@ def test_a_hold_does_not_become_released_by_itself(desk):
     assert desk.payment() == ("RELEASED", "RELEASED")
     desk.removal(GONE, FILE)
     assert desk.payment() == ("RELEASED", "RELEASED")
+    r = desk.removal(the_list(ORBITAL.but(number="70004", name="COMPLETELY OTHER", aka=(), papers=())), FILE)["neighbours"]
+    assert (r[-1]["number"], r[-1]["blocks"]) == ("70004", []) and desk.payment() == ("HOLD", "NEW_NEIGHBOUR")          # the last of them, with the same website only
 
 
 def test_a_reading_that_finds_the_entry_on_the_list(desk):

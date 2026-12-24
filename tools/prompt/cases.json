@@ -16791,5 +16791,5243 @@
 }
 ]
 ]
+],
+"new_neighbours": [
+[
+"new-47352",
+{
+"41187": "OPEN",
+"49389": "OPEN",
+"54749": "OPEN",
+"44659": "OPEN",
+"19892": "OPEN"
+},
+{
+"number": "47352",
+"type": "Individual",
+"names": [
+"MIN, Tin Latt"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"15 Jun 1968"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+],
+[
+"linked to",
+"ZAW, Thein Win (Family member of)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"5/MAYANAN012759",
+"Burma"
+],
+[
+"Gender",
+"Female",
+""
+]
+]
+},
+[
+{
+"number": "41187",
+"type": "Individual",
+"names": [
+"LATT, Tun Min"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"06 Feb 1969"
+],
+[
+"place of birth",
+"Yangon, Burma"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"201, Tetkatho Yeikmon Condo-C, New University Avenue, Bahan Township, Yangon, 11201, Burma"
+],
+[
+"address",
+"45 Zayathukha Road, 54-Thuwunna Thingangyun Township, Yangon, 11072, Burma"
+]
+],
+"papers": [
+[
+"National ID No.",
+"12/DAGANAN004114",
+"Burma"
+],
+[
+"Passport",
+"ME444441",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "49389",
+"type": "Entity",
+"names": [
+"JOINT STOCK COMPANY OLOVYANNAYA RUDNAYA KOMPANIYA",
+"JSC ORK",
+"TIN MINING COMPANY"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"ul. Lenina 26A, Gorny, 682707, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1102717000198",
+"Russia"
+],
+[
+"Tax ID No.",
+"2717017562",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "54749",
+"type": "Individual",
+"names": [
+"WIN, Tin",
+"WIN, Saw Tin"
+],
+"programs": [
+"BURMA-EO14014",
+"TCO"
+],
+"rows": [
+[
+"born",
+"25 Jul 1969"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+],
+[
+"remark",
+"(Linked To: KAREN NATIONAL ARMY)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"3/Mawata(N)038002",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "44659",
+"type": "Individual",
+"names": [
+"TUN, Zaw Min",
+"HTUN, Zaw Min"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"20 Jul 2001"
+],
+[
+"place of birth",
+"Burma"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+]
+],
+"papers": [
+[
+"National ID No.",
+"9/PABATHA(N)010135",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "19892",
+"type": "Entity",
+"names": [
+"ISIL-YEMEN",
+"ISLAMIC STATE OF IRAQ AND THE LEVANT-YEMEN",
+"ISLAMIC STATE OF IRAQ AND THE LEVANT IN YEMEN",
+"ISLAMIC STATE IN YEMEN",
+"ISIS IN YEMEN",
+"WILAYAT AL-YEMEN",
+"PROVINCE OF YEMEN"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Yemen"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-35738",
+{
+"32292": "OPEN",
+"27225": "OPEN",
+"55454": "OPEN",
+"32370": "OPEN",
+"11277": "OPEN"
+},
+{
+"number": "35738",
+"type": "Individual",
+"names": [
+"OO, Aung Hlaing"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"11 Jun 1977"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+]
+],
+"papers": [
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+[
+{
+"number": "32292",
+"type": "Individual",
+"names": [
+"OO, Aung Naing",
+"OO, U Aung Naing",
+"KYAW, Kyaw"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"13 Oct 1962"
+],
+[
+"born",
+"09 Jun 1969"
+],
+[
+"place of birth",
+"Kyaukse, Burma"
+],
+[
+"place of birth",
+"Hkamti, Burma"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"citizenship",
+"Burma"
+],
+[
+"address",
+"L 103 Kanyeikthar Lane 6 FMI City, Rangoon, Burma"
+],
+[
+"title",
+"Minister for Investment and Foreign Economic Relations"
+]
+],
+"papers": [
+[
+"National ID No.",
+"7PAKHANAN013345",
+"Burma"
+],
+[
+"National ID No.",
+"5SAKANAN017289",
+"Burma"
+],
+[
+"Passport",
+"DM002656",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "27225",
+"type": "Individual",
+"names": [
+"HLAING, Min Aung"
+],
+"programs": [
+"BURMA-EO14014",
+"GLOMAG"
+],
+"rows": [
+[
+"born",
+"03 Jul 1956"
+],
+[
+"place of birth",
+"Dawei, Burma"
+],
+[
+"address",
+"Burma"
+]
+],
+"papers": [
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "55454",
+"type": "Individual",
+"names": [
+"OO, Aung Ko Ko"
+],
+"programs": [
+"BURMA-EO14014",
+"DPRK"
+],
+"rows": [
+[
+"born",
+"10 Jan 1971"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+],
+[
+"remark",
+"(Linked To: ROYAL SHUNE LEI COMPANY LIMITED)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"12/THAKATA(N)005901",
+"Burma"
+],
+[
+"Passport",
+"MI210885",
+"Burma"
+],
+[
+"Secondary sanctions risk",
+"North Korea Sanctions Regulations, sections 510.201 and 510.210",
+""
+],
+[
+"Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+"North Korea Sanctions Regulations section 510.214",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "32370",
+"type": "Individual",
+"names": [
+"AUNG, Hlaing Bwar",
+"AUNG, U Hlaing Bwar"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"born",
+"22 May 1993"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"address",
+"Burma"
+]
+],
+"papers": [
+[
+"National ID No.",
+"9PAOULAN025759",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "11277",
+"type": "Individual",
+"names": [
+"HLA, Aung",
+"BANG, Ah",
+"PANG, Ah",
+"AUNG, U Hl",
+"HLA AUNG"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"09 Feb 1969"
+],
+[
+"nationality",
+"Burma"
+],
+[
+"citizenship",
+"Burma"
+],
+[
+"address",
+"No. 7, Corner of Inya Road & Oo Yin Street, Ward. 10, Kamayut, Yangon, Burma"
+],
+[
+"remark",
+"(Linked To: YANGON AIRWAYS COMPANY LIMITED; Linked To: TET KHAM CONSTRUCTION COMPANY LIMITED; Linked To: TET KHAM GEMS CO., LTD.)"
+]
+],
+"papers": [
+[
+"Passport",
+"706634",
+"Burma"
+],
+[
+"Passport",
+"497797",
+"Burma"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+}
+]
+],
+[
+"new-46628",
+{
+"49346": "OPEN"
+},
+{
+"number": "46628",
+"type": "Entity",
+"names": [
+"MEGASAN ELEKTRONIK TICARET VE SANAYI ANONIM SIRKETI"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"One Block Umraniye Blok, No:16-72 Fatih Sultan Mahallesi, Istanbul, 34771, Turkey"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"361943",
+"Turkey"
+],
+[
+"Tax ID No.",
+"6130759760",
+"Turkey"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+[
+{
+"number": "49346",
+"type": "Entity",
+"names": [
+"TAKSAN MAKINA SANAYI VE TICARET ANONIM SIRKETI"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"A1 Fabrika Apartmani, No: 667, Semerkent Mahallesi, Kayseri, 38560, Turkey"
+]
+],
+"papers": [
+[
+"Tax ID No.",
+"8160598006",
+"Turkey"
+],
+[
+"Business Registration Number",
+"46103",
+"Turkey"
+],
+[
+"Organization Established Date",
+"22 Nov 2016",
+""
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+}
+]
+],
+[
+"new-13367",
+{
+"30648": "OPEN"
+},
+{
+"number": "13367",
+"type": "Individual",
+"names": [
+"ABD EL-RAHMAN, Suhayl Salim",
+"MUHAMMAD, Suhayl Salim",
+"AL-SUDANI, Abu Faris",
+"FARIS, Abu",
+"ZAYN, Haytham",
+"ABDURAHAMAN, Suhayl",
+"MUHAMMAD, Sahib",
+"UL-ABIDEEN, Zain",
+"SUNDUS",
+"SABA",
+"SANA",
+"SALIM, Suhayl"
+],
+"programs": [
+"SOMALIA"
+],
+"rows": [
+[
+"born",
+"17 Jun 1984"
+],
+[
+"born",
+"1990"
+],
+[
+"place of birth",
+"Rabak, Sudan"
+]
+],
+"papers": [
+[
+"Passport",
+"C0004350",
+""
+],
+[
+"Personal ID Card",
+"A00710804",
+""
+]
+]
+},
+[
+{
+"number": "30648",
+"type": "Individual",
+"names": [
+"BASERI, Mohammad",
+"SANAI"
+],
+"programs": [
+"IRAN-HR"
+],
+"rows": [
+[
+"born",
+"19 Sep 1972"
+],
+[
+"place of birth",
+"Semnan, Iran"
+],
+[
+"nationality",
+"Iran"
+],
+[
+"address",
+"Iran"
+],
+[
+"remark",
+"(Linked To: IRANIAN MINISTRY OF INTELLIGENCE AND SECURITY)"
+]
+],
+"papers": [
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+}
+]
+],
+[
+"new-6722",
+{
+"58055": "OPEN",
+"11610": "OPEN",
+"35990": "OPEN",
+"18631": "OPEN",
+"43123": "OPEN"
+},
+{
+"number": "6722",
+"type": "Entity",
+"names": [
+"MAQUINARIA TECNICA Y TIERRAS LTDA.",
+"M.T.T. LTDA."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Carrera 4A No. 16-04, Cartago, Colombia"
+],
+[
+"address",
+"Carrera 42 No. 5B-81, Cali, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"800084233-1",
+"Colombia"
+]
+]
+},
+[
+{
+"number": "58055",
+"type": "Entity",
+"names": [
+"MILICIAS DE TROPAS TERRITORIALES",
+"TERRITORIAL TROOP MILITIAS",
+"MTT"
+],
+"programs": [
+"CUBA-EO14404"
+],
+"rows": [
+[
+"address",
+"Cuba"
+]
+],
+"papers": [
+[
+"Organization Established Date",
+"20 Jan 1980",
+""
+],
+[
+"Target Type",
+"Government Entity",
+""
+]
+]
+},
+{
+"number": "11610",
+"type": "Entity",
+"names": [
+"METAL & MINERAL TRADE S.A.R.L.",
+"METAL & MINERAL TRADE (MMT)",
+"MMT LUXEMBURG",
+"MMT SARL",
+"METAL AND MINERAL TRADE S.A.R.L.",
+"METAL AND MINERAL TRADE (MMT)"
+],
+"programs": [
+"IRAN"
+],
+"rows": [
+[
+"address",
+"11b, Boulevard Joseph II, L-1840, Luxembourg"
+],
+[
+"remark",
+"all offices worldwide"
+]
+],
+"papers": [
+[
+"Registration ID",
+"B 59411",
+"Luxembourg"
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+},
+{
+"number": "35990",
+"type": "Individual",
+"names": [
+"ISKRITSKY, Mikhail",
+"Tropa",
+"Mty"
+],
+"programs": [
+"CYBER2"
+],
+"rows": [
+[
+"born",
+"05 Nov 1981"
+],
+[
+"nationality",
+"Russia"
+],
+[
+"address",
+"Moscow, Russia"
+]
+],
+"papers": [
+[
+"Gender",
+"Male",
+""
+],
+[
+"Email Address",
+"wet-dhg@rambler.ru",
+""
+]
+]
+},
+{
+"number": "18631",
+"type": "Entity",
+"names": [
+"MUJAHIDIN INDONESIA TIMUR",
+"MUJAHIDEEN INDONESIA TIMOR",
+"MUJAHIDIN OF EASTERN INDONESIA",
+"MUJAHIDIN INDONESIA BARAT",
+"MUJAHIDIN INDONESIA TIMOR",
+"MUJAHIDIN OF WESTERN INDONESIA",
+"MIB",
+"MIT"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Indonesia"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "43123",
+"type": "Entity",
+"names": [
+"OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTIU MEZHDUNARODNYE TRANSPORTNYE USLUGI",
+"OOO MTU",
+"LIMITED LIABILITY COMPANY INTERNATIONAL TRANSPORTATION SERVICES",
+"ITS LLC"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"ul. Pushkina, 66, Astrakhan, Astrakhan Oblast, 414006, Russia"
+],
+[
+"remark",
+"(Linked To: KHAZAR SEA SHIPPING LINES)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1047796470226",
+"Russia"
+],
+[
+"Tax ID No.",
+"7730509361",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+],
+[
+"Organization Established Date",
+"29 Jun 2004",
+""
+]
+]
+}
+]
+],
+[
+"new-12843",
+{
+"32171": "OPEN"
+},
+{
+"number": "12843",
+"type": "Individual",
+"names": [
+"ABD AL-RAHMAN, Atiyah",
+"AL-LIBI, 'Atiyah 'Abd al-Rahman",
+"AL-SHITAYWI, Jamal Ibrahim Muhammad",
+"AL-SHTIWI, Jamal",
+"AL-SHITIWI, Jamal",
+"AL-SHATIWI, Jamal",
+"AL-LIBI, Shaykh Mahmud"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1969"
+],
+[
+"born",
+"1965"
+],
+[
+"born",
+"1966"
+],
+[
+"born",
+"1967"
+],
+[
+"born",
+"1957"
+],
+[
+"born",
+"1958"
+],
+[
+"born",
+"1959"
+],
+[
+"born",
+"1960"
+],
+[
+"nationality",
+"Libya"
+],
+[
+"place of birth",
+"Misrata, Libya"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "32171",
+"type": "Individual",
+"names": [
+"AL-JAMAL, Sa'id Ahmad Muhammad",
+"AHMAD, Abu",
+"AL GAMAL, Saeed Ahmed Mohammed",
+"RAMI, Abu-Ahmad",
+"HISHAM",
+"ABU-'ALI",
+"CAIHONG",
+"SA'IDI, Ahmad",
+"SAEIDI, Ahmad",
+"KHRPI"
+],
+"programs": [
+"IFSR",
+"SDGT"
+],
+"rows": [
+[
+"born",
+"01 Jan 1979"
+],
+[
+"born",
+"28 Jul 1978"
+],
+[
+"nationality",
+"Yemen"
+],
+[
+"address",
+"Iran"
+],
+[
+"remark",
+"(Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE)"
+]
+],
+"papers": [
+[
+"Passport",
+"04716186",
+"Yemen"
+],
+[
+"Passport",
+"U63475649",
+"Iran"
+],
+[
+"Passport",
+"E49297849",
+"Iran"
+],
+[
+"Digital Currency Address - USDT",
+"TLNRT524dzL5FF1nJHDhYEMFpeWjLjRbz1",
+""
+],
+[
+"Digital Currency Address - USDT",
+"THh5woR8qfmDsNknQ3agPYzQSiRtMnKsTh",
+""
+],
+[
+"Digital Currency Address - USDT",
+"TV5ZTpKDszLTF6XcMnPongS33pwBgF91by",
+""
+],
+[
+"Digital Currency Address - USDT",
+"TTAHMdqoom4f2VTWniroPWQHcTRZ4caoH4",
+""
+],
+[
+"Digital Currency Address - USDT",
+"TFFvv7NAWmbcVfA7QN81mMvUC25TWj1WJx",
+""
+],
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-12096",
+{
+"12193": "OPEN"
+},
+{
+"number": "12096",
+"type": "Entity",
+"names": [
+"MASA FACIL, S.A. DE C.V."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Mexico, Distrito Federal, Mexico"
+]
+],
+"papers": [
+[
+"Folio Mercantil No.",
+"343997",
+"Mexico"
+]
+]
+},
+[
+{
+"number": "12193",
+"type": "Entity",
+"names": [
+"MANTENIMIENTO, AERONAUTICA, TRANSPORTE, Y SERVICIOS AEREOS S.A. DE C.V.",
+"M.A.T.S.A. S.A. DE C.V."
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Calle 2, Hangar 10, Lot 19, Aeropuerto Internacional de Toluca, Toluca, Mexico, Mexico"
+]
+],
+"papers": [
+[
+"R.F.C.",
+"MAT-021004-B99",
+"Mexico"
+]
+]
+}
+]
+],
+[
+"new-8371",
+{
+"11619": "OPEN",
+"49456": "OPEN",
+"15950": "OPEN"
+},
+{
+"number": "8371",
+"type": "Entity",
+"names": [
+"I.P.C. INTERNATIONAL LIMITED"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"United Kingdom"
+]
+],
+"papers": []
+},
+[
+{
+"number": "11619",
+"type": "Entity",
+"names": [
+"IRAN PETROCHEMICAL COMMERCIAL COMPANY",
+"SHERKATE BAZARGANI PETRCHEMIE",
+"SHERKATE BASARGANI PETROCHEMIE (SAHAMI KHASS)",
+"PETROCHEMICAL COMMERCIAL COMPANY",
+"IPCC",
+"PCC"
+],
+"programs": [
+"IRAN"
+],
+"rows": [
+[
+"address",
+"No. 1339, Vali Nejad Alley, Vali-e-Asr St., Vanak Sq., Tehran, Iran"
+],
+[
+"address",
+"INONU CAD. SUMER Sok., Zitas Bloklari C.2 Bloc D.H, Kozyatagi, Kadikoy, Istanbul, Turkey"
+],
+[
+"address",
+"Topcu Ibrahim Sokak No: 13 D: 7 Icerenkoy-Kadikoy, Istanbul, Turkey"
+],
+[
+"address",
+"99-A, Maker Tower F, 9th Floor, Cuffe Parade, Colabe, Mumbai, 400 005, India"
+],
+[
+"address",
+"No. 1014, Doosan We've Pavilion, 58, Soosong-Dong, Jongno-Gu, Seoul, Korea, South"
+],
+[
+"address",
+"Office No. 707, No. 10, Chao Waidajie, Chao Tang District, Beijing, 100020, China"
+],
+[
+"remark",
+"all offices worldwide"
+]
+],
+"papers": [
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+},
+{
+"number": "49456",
+"type": "Entity",
+"names": [
+"PAKO INTERNATIONAL TRADING LIMITED"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Hong Kong, China"
+]
+],
+"papers": [
+[
+"Company Number",
+"3145570",
+"Hong Kong"
+],
+[
+"Business Registration Number",
+"73971656",
+"Hong Kong"
+],
+[
+"Organization Established Date",
+"21 Apr 2022",
+""
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "15950",
+"type": "Entity",
+"names": [
+"BANDAR IMAM PETROCHEMICAL COMPANY",
+"BANDAR IMAM PETROCHEMICAL",
+"BANDAR IMAM PETROCHEMICAL COMPANY LTD",
+"BANDAR IMAM PETROCHEMICAL CO",
+"BIPC"
+],
+"programs": [
+"IRAN",
+"NPWMD",
+"IFSR"
+],
+"rows": [
+[
+"address",
+"North Kargar Street, Tehran, Iran"
+],
+[
+"address",
+"Mahshahr, Bandar Imam, Khuzestan Province, Iran"
+],
+[
+"address",
+"Imam Khumaini Port, Mahshahr, Khuzestan, Iran"
+],
+[
+"address",
+"P.O. Box 314, Iran"
+],
+[
+"remark",
+"(Linked To: PERSIAN GULF PETROCHEMICAL INDUSTRY CO.)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"6301",
+"Iran"
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+}
+]
+],
+[
+"new-45791",
+{
+"53149": "OPEN",
+"35765": "OPEN",
+"39217": "OPEN",
+"41068": "OPEN",
+"41536": "OPEN"
+},
+{
+"number": "45791",
+"type": "Entity",
+"names": [
+"SUNTAC INTERNATIONAL TRADING COMPANY LIMITED",
+"SUNTAC GROUP OF COMPANIES",
+"SUN TEC",
+"SUN TAC INTERNATIONAL TRADING CO., LIMITED",
+"SUN TEC INTERNATIONAL TRADING CO., LIMITED",
+"SUNTEC INTERNATIONAL TRADING CO., LIMITED",
+"SUNTAC INTERNATIONAL TRADING CO., LIMITED",
+"SUNTAC GROUP",
+"SUNTAC"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"Thiriyadanar Shopping Complex, No. 177, Zabu Thiri Township, Nay Pyi Taw, Burma"
+],
+[
+"address",
+"151 B Thiri Mingalar Lane, Mayangon Township, Yangon, Burma"
+],
+[
+"linked to",
+"AUNG, Sit Taing (Owned or Controlled By)"
+]
+],
+"papers": [
+[
+"Organization Established Date",
+"03 Jul 1996",
+""
+],
+[
+"Organization Type",
+"Management consultancy activities",
+""
+]
+]
+},
+[
+{
+"number": "53149",
+"type": "Entity",
+"names": [
+"SUN SCIENCE INTERNATIONAL CO., LIMITED"
+],
+"programs": [
+"IRAN-EO13902"
+],
+"rows": [
+[
+"address",
+"Room H28, Block EH, 10/F, Golden Bear Industrial Centre, 66-82 Chai Wan Kok Street, Hong Kong, China"
+],
+[
+"address",
+"Rooms 1318-19, Hollywood Plaza, 610, Nathan Road, Mong Kok, Kowloon, Hong Kong, China"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"76403757",
+"Hong Kong"
+],
+[
+"Identification Number",
+"IMO 6495856",
+""
+],
+[
+"Secondary sanctions risk",
+"See Section 2 of E.O. 13902",
+""
+],
+[
+"Organization Established Date",
+"07 Apr 2024",
+""
+]
+]
+},
+{
+"number": "35765",
+"type": "Entity",
+"names": [
+"HTOO GROUP OF COMPANIES",
+"HCG",
+"HTOO GROUP"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"No. 5, Pyay Road, Hlaing Township, Yangon, Burma"
+],
+[
+"remark",
+"(Linked To: ZA, Tay)"
+]
+],
+"papers": [
+[
+"Organization Type",
+"Activities of holding companies",
+""
+],
+[
+"Target Type",
+"Private Company",
+""
+]
+]
+},
+{
+"number": "39217",
+"type": "Entity",
+"names": [
+"DYNASTY INTERNATIONAL COMPANY LIMITED",
+"DYNASTY GROUP OF COMPANIES",
+"DGC",
+"DYNASTY INTERNATIONAL"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"Waizayandar Road, No.15, Ngwe Kyar Yan Quarter, South Okkalapa Township, Yangon Region, Burma"
+],
+[
+"remark",
+"(Linked To: MYINT, Aung Moe)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"100720744",
+"Burma"
+]
+]
+},
+{
+"number": "41068",
+"type": "Entity",
+"names": [
+"CLOSED JOINT STOCK COMPANY RSK TECHNOLOGIES",
+"ZAO RSK TEKHNOLOGII",
+"RSC GROUP",
+"RSK GROUP OF COMPANIES"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"36 Kutuzovskiy Avenue, Building 23, Moscow, Moscow Region, 121170, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1107746991087",
+"Russia"
+],
+[
+"Tax ID No.",
+"7730635550",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "41536",
+"type": "Entity",
+"names": [
+"ASIA SUN TRADING CO. LTD.",
+"ASIA SUN TRADING COMPANY LIMITED",
+"ASIA SUN TRADING"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"Ubc Tower, Unit 04-01, 4th Floor, Bo Cho Quarter, Bahan, Yangon Region, Burma"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"104099424",
+"Burma"
+],
+[
+"Organization Established Date",
+"16 Dec 2015",
+""
+],
+[
+"Organization Type",
+"Wholesale of solid, liquid and gaseous fuels and related products",
+""
+]
+]
+}
+]
+],
+[
+"new-8323",
+{
+"6939": "OPEN",
+"28571": "OPEN"
+},
+{
+"number": "8323",
+"type": "Individual",
+"names": [
+"AL-HAMMADI, Hamid Yusif",
+"HAMADI, Hamed Yussef"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"Iraq"
+],
+[
+"remark",
+"Former Minister of Culture and Information;"
+]
+],
+"papers": []
+},
+[
+{
+"number": "6939",
+"type": "Individual",
+"names": [
+"AL-AHDAL, Mohammad Hamdi Mohammad Sadiq",
+"AL-HAMATI, Muhammad",
+"AL-MAKKI, Abu Asim",
+"AL-AHDAL, Muhammad Muhummad Abdullah",
+"AL-AHDAL, Mohamed Mohamed Abdullah"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"19 Nov 1971"
+],
+[
+"place of birth",
+"Medina, Saudi Arabia"
+],
+[
+"nationality",
+"Yemen"
+],
+[
+"address",
+"Jamal street, Al-Dahima alley, Al-Hudaydah, Yemen"
+]
+],
+"papers": [
+[
+"National ID No.",
+"216040",
+"Yemen"
+],
+[
+"Passport",
+"541939",
+"Yemen"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "28571",
+"type": "Individual",
+"names": [
+"AL-HAMIDAWI, Ahmad",
+"AL-HAMIDAWI, Ahmad Muhsin Faraj",
+"AL-SAEDI, Ahmed Kadhim Raheem",
+"AL-SA'IDI, Ahmad Kazim Rahim",
+"HUSAYN, Abu"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"25 Mar 1974"
+],
+[
+"place of birth",
+"Iraq"
+],
+[
+"nationality",
+"Iraq"
+],
+[
+"address",
+"Baghdad, Iraq"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+}
+]
+],
+[
+"new-8416",
+{
+"47622": "OPEN",
+"51273": "OPEN",
+"50736": "OPEN",
+"7718": "OPEN"
+},
+{
+"number": "8416",
+"type": "Entity",
+"names": [
+"A.T.E. INTERNATIONAL LTD.",
+"RWR INTERNATIONAL COMMODITIES"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"3 Mandeville Place, London, United Kingdom"
+]
+],
+"papers": []
+},
+[
+{
+"number": "47622",
+"type": "Entity",
+"names": [
+"SOVTEST ATE",
+"SOVTEST ATE LTD"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Ul. Volodarskogo D. 49 A, Kursk, 305000, Russia"
+],
+[
+"address",
+"Ul. Karla Marksa Zd. 135/6, Kursk, 305014, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1024600955521",
+"Russia"
+],
+[
+"Tax ID No.",
+"4629047554",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "51273",
+"type": "Entity",
+"names": [
+"POWERMAN INTERNATIONAL PTE LTD"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"30 Cecil Street #19-08, Singapore, 049712, Singapore"
+]
+],
+"papers": [
+[
+"Registration Number",
+"201725941Z",
+"Singapore"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "50736",
+"type": "Entity",
+"names": [
+"ATHREE COMPANY LIMITED",
+"ATHREE CO LTD",
+"OOO ATRI"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Ul. Zemledelcheskaya D. 5, Saint Petersburg, 197343, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1037835001082",
+"Russia"
+],
+[
+"Tax ID No.",
+"7816135608",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+],
+[
+"Organization Established Date",
+"24 Dec 1998",
+""
+]
+]
+},
+{
+"number": "7718",
+"type": "Individual",
+"names": [
+"LALOVIC, Dragan",
+"MATE"
+],
+"programs": [
+"BALKANS"
+],
+"rows": [
+[
+"born",
+"14 Jun 1953"
+],
+[
+"place of birth",
+"Vlaholje, nr Kalinovik, Bosnia-Herzegovina"
+]
+],
+"papers": []
+}
+]
+],
+[
+"new-6539",
+{
+"33938": "OPEN",
+"56319": "OPEN",
+"27345": "OPEN",
+"15871": "OPEN"
+},
+{
+"number": "6539",
+"type": "Entity",
+"names": [
+"DISTRIBUIDORA DE ELEMENTOS PARA LA CONSTRUCCION S.A.",
+"D'ELCON S.A."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Carrera 23D No. 13B-59, Cali, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"800117780-2",
+"Colombia"
+]
+]
+},
+[
+{
+"number": "33938",
+"type": "Entity",
+"names": [
+"COCHAN S.A.",
+"COCHAN GROUP",
+"COCHAN",
+"GRUPO COCHAN",
+"COCHAN ANGOLA"
+],
+"programs": [
+"GLOMAG"
+],
+"rows": [
+[
+"address",
+"Av. 1 Congresso Do Mpla, Edificio CIF 17 Andar, Luanda, Angola"
+],
+[
+"remark",
+"(Linked To: FRAGOSO DO NASCIMENTO, Leopoldino)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1001537110",
+"Angola"
+],
+[
+"Organization Established Date",
+"06 May 2009",
+""
+]
+]
+},
+{
+"number": "56319",
+"type": "Entity",
+"names": [
+"CUCINA DEL PORTO S.A. DE C.V."
+],
+"programs": [
+"TCO"
+],
+"rows": [
+[
+"address",
+"Sinaloa, Mexico"
+],
+[
+"remark",
+"(Linked To: LOPEZ LOPEZ, Gilberto)"
+]
+],
+"papers": [
+[
+"Folio Mercantil No.",
+"5331",
+"Mexico"
+],
+[
+"Organization Established Date",
+"31 May 2023",
+""
+],
+[
+"Organization Type",
+"Other food service activities",
+""
+]
+]
+},
+{
+"number": "27345",
+"type": "Entity",
+"names": [
+"SAAFARTEX ZONA FRANCA SAS",
+"COLLECTION CONCEPT S.A.",
+"SAAFARTEX INTERNATIONAL ZONA FRANCA BARRANQUILLA S.A.",
+"COCO S.A.",
+"SAAFARTEX INT. S.A."
+],
+"programs": [
+"VENEZUELA-EO13850"
+],
+"rows": [
+[
+"address",
+"CL 70 No 41 - 114 Of 101, Barranquilla, Atlantico, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"9002257729",
+"Colombia"
+]
+]
+},
+{
+"number": "15871",
+"type": "Entity",
+"names": [
+"CLAN DEL GOLFO",
+"BANDA CRIMINAL DE URABA",
+"LOS AUTODEFENSAS GAITANISTAS DE COLOMBIA",
+"CLAN USUGA",
+"LOS URABENOS",
+"GULF CLAN"
+],
+"programs": [
+"ILLICIT-DRUGS-EO14059",
+"SDNTK",
+"FTO",
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Colombia"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Organization Type",
+"Transnational Terrorist Group",
+""
+],
+[
+"Target Type",
+"Criminal Organization",
+""
+]
+]
+}
+]
+],
+[
+"new-45468",
+{
+"22687": "OPEN",
+"41316": "OPEN",
+"48702": "OPEN",
+"16852": "OPEN",
+"50080": "OPEN"
+},
+{
+"number": "45468",
+"type": "Entity",
+"names": [
+"SUNTAC TECHNOLOGIES COMPANY LIMITED",
+"SUNTAC TECHNOLOGIES CO., LTD.",
+"SUNTAC TECHNOLOGIES",
+"SUNTAC GROUP"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"Room 5, 7, 8, Building 5, Building 8, MICT Park, Hlaing Township, Yangon Region, Burma"
+],
+[
+"address",
+"Bldg 5, Room 5/7/8/12 Myanmar ICP Park, Hlaing Po 1052 Township, Yangon, Burma"
+],
+[
+"linked to",
+"AUNG, Sit Taing (Owned or Controlled By)"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"181472561",
+"Burma"
+],
+[
+"Organization Established Date",
+"28 Dec 2000",
+""
+],
+[
+"Organization Type",
+"Mining of hard coal",
+""
+],
+[
+"Organization Type",
+"Mining of lignite",
+""
+]
+]
+},
+[
+{
+"number": "22687",
+"type": "Entity",
+"names": [
+"SUNWAY TECH CO., LTD"
+],
+"programs": [
+"NPWMD",
+"IFSR"
+],
+"rows": [
+[
+"address",
+"No. 1724, Xiao Ying Rd, Si Fang Building, Chao Yang District, Beijing, China"
+],
+[
+"address",
+"No. 302-71, District 6, Xinggu Economic Development Zone, Pinggu District, Beijing, 101200, China"
+],
+[
+"remark",
+"(Linked To: SHIRAZ ELECTRONICS INDUSTRIES; Linked To: LIU, Baoxia)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"110117010279470",
+"China"
+],
+[
+"Unified Social Credit Code (USCC)",
+"91110117663725176G",
+"China"
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+],
+[
+"Website",
+"www.sunwaytech.cn",
+""
+]
+]
+},
+{
+"number": "41316",
+"type": "Entity",
+"names": [
+"ASIA SUN GROUP",
+"ASIA SUN GROUP COMPANY LIMITED"
+],
+"programs": [
+"BURMA-EO14014"
+],
+"rows": [
+[
+"address",
+"Yangon-Insein Road No. 218, Building A, 16 Floor, Room A, Hlaing Township, Yangon Region, Burma"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"104355110",
+"Burma"
+],
+[
+"Organization Established Date",
+"29 Mar 2012",
+""
+],
+[
+"Organization Type",
+"Activities of holding companies",
+""
+]
+]
+},
+{
+"number": "48702",
+"type": "Entity",
+"names": [
+"SONATEC LIMITED LIABILITY COMPANY",
+"SONATEK LLC"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Ul. Usievicha D. 20, K. 3, Moscow, 125315, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1095027010242",
+"Russia"
+],
+[
+"Tax ID No.",
+"5027153451",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+{
+"number": "16852",
+"type": "Entity",
+"names": [
+"SINOTECH INDUSTRY CO., LTD."
+],
+"programs": [
+"IFSR",
+"NPWMD"
+],
+"rows": [
+[
+"address",
+"No. 190 Changjiang Road, Dalian City, China"
+]
+],
+"papers": [
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+},
+{
+"number": "50080",
+"type": "Entity",
+"names": [
+"YEMEN TELECOMMUNICATION ASSET COMPANY FOR INFORMATION TECHNOLOGY",
+"Y-TAC",
+"YTAC COMPANY"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Bayt Baws, Sanaa, Yemen"
+],
+[
+"remark",
+"(Linked To: ANSARALLAH)"
+]
+],
+"papers": [
+[
+"Trade License No.",
+"295003",
+"Yemen"
+],
+[
+"Organization Established Date",
+"20 Dec 2020",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-19348",
+{
+"15590": "OPEN"
+},
+{
+"number": "19348",
+"type": "Individual",
+"names": [
+"AL-HABABI, Nayf Salam Muhammad Ujaym",
+"AL-HABABI, Nayef Salam Muhammad Ujaym",
+"AL-QATARI, Faruq",
+"AL-QAHTANI, Faruq",
+"AL-QAHTANI AL-QATARI, Farouq",
+"AL-QAHTANI, Sheikh Farooq",
+"AL-QATARI, Sheikh Farooq",
+"FAROUK, Shaykh Imran"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"01 Jan 1979 to 31 Dec 1981"
+],
+[
+"nationality",
+"Qatar"
+],
+[
+"nationality",
+"Saudi Arabia"
+],
+[
+"place of birth",
+"Saudi Arabia"
+],
+[
+"address",
+"Afghanistan"
+],
+[
+"title",
+"Sheikh"
+],
+[
+"linked to",
+"AL QA'IDA (Acting for or on behalf of)"
+]
+],
+"papers": [
+[
+"Passport",
+"592667",
+"Qatar"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "15590",
+"type": "Individual",
+"names": [
+"AL-JUBURI, Maysar Ali Musa Abdallah",
+"AL-JIBURI, Muyassir",
+"AL-SHAMMARI",
+"HARARA, Muyassir",
+"AL-SHAMMARI, Muyassir",
+"HASSAN, Muhammad Khalid",
+"AL-QAHTANI, Mus'ab"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"01 Jun 1976"
+],
+[
+"place of birth",
+"Al-Shura, Mosul, Iraq"
+],
+[
+"place of birth",
+"Harara, Ninawa Province, Iraq"
+],
+[
+"citizenship",
+"Iraq"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-6709",
+{
+"33938": "OPEN",
+"11278": "OPEN"
+},
+{
+"number": "6709",
+"type": "Individual",
+"names": [
+"CHANG, Chi Fu",
+"KHUN SA",
+"CHAN, Changtrakul",
+"CHANG, Shi-Fu",
+"CHANG, Xifu",
+"CHANGTRAKUL, Chan"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"17 Feb 1933"
+],
+[
+"born",
+"07 Jan 1932"
+],
+[
+"born",
+"12 Feb 1932"
+],
+[
+"place of birth",
+"Burma"
+]
+],
+"papers": []
+},
+[
+{
+"number": "33938",
+"type": "Entity",
+"names": [
+"COCHAN S.A.",
+"COCHAN GROUP",
+"COCHAN",
+"GRUPO COCHAN",
+"COCHAN ANGOLA"
+],
+"programs": [
+"GLOMAG"
+],
+"rows": [
+[
+"address",
+"Av. 1 Congresso Do Mpla, Edificio CIF 17 Andar, Luanda, Angola"
+],
+[
+"remark",
+"(Linked To: FRAGOSO DO NASCIMENTO, Leopoldino)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1001537110",
+"Angola"
+],
+[
+"Organization Established Date",
+"06 May 2009",
+""
+]
+]
+},
+{
+"number": "11278",
+"type": "Individual",
+"names": [
+"CHANG, Chin Sung",
+"AH SUNG",
+"KLUAI YUAI, Choi Luang"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"20 Dec 1959"
+],
+[
+"address",
+"Shan State, Burma"
+],
+[
+"address",
+"57/2 , Mu 4, Tambon Pa Pae, Amphur Mae Taeng, Chiang Mai, Thailand"
+]
+],
+"papers": [
+[
+"National ID No.",
+"3550700628151",
+"Thailand"
+]
+]
+}
+]
+],
+[
+"new-16937",
+{
+"48304": "OPEN"
+},
+{
+"number": "16937",
+"type": "Entity",
+"names": [
+"AL-NUSRAH FRONT",
+"JABHAT AL-NUSRAH",
+"JABHET AL-NUSRAH",
+"THE VICTORY FRONT",
+"AL NUSRAH FRONT FOR THE PEOPLE OF LEVANT",
+"AL-NUSRAH FRONT IN LEBANON",
+"SUPPORT FRONT FOR THE PEOPLE OF THE LEVANT",
+"JABHAT AL-NUSRA LI-AHL AL-SHAM MIN MUJAHEDI AL-SHAM FI SAHAT AL-JIHAD",
+"JABHAT FATH AL SHAM",
+"JABHAT FATH AL-SHAM",
+"JABHAT FATAH AL-SHAM",
+"JABHAT FATEH AL-SHAM",
+"FATAH AL-SHAM FRONT",
+"FATEH AL-SHAM FRONT",
+"CONQUEST OF THE LEVANT FRONT",
+"THE FRONT FOR THE LIBERATION OF AL SHAM",
+"FRONT FOR THE CONQUEST OF SYRIA/THE LEVANT",
+"FRONT FOR THE LIBERATION OF THE LEVANT",
+"FRONT FOR THE CONQUEST OF SYRIA",
+"HAY'AT TAHRIR AL-SHAM",
+"HAY'ET TAHRIR AL-SHAM",
+"HAYAT TAHRIR AL-SHAM",
+"HTS",
+"ASSEMBLY FOR THE LIBERATION OF SYRIA",
+"LIBERATION OF AL-SHAM COMMISSION",
+"LIBERATION OF THE LEVANT ORGANISATION",
+"TAHRIR AL-SHAM",
+"TAHRIR AL-SHAM HAY'AT",
+"ASSEMBLY FOR LIBERATION OF THE LEVANT"
+],
+"programs": [
+"SDGT"
+],
+"rows": [],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "48304",
+"type": "Entity",
+"names": [
+"AL-TA'IR COMPANY"
+],
+"programs": [
+"PAARSSR-EO13894"
+],
+"rows": [
+[
+"address",
+"Damascus, Syria"
+],
+[
+"remark",
+"(Linked To: AL-DJ, Mahmoud Abdulilah)"
+]
+],
+"papers": [
+[
+"Organization Established Date",
+"17 Dec 2012",
+""
+],
+[
+"Organization Type",
+"Transportation and storage",
+""
+]
+]
+}
+]
+],
+[
+"new-6859",
+{
+"58884": "OPEN",
+"23012": "OPEN"
+},
+{
+"number": "6859",
+"type": "Individual",
+"names": [
+"CHANG, Ping Yun",
+"KHUN, Saeng"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"07 Jan 1940"
+],
+[
+"place of birth",
+"Burma"
+]
+],
+"papers": []
+},
+[
+{
+"number": "58884",
+"type": "Individual",
+"names": [
+"KIM, Sung Gwan",
+"KIM, Su'ng-kwan"
+],
+"programs": [
+"DPRK3"
+],
+"rows": [
+[
+"born",
+"07 Jan 1999"
+],
+[
+"place of birth",
+"Pyongyang, North Korea"
+],
+[
+"nationality",
+"Korea, North"
+],
+[
+"address",
+"Russia"
+],
+[
+"remark",
+"(Linked To: FIRST FINANCIAL AND TECHNICAL DEVELOPMENT CENTER)"
+]
+],
+"papers": [
+[
+"Passport",
+"845136774",
+"Korea, North"
+],
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"North Korea Sanctions Regulations, sections 510.201 and 510.210",
+""
+],
+[
+"Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+"North Korea Sanctions Regulations section 510.214",
+""
+]
+]
+},
+{
+"number": "23012",
+"type": "Individual",
+"names": [
+"CHA, Sung Jun",
+"CH'A, Su'ng-chun"
+],
+"programs": [
+"DPRK4"
+],
+"rows": [
+[
+"born",
+"04 Jun 1966"
+],
+[
+"nationality",
+"Korea, North"
+],
+[
+"address",
+"Beijing, China"
+]
+],
+"papers": [
+[
+"Passport",
+"472434355",
+""
+],
+[
+"Secondary sanctions risk",
+"North Korea Sanctions Regulations, sections 510.201 and 510.210",
+""
+],
+[
+"Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+"North Korea Sanctions Regulations section 510.214",
+""
+]
+]
+}
+]
+],
+[
+"new-8372",
+{
+"11619": "OPEN",
+"15950": "OPEN",
+"26848": "OPEN",
+"43175": "OPEN"
+},
+{
+"number": "8372",
+"type": "Entity",
+"names": [
+"I.P.C. MARKETING LIMITED"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"United Kingdom"
+]
+],
+"papers": []
+},
+[
+{
+"number": "11619",
+"type": "Entity",
+"names": [
+"IRAN PETROCHEMICAL COMMERCIAL COMPANY",
+"SHERKATE BAZARGANI PETRCHEMIE",
+"SHERKATE BASARGANI PETROCHEMIE (SAHAMI KHASS)",
+"PETROCHEMICAL COMMERCIAL COMPANY",
+"IPCC",
+"PCC"
+],
+"programs": [
+"IRAN"
+],
+"rows": [
+[
+"address",
+"No. 1339, Vali Nejad Alley, Vali-e-Asr St., Vanak Sq., Tehran, Iran"
+],
+[
+"address",
+"INONU CAD. SUMER Sok., Zitas Bloklari C.2 Bloc D.H, Kozyatagi, Kadikoy, Istanbul, Turkey"
+],
+[
+"address",
+"Topcu Ibrahim Sokak No: 13 D: 7 Icerenkoy-Kadikoy, Istanbul, Turkey"
+],
+[
+"address",
+"99-A, Maker Tower F, 9th Floor, Cuffe Parade, Colabe, Mumbai, 400 005, India"
+],
+[
+"address",
+"No. 1014, Doosan We've Pavilion, 58, Soosong-Dong, Jongno-Gu, Seoul, Korea, South"
+],
+[
+"address",
+"Office No. 707, No. 10, Chao Waidajie, Chao Tang District, Beijing, 100020, China"
+],
+[
+"remark",
+"all offices worldwide"
+]
+],
+"papers": [
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+},
+{
+"number": "15950",
+"type": "Entity",
+"names": [
+"BANDAR IMAM PETROCHEMICAL COMPANY",
+"BANDAR IMAM PETROCHEMICAL",
+"BANDAR IMAM PETROCHEMICAL COMPANY LTD",
+"BANDAR IMAM PETROCHEMICAL CO",
+"BIPC"
+],
+"programs": [
+"IRAN",
+"NPWMD",
+"IFSR"
+],
+"rows": [
+[
+"address",
+"North Kargar Street, Tehran, Iran"
+],
+[
+"address",
+"Mahshahr, Bandar Imam, Khuzestan Province, Iran"
+],
+[
+"address",
+"Imam Khumaini Port, Mahshahr, Khuzestan, Iran"
+],
+[
+"address",
+"P.O. Box 314, Iran"
+],
+[
+"remark",
+"(Linked To: PERSIAN GULF PETROCHEMICAL INDUSTRY CO.)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"6301",
+"Iran"
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+]
+]
+},
+{
+"number": "26848",
+"type": "Entity",
+"names": [
+"URMIA PETROCHEMICAL COMPANY",
+"UPC"
+],
+"programs": [
+"NPWMD",
+"IFSR"
+],
+"rows": [
+[
+"address",
+"Iran"
+],
+[
+"remark",
+"(Linked To: PERSIAN GULF PETROCHEMICAL INDUSTRY CO.)"
+]
+],
+"papers": [
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions",
+""
+],
+[
+"Website",
+"www.urpcc.ir",
+""
+]
+]
+},
+{
+"number": "43175",
+"type": "Entity",
+"names": [
+"INSTITUTE OF PETROLEUM CHEMISTRY SIBERIAN BRANCH OF THE RUSSIAN ACADEMY OF SCIENCES",
+"IPC SB RAS",
+"IPCH SB RAS"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Pr-T Akademicheskii D.4, Tomsk, 634021, Russia"
+],
+[
+"address",
+"3, Academichesky Ave., Tomsk, 634021, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1027000876374",
+"Russia"
+],
+[
+"Tax ID No.",
+"7021001022",
+"Russia"
+],
+[
+"Government Gazette Number",
+"03534067",
+"Russia"
+],
+[
+"Organization Established Date",
+"05 Aug 1968",
+""
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+}
+]
+],
+[
+"new-11483",
+{
+"54400": "OPEN"
+},
+{
+"number": "11483",
+"type": "Entity",
+"names": [
+"AERONAUTICA CONDOR S.A. DE C.V.",
+"AEROCONDOR S.A. DE C.V."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Calle 3 Hangar 22 al 29, Aeropuerto Internacional Toluca, Toluca, C.P. 50500, Estado de Mexico, Mexico"
+],
+[
+"address",
+"Hangar D-2 y D-3, Puerta 2, Aviacion General, Aeropuerto Internacional de Toluca, Toluca, Estado de Mexico, Mexico"
+]
+],
+"papers": [
+[
+"R.F.C.",
+"ACO-031113-MB8",
+"Mexico"
+]
+]
+},
+[
+{
+"number": "54400",
+"type": "Entity",
+"names": [
+"TTR GO, S.A. DE C.V."
+],
+"programs": [
+"ILLICIT-DRUGS-EO14059",
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Puerto Vallarta, Jalisco, Mexico"
+],
+[
+"remark",
+"(Linked To: IBARRA DIAZ JR., Michael)"
+]
+],
+"papers": [
+[
+"R.F.C.",
+"TGO1602292I6",
+"Mexico"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Organization Established Date",
+"29 Feb 2016",
+""
+],
+[
+"Organization Type",
+"Travel agency activities",
+""
+]
+]
+}
+]
+],
+[
+"new-15801",
+{
+"20225": "OPEN"
+},
+{
+"number": "15801",
+"type": "Individual",
+"names": [
+"HAMMAM, Yahya Abu",
+"AKACHA, Jamel",
+"DJAMEL, Akkacha",
+"EL HAMMAM, Yahia Abou"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1979"
+],
+[
+"nationality",
+"Algeria"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "20225",
+"type": "Individual",
+"names": [
+"BAYUMI, Yisra Muhammad Ibrahim",
+"BAYUMI, Yasri Muhammad Ibrahim",
+"AL-SA'IDI, Abu Hammam",
+"AL-SA'IDI, Abu Humam",
+"AL-MASRI, Hamam",
+"AL-SA'IDI, Hamam"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"20 May 1968"
+],
+[
+"place of birth",
+"Aswan Governorate, Egypt"
+],
+[
+"nationality",
+"Egypt"
+],
+[
+"address",
+"Iran"
+],
+[
+"title",
+"Shaykh"
+],
+[
+"remark",
+"(Linked To: AL QA'IDA)"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-21727",
+{
+"7263": "OPEN"
+},
+{
+"number": "21727",
+"type": "Individual",
+"names": [
+"JEDI, Muhammad Wanndy Bin Mohamed",
+"JEDI, Muhamad Wanndy bin Muhamad",
+"JEDI, Muhamad Wanndy Muhamad",
+"JEDI, Muhamad Wanndy Mohamad",
+"WANNDY, Muhamad",
+"AL-FATEH, Abu Hamzah",
+"AL-MALIZI, Abu Sayyaf"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"16 Nov 1990"
+],
+[
+"born",
+"1989 to 1991"
+],
+[
+"nationality",
+"Malaysia"
+],
+[
+"place of birth",
+"Durian Tunggal, Malacca, Malaysia"
+],
+[
+"address",
+"Syria"
+],
+[
+"linked to",
+"ISLAMIC STATE OF IRAQ AND THE LEVANT (Acting for or on behalf of)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"90116-04-5293",
+""
+],
+[
+"Passport",
+"A33373751",
+"Malaysia"
+],
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "7263",
+"type": "Individual",
+"names": [
+"JULAIDAN, Wa'el Hamza Abd Al-Fatah",
+"ABU AL-HASAN AL MADANI",
+"JALADIN, Wa'el Hamza",
+"JALADIN, Wa'il Hamza",
+"JALAIDAN, Wa'el Hamza",
+"JALAIDAN, Wa'il Hamza",
+"JULAIDAN, Wa'il Hamza",
+"JULAYDAN, Wa'el Hamza",
+"JULAYDAN, Wa'il Hamza",
+"JILDAN, Wail H.A."
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"22 Jan 1958"
+],
+[
+"born",
+"20 Jan 1958"
+],
+[
+"place of birth",
+"Al-Madinah, Saudi Arabia"
+],
+[
+"nationality",
+"Saudi Arabia"
+]
+],
+"papers": [
+[
+"Passport",
+"A-992535",
+"Saudi Arabia"
+],
+[
+"Passport",
+"B 524420",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-8330",
+{
+"24528": "OPEN"
+},
+{
+"number": "8330",
+"type": "Individual",
+"names": [
+"AL-MAJID, Hussein Kamel Hassan",
+"AL-MAJID, Husayn Kamil Hasan"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"born",
+"1955"
+],
+[
+"address",
+"Baghdad, Iraq"
+],
+[
+"remark",
+"Former Minister of Industry and Minerals and Advisor to the President;"
+]
+],
+"papers": []
+},
+[
+{
+"number": "24528",
+"type": "Individual",
+"names": [
+"AL-KHALIL, Husayn",
+"KHALIL, Husain",
+"KHALIL, Hossein",
+"KHALIL, Hussein"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1955"
+],
+[
+"place of birth",
+"Burj Al Barajinah, Beirut, Lebanon"
+],
+[
+"address",
+"Lebanon"
+],
+[
+"title",
+"Political Adviser to the Secretary General of Hizballah"
+],
+[
+"remark",
+"(Linked To: HIZBALLAH)"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+}
+]
+],
+[
+"new-8404",
+{
+"19950": "OPEN",
+"15609": "OPEN",
+"23419": "OPEN"
+},
+{
+"number": "8404",
+"type": "Entity",
+"names": [
+"T.E.G. LIMITED"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"3 Mandeville Place, London, United Kingdom"
+]
+],
+"papers": []
+},
+[
+{
+"number": "19950",
+"type": "Entity",
+"names": [
+"TARIQ GIDAR GROUP",
+"TGG",
+"TEHRIK-E-TALIBAN-TARIQ GIDAR GROUP",
+"TTP-TARIQ GIDAR GROUP",
+"TEHREEK-I-TALIBAN PAKISTAN GEEDAR GROUP",
+"TTP GEEDAR GROUP",
+"TARIQ GEEDAR GROUP",
+"COMMANDER TARIQ AFRIDI GROUP",
+"TARIQ AFRIDI GROUP",
+"TARIQ GIDAR AFRIDI GROUP",
+"THE ASIAN TIGERS"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Darra Adam Khel, Pakistan"
+],
+[
+"address",
+"Aurakzai, Pakistan"
+],
+[
+"address",
+"Khyber, Pakistan"
+],
+[
+"address",
+"Peshawar, Pakistan"
+],
+[
+"address",
+"Kohat, Pakistan"
+],
+[
+"address",
+"Hangu, Pakistan"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "15609",
+"type": "Entity",
+"names": [
+"MOVEMENT FOR UNITY AND JIHAD IN WEST AFRICA",
+"MOVEMENT FOR ONENESS AND JIHAD IN WEST AFRICA",
+"UNITY MOVEMENT FOR JIHAD IN WEST AFRICA",
+"JAMAT TAWHID WAL JIHAD FI GARBI AFRIQQIYA",
+"MUJWA",
+"MUJAO",
+"TWJWA",
+"TAWHID WAL JIHAD IN WEST AFRICA"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Gao, Mali"
+],
+[
+"address",
+"Bourem, Mali"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "23419",
+"type": "Entity",
+"names": [
+"ADJ TRADING LIMITED",
+"ADJ TRADING",
+"ADJ SWORDFISH LIMITED"
+],
+"programs": [
+"LIBYA3"
+],
+"rows": [
+[
+"address",
+"22 Mensjia Street, San Gwann, SGN 1608, Malta"
+],
+[
+"address",
+"PO Box 105, 1045, Majuro, Marshall Islands"
+],
+[
+"remark",
+"(Linked To: DEBONO, Darren; Linked To: ARAFA, Ahmed Ibrahim Hassan Ahmed; Linked To: BEN KHALIFA, Fahmi)"
+]
+],
+"papers": [
+[
+"Tax ID No.",
+"18589120",
+"Malta"
+],
+[
+"Trade License No.",
+"C 41310",
+"Malta"
+],
+[
+"D-U-N-S Number",
+"52-023-7366",
+""
+]
+]
+}
+]
+],
+[
+"new-11312",
+{
+"16498": "OPEN"
+},
+{
+"number": "11312",
+"type": "Individual",
+"names": [
+"ISSA, Issa Osman",
+"MUSSE",
+"BUR, Abdullah",
+"ATTO, Abdullah",
+"SUDANI, Abdala",
+"AFADEY"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1973"
+],
+[
+"nationality",
+"Kenya"
+],
+[
+"place of birth",
+"Malindi, Kenya"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "16498",
+"type": "Individual",
+"names": [
+"AL-QADULI, Abd Al-Rahman Muhammad Mustafa",
+"SHAYKHLARI, 'Abd al-Rahman Muhammad Mustafa",
+"ABU-SHUAYB",
+"MUSTAFA, Umar Muhammad Khalil",
+"AL-BAYATI, Tahir Muhammad Khalil Mustafa",
+"AL-BAYATI, Abdul Rahman Muhammad",
+"HAJJI IMAN",
+"ABU IMAN",
+"ABU ALA",
+"ABU HASAN",
+"ABU MUHAMMAD",
+"ABU ZAYNA",
+"AHMAD, Aliazra Ra'ad"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1959"
+],
+[
+"born",
+"1957"
+],
+[
+"place of birth",
+"Mosul, Ninawa Province, Iraq"
+],
+[
+"nationality",
+"Iraq"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-41508",
+{
+"11895": "OPEN"
+},
+{
+"number": "41508",
+"type": "Individual",
+"names": [
+"GEORGIOU, Marilena"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"born",
+"31 Oct 1987"
+],
+[
+"nationality",
+"Cyprus"
+],
+[
+"place of birth",
+"Cyprus"
+],
+[
+"address",
+"Cyprus"
+],
+[
+"linked to",
+"ALMENOR HOLDINGS LIMITED (Leader or official of)"
+]
+],
+"papers": [
+[
+"Gender",
+"Female",
+""
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+[
+{
+"number": "11895",
+"type": "Individual",
+"names": [
+"NEGRETE LUNA, Jose Maria"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"06 Jun 1971"
+],
+[
+"place of birth",
+"Lorica, Cordoba, Colombia"
+],
+[
+"nationality",
+"Colombia"
+],
+[
+"citizenship",
+"Colombia"
+],
+[
+"address",
+"Colombia"
+]
+],
+"papers": [
+[
+"Cedula No.",
+"15031586",
+"Colombia"
+]
+]
+}
+]
+],
+[
+"new-7583",
+{
+"10652": "OPEN",
+"10653": "OPEN"
+},
+{
+"number": "7583",
+"type": "Entity",
+"names": [
+"CREDISA S.A.",
+"COMERCIALIZADORA AUTOMOTRIZ S.A."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Avenida 7 Norte No. 23N-81, Cali, Colombia"
+],
+[
+"address",
+"Avenida 7 Norte No. 23-77, Cali, Colombia"
+],
+[
+"address",
+"Carrera 7D Bis No. 68-58, Cali, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"800065773-6",
+"Colombia"
+]
+]
+},
+[
+{
+"number": "10652",
+"type": "Entity",
+"names": [
+"COMERCIALIZADORA BRIMAR'S, S.A. DE C.V."
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Calle Riva Palacio Sur No. 675, Col. Jorge Almada, Culiacan, Sinaloa, Mexico"
+]
+],
+"papers": [
+[
+"R.F.C.",
+"CBS9710303N4",
+"Mexico"
+]
+]
+},
+{
+"number": "10653",
+"type": "Entity",
+"names": [
+"COMERCIALIZADORA TOQUIN, S.A. DE C.V.",
+"CHIKA'S COSMETICS AND ACCESSORIES"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Poniente 140 #639, Col. Industrial Vallejo, Mexico, Distrito Federal, Mexico"
+],
+[
+"address",
+"Calle Parras, Numero 1750 Int. C, Col. Alamo Oriente, Tlaquepaque, Jalisco, Mexico"
+],
+[
+"address",
+"Calle Paseo del Hospisio 22 1038, Col. Colonia La Perla, Guadalajara, Jalisco, Mexico"
+],
+[
+"address",
+"Calzada Gonzalez Gallo, numero 3064, Col. Lomas de San Pedro, Guadalajara, Jalisco, 44897, Mexico"
+]
+],
+"papers": [
+[
+"R.F.C.",
+"CTO010731CH9",
+"Mexico"
+]
+]
+}
+]
+],
+[
+"new-12484",
+{
+"15252": "OPEN"
+},
+{
+"number": "12484",
+"type": "Individual",
+"names": [
+"RODRIGUEZ OLIVERA, Luis",
+"MORFAN RODRIGUEZ, Luis Fernando",
+"RODRIGUEZ MORFIN, Luis",
+"RODRIGUEZ OLIVERA, Luis Fernando"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"03 Apr 1972"
+],
+[
+"born",
+"1960"
+],
+[
+"born",
+"1966"
+],
+[
+"citizenship",
+"Mexico"
+],
+[
+"nationality",
+"Mexico"
+],
+[
+"place of birth",
+"Tecalitlan, Jalisco, Mexico"
+],
+[
+"address",
+"Plaza Pabellion, Zapopan, Jalisco, Mexico"
+],
+[
+"address",
+"Colonia Providencia, Calle Quebec, Apt. 1127, Guadalajara, Jalisco, Mexico"
+],
+[
+"address",
+"4179 Colonia Miravalle, Guadalajara, Jalisco, Mexico"
+],
+[
+"address",
+"Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico"
+],
+[
+"address",
+"Vereda Del Canario 1, Guadalajara, Jalisco, Mexico"
+],
+[
+"address",
+"Puerto de Hierro, Zapopan, Jalisco, Mexico"
+],
+[
+"address",
+"Fresno, CA, United States"
+]
+],
+"papers": []
+},
+[
+{
+"number": "15252",
+"type": "Individual",
+"names": [
+"FLORES PACHECO, Cenobio",
+"CHECO",
+"CHEKO",
+"CASTRO VILLA, Luis Fernando"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"13 Nov 1974"
+],
+[
+"citizenship",
+"Mexico"
+]
+],
+"papers": []
+}
+]
+],
+[
+"new-34024",
+{
+"11281": "OPEN"
+},
+{
+"number": "34024",
+"type": "Individual",
+"names": [
+"LU, Hezheng"
+],
+"programs": [
+"DPRK3"
+],
+"rows": [
+[
+"born",
+"06 Apr 1974"
+],
+[
+"nationality",
+"China"
+],
+[
+"place of birth",
+"Shanghai, China"
+],
+[
+"address",
+"Room 810, No. 760, Qinzhou Road, Xuhui District, Shanghai, China"
+],
+[
+"address",
+"Guangzhou, Guangdong, China"
+],
+[
+"linked to",
+"SEK STUDIO (Providing support to)"
+]
+],
+"papers": [
+[
+"National ID No.",
+"31010619740406283X",
+"China"
+],
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"North Korea Sanctions Regulations, sections 510.201 and 510.210",
+""
+],
+[
+"Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+"North Korea Sanctions Regulations section 510.214",
+""
+]
+]
+},
+[
+{
+"number": "11281",
+"type": "Individual",
+"names": [
+"CHA, Ta Fa",
+"CHA TA FA",
+"LU, Chin Shun",
+"LU TA FA",
+"CHATURONG, Thaiyai",
+"TA FA",
+"CHATURONG, Taiyai"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"05 Mar 1958"
+],
+[
+"address",
+"Burma"
+],
+[
+"address",
+"29, Wawi Sub-district, Mae Suai District, Chiang Rai, Thailand"
+]
+],
+"papers": [
+[
+"National ID No.",
+"3501000250521",
+"Thailand"
+]
+]
+}
+]
+],
+[
+"new-33451",
+{
+"4702": "OPEN",
+"6366": "OPEN"
+},
+{
+"number": "33451",
+"type": "Entity",
+"names": [
+"PEOPLE'S FRONT FOR DEMOCRACY AND JUSTICE"
+],
+"programs": [
+"ETHIOPIA-EO14046"
+],
+"rows": [
+[
+"address",
+"Eritrea"
+]
+],
+"papers": [
+[
+"Organization Established Date",
+"1993",
+""
+],
+[
+"Organization Type",
+"Activities of political organizations",
+""
+]
+]
+},
+[
+{
+"number": "4702",
+"type": "Entity",
+"names": [
+"KURDISTAN WORKERS' PARTY",
+"PKK",
+"PARTIYA KARKERAN KURDISTAN",
+"THE PEOPLE'S DEFENSE FORCE",
+"HALU MESRU SAVUNMA KUVVETI",
+"FREEDOM AND DEMOCRACY CONGRESS OF KURDISTAN",
+"KADEK",
+"KURDISTAN FREEDOM AND DEMOCRACY CONGRESS",
+"KURDISTAN PEOPLE'S CONGRESS",
+"PEOPLE'S CONGRESS OF KURDISTAN",
+"KONGRA-GEL",
+"KGK",
+"HSK",
+"KHK"
+],
+"programs": [
+"FTO",
+"SDGT",
+"SDNTK"
+],
+"rows": [],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "6366",
+"type": "Entity",
+"names": [
+"AL QA'IDA",
+"ISLAMIC SALVATION FOUNDATION",
+"THE GROUP FOR THE PRESERVATION OF THE HOLY SITES",
+"THE ISLAMIC ARMY FOR THE LIBERATION OF THE HOLY PLACES",
+"THE WORLD ISLAMIC FRONT FOR JIHAD AGAINST JEWS AND CRUSADERS",
+"AL QAEDA",
+"THE BASE",
+"USAMA BIN LADEN NETWORK",
+"USAMA BIN LADEN ORGANIZATION",
+"AL QAIDA",
+"INTERNATIONAL FRONT FOR FIGHTING JEWS AND CRUSADES",
+"ISLAMIC ARMY FOR THE LIBERATION OF HOLY SITES",
+"AL-JIHAD",
+"EGYPTIAN AL-JIHAD",
+"EGYPTIAN ISLAMIC JIHAD",
+"NEW JIHAD",
+"THE JIHAD GROUP",
+"ISLAMIC ARMY"
+],
+"programs": [
+"FTO",
+"SDGT"
+],
+"rows": [],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-17175",
+{
+"10044": "OPEN"
+},
+{
+"number": "17175",
+"type": "Individual",
+"names": [
+"AL-'AJMI, Hajjaj Fahd Hajjaj Muhammad Shabib",
+"AL-AJMI, Hijaj Fahid Hijaj Muhammad Sabib",
+"AL-ACMI, Hicac Fehid Hicac Muhammed Sebib",
+"AL-AJMI, Hajjaj Bin-Fahad",
+"AL-AJAMI, Sheikh Hajaj",
+"AL-AJAMI, Hajaj",
+"AJAMI, Ajaj"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"10 Aug 1987"
+],
+[
+"nationality",
+"Kuwait"
+],
+[
+"place of birth",
+"Kuwait"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "10044",
+"type": "Individual",
+"names": [
+"FAYAD, Sobhi Mahmoud",
+"FAYADH, Sobhi Mahmoud",
+"FAYYAD, Subhi Mahmud",
+"FAYAD, Soubi Mamout"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"20 Aug 1965"
+],
+[
+"place of birth",
+"Al-Taybe, Lebanon"
+],
+[
+"citizenship",
+"Lebanon"
+],
+[
+"citizenship",
+"Paraguay"
+],
+[
+"address",
+"315, Piso 3, Galeria Page, Ciudad del Este, Paraguay"
+]
+],
+"papers": [
+[
+"Passport",
+"1035562",
+"Paraguay"
+],
+[
+"Passport",
+"220705",
+"Paraguay"
+],
+[
+"Passport",
+"189103",
+"Paraguay"
+],
+[
+"Passport",
+"142517",
+"Paraguay"
+],
+[
+"Passport",
+"002301585",
+"Paraguay"
+],
+[
+"Additional Sanctions Information",
+"Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-33535",
+{
+"4693": "OPEN"
+},
+{
+"number": "33535",
+"type": "Individual",
+"names": [
+"NEMARIAM, Abraha Kassa",
+"KASSA, Wedi",
+"KASSA, Abraha"
+],
+"programs": [
+"ETHIOPIA-EO14046"
+],
+"rows": [
+[
+"born",
+"15 Jul 1953"
+],
+[
+"nationality",
+"Eritrea"
+],
+[
+"place of birth",
+"Eritrea"
+],
+[
+"address",
+"Eritrea"
+]
+],
+"papers": [
+[
+"Passport",
+"D000294",
+"Eritrea"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+[
+{
+"number": "4693",
+"type": "Entity",
+"names": [
+"EUZKADI TA ASKATASUNA",
+"BASQUE FATHERLAND AND LIBERTY",
+"ETA",
+"BATASUNA",
+"EUSKAL HERRITARROK",
+"HERRI BATASUNA",
+"ASKATASUNA",
+"EKIN",
+"K.A.S.",
+"XAKI",
+"JARRAI-HAIKA-SEGI",
+"EPANASTATIKI PIRINES",
+"POPULAR REVOLUTIONARY STRUGGLE"
+],
+"programs": [
+"SDGT"
+],
+"rows": [],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-48640",
+{
+"50193": "OPEN",
+"36009": "OPEN",
+"36076": "OPEN",
+"36078": "OPEN"
+},
+{
+"number": "48640",
+"type": "Entity",
+"names": [
+"ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI",
+"ETASIS A.S."
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"2001 Cadde No 36, 75, Yil Mahallesi, Odunpazari, 26250, Turkey"
+]
+],
+"papers": [
+[
+"Registration Number",
+"26355",
+"Turkey"
+],
+[
+"Tax ID No.",
+"7838098822",
+"Turkey"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+},
+[
+{
+"number": "50193",
+"type": "Entity",
+"names": [
+"TAHA SAVUNMA SANAYI VE TICARET ANONIM SIRKETI"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Icerenkoy Mah. Kucukbakkalkoy Yolu Cad. Cemre Apt No: 33, D. 1, Atasehir, Istanbul, 34752, Turkey"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+],
+[
+"Organization Established Date",
+"28 Sep 2018",
+""
+],
+[
+"Organization Type",
+"Defense activities",
+""
+]
+]
+},
+{
+"number": "36009",
+"type": "Entity",
+"names": [
+"BASLAM PETROL SANAYI VE TICARET ANONIM SIRKETI"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Sariyer Istinye Mahallesi Bostan Sokak No: 12, Istanbul, 34460, Turkey"
+],
+[
+"remark",
+"(Linked To: AYAN, Sitki)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"988020-0",
+"Turkey"
+],
+[
+"Istanbul Chamber of Comm. No.",
+"985486",
+"Turkey"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "36076",
+"type": "Entity",
+"names": [
+"PERLITE INSAAT SANAYI VE TICARET ANONIM SIRKETI"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Instinye MH. Bostan Sk. No. 12 Sariyer, Istanbul, Turkey"
+],
+[
+"address",
+"No. 29 Resitpasa Mah.Denizbank Ust Sitesi Yol Sok, Sariyer, Istanbul, 34467, Turkey"
+],
+[
+"remark",
+"(Linked To: AYAN, Sitki)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"846993-0",
+"Turkey"
+],
+[
+"Istanbul Chamber of Comm. No.",
+"848039",
+"Turkey"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "36078",
+"type": "Entity",
+"names": [
+"SOMAS ENERJI SANAYI VE TICARET ANONIM SIRKETI"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"address",
+"Instinye Mah. Bostan Sok. No. 12 Sariyer, Istanbul, Turkey"
+],
+[
+"address",
+"Resitpasa Mah. Denizbank Ust Sitesi Yol Sok. No. 29 Sariyer, Istanbul, 34467, Turkey"
+],
+[
+"remark",
+"(Linked To: AYAN, Sitki)"
+]
+],
+"papers": [
+[
+"Registration Number",
+"631434-0",
+"Turkey"
+],
+[
+"Istanbul Chamber of Comm. No.",
+"631434",
+"Turkey"
+],
+[
+"Central Registration System Number",
+"0773-0324-4740-0012",
+"Turkey"
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+],
+[
+"new-45552",
+{
+"33879": "OPEN",
+"36658": "OPEN",
+"45986": "OPEN"
+},
+{
+"number": "45552",
+"type": "Entity",
+"names": [
+"AGRO VOCE D.O.O. LAKTASI",
+"AGRO VOCE D.O.O. ZA VOCARSTVO PROIZVODNJU I TRGOVINU LAKTASI",
+"AGRO VOCE D.O.O."
+],
+"programs": [
+"BALKANS-EO14033"
+],
+"rows": [
+[
+"address",
+"Aleksandrovac BB, Laktasi, 78250, Bosnia and Herzegovina"
+],
+[
+"linked to",
+"DODIK, Gorica (Owns, controls, or operates)"
+]
+],
+"papers": [
+[
+"Business Registration Number",
+"1-16884-00",
+"Bosnia and Herzegovina"
+],
+[
+"Tax ID No.",
+"4402836840009",
+"Bosnia and Herzegovina"
+]
+]
+},
+[
+{
+"number": "33879",
+"type": "Entity",
+"names": [
+"DOO BABUDOVAC BRNJAK",
+"DOO BABUDOVAC PREDUZECE ZA PROIZVODNJU, TRGOVINU I USLUGE, BRNJAK"
+],
+"programs": [
+"GLOMAG"
+],
+"rows": [
+[
+"address",
+"Brnjak Bb, Srpska Crnja, Serbia"
+],
+[
+"remark",
+"(Linked To: RADISAVLJEVIC, Miljojko)"
+]
+],
+"papers": [
+[
+"V.A.T. Number",
+"104219987",
+"Serbia"
+],
+[
+"Organization Established Date",
+"22 Dec 2005",
+""
+]
+]
+},
+{
+"number": "36658",
+"type": "Entity",
+"names": [
+"OOO AGRO-REGION",
+"OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU AGRO-REGION"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"Ul. Babkina D. 5-A, Pom. 405, Khimki, 141407, Russia"
+]
+],
+"papers": [
+[
+"Tax ID No.",
+"5047181827",
+"Russia"
+],
+[
+"Registration Number",
+"1165047052752",
+"Russia"
+],
+[
+"Government Gazette Number",
+"00568203",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+],
+[
+"Organization Established Date",
+"11 Mar 2016",
+""
+]
+]
+},
+{
+"number": "45986",
+"type": "Entity",
+"names": [
+"INTERREGIONAL PUBLIC ORGANIZATION FOR THE PROMOTION OF DOMESTIC TRADITIONS AND CULTURAL HERITAGE VECHE",
+"MOO VECHE"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"71 Ismailovskoe Highway, Building 4, Room 6, Office 9, Moscow, 105187, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1097799028348",
+"Russia"
+],
+[
+"Tax ID No.",
+"7719288461",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+}
+]
+],
+[
+"new-40539",
+{
+"7649": "OPEN",
+"56372": "OPEN",
+"21732": "OPEN",
+"49775": "OPEN"
+},
+{
+"number": "40539",
+"type": "Entity",
+"names": [
+"DOMINICANA ACQUISITION S.A."
+],
+"programs": [
+"GLOMAG"
+],
+"rows": [
+[
+"address",
+"Calle 29 de Setiembre entre Nicolas Arguello y Rudy Torga Numero 1624, Lambare, Central, Paraguay"
+]
+],
+"papers": [
+[
+"Paraguayan tax identification number",
+"80105176-2",
+"Paraguay"
+],
+[
+"Organization Established Date",
+"12 Nov 2018",
+""
+]
+]
+},
+[
+{
+"number": "7649",
+"type": "Entity",
+"names": [
+"ALBANIAN NATIONAL ARMY",
+"ANA",
+"AKSH"
+],
+"programs": [
+"BALKANS"
+],
+"rows": [],
+"papers": []
+},
+{
+"number": "56372",
+"type": "Individual",
+"names": [
+"DIANA, Cristian"
+],
+"programs": [
+"ILLICIT-DRUGS-EO14059"
+],
+"rows": [
+[
+"born",
+"24 Nov 1971"
+],
+[
+"place of birth",
+"Pordenone, Italy"
+],
+[
+"nationality",
+"Italy"
+],
+[
+"address",
+"Pordenone, Italy"
+],
+[
+"remark",
+"(Linked To: STILE ITALIANO S.R.L.; Linked To: WINDROSE TACTICAL SOLUTIONS S.R.L.S.)"
+]
+],
+"papers": [
+[
+"Passport",
+"YB8215970",
+"Italy"
+],
+[
+"Tax ID No.",
+"DNICST71S24G888J",
+"Italy"
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "21732",
+"type": "Individual",
+"names": [
+"CRAWFORD, Shane Dominic",
+"Asadullah",
+"Abu Sa'd at-Trinidadi",
+"CRAWFORD, Shane Asadullah",
+"Asad"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"22 Feb 1986"
+],
+[
+"place of birth",
+"Trinidad and Tobago"
+],
+[
+"nationality",
+"Trinidad and Tobago"
+],
+[
+"address",
+"Syria"
+]
+],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+],
+[
+"Gender",
+"Male",
+""
+]
+]
+},
+{
+"number": "49775",
+"type": "Entity",
+"names": [
+"EXITON",
+"EKSITON"
+],
+"programs": [
+"RUSSIA-EO14024"
+],
+"rows": [
+[
+"address",
+"ul. Babushkina d.7, Smolensk, 214031, Russia"
+]
+],
+"papers": [
+[
+"Registration Number",
+"1206700005423",
+"Russia"
+],
+[
+"Tax ID No.",
+"6732194193",
+"Russia"
+],
+[
+"Secondary sanctions risk",
+"See Section 11 of Executive Order 14024.",
+""
+]
+]
+}
+]
+],
+[
+"new-19186",
+{
+"48095": "OPEN"
+},
+{
+"number": "19186",
+"type": "Entity",
+"names": [
+"WAREHOUSE OUTLETS, S.A."
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Panama"
+]
+],
+"papers": [
+[
+"RUC #",
+"61872-33-350508",
+"Panama"
+]
+]
+},
+[
+{
+"number": "48095",
+"type": "Entity",
+"names": [
+"TOTAL LOOK",
+"OUTLET_TLOOK",
+"TOTAL_LOOKCLN",
+"OUTLETTLOOK"
+],
+"programs": [
+"ILLICIT-DRUGS-EO14059"
+],
+"rows": [
+[
+"address",
+"Culiacan, Sinaloa, Mexico"
+],
+[
+"remark",
+"(Linked To: ROBLEDO ARREDONDO, Adilene Mayre)"
+]
+],
+"papers": [
+[
+"Organization Type",
+"Retail sale of clothing, footwear and leather articles in specialized stores",
+""
+],
+[
+"Website",
+"www.totallook.mx",
+""
+]
+]
+}
+]
+],
+[
+"new-19199",
+{
+"56745": "OPEN"
+},
+{
+"number": "19199",
+"type": "Entity",
+"names": [
+"MEDAL INVERSIONES, S.A."
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Panama"
+]
+],
+"papers": [
+[
+"RUC #",
+"62962-44-353646",
+"Panama"
+]
+]
+},
+[
+{
+"number": "56745",
+"type": "Entity",
+"names": [
+"INVERSIONES LAURITA L AND L SA",
+"INVERSIONES LAURITA L&L SA"
+],
+"programs": [
+"ILLICIT-DRUGS-EO14059"
+],
+"rows": [
+[
+"address",
+"San Jose, Costa Rica"
+],
+[
+"remark",
+"(Linked To: MC DONALD RODRIGUEZ, Estefania)"
+]
+],
+"papers": [
+[
+"Tax ID No.",
+"3-101-703720",
+"Costa Rica"
+]
+]
+}
+]
+],
+[
+"new-25400",
+{
+"9332": "OPEN"
+},
+{
+"number": "25400",
+"type": "Individual",
+"names": [
+"MUZZAMIL, Mohammad Daoud",
+"DAWOUD, Muhammad"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"1983"
+],
+[
+"place of birth",
+"Nahr-e Saraj District, Helmand Province, Afghanistan"
+],
+[
+"address",
+"Afghanistan"
+],
+[
+"linked to",
+"TALIBAN (Acting for or on behalf of)"
+]
+],
+"papers": [
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+[
+{
+"number": "9332",
+"type": "Individual",
+"names": [
+"AL-TIKRITI, Ibrahim Sabawi Ibrahim Hasan",
+"AL-TIKRITI, Ibrahim Sab'awi Ibrahim Hasan",
+"AL-TIKRITI, Ibrahim Sabawi Ibrahim Hassan",
+"AL-TIKRITI, Ibrahim Sabawi Ibrahim Al-Hassan",
+"SALMAN, Muhammad Da'ud"
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"born",
+"25 Oct 1983"
+],
+[
+"born",
+"1977"
+],
+[
+"place of birth",
+"Baghdad, Iraq"
+],
+[
+"nationality",
+"Iraq"
+],
+[
+"address",
+"Iraq"
+],
+[
+"address",
+"Al-Shahid Street, Al-Mahata Neighborhood, Az Zabadani, Syria"
+],
+[
+"address",
+"Fuad Dawod Farm, Az Zabadani, Damascus, Syria"
+]
+],
+"papers": [
+[
+"Passport",
+"284173",
+"Iraq"
+]
+]
+}
+]
+],
+[
+"new-11554",
+{
+"17032": "OPEN"
+},
+{
+"number": "11554",
+"type": "Individual",
+"names": [
+"FLOREZ UPEGUI, Francisco Antonio",
+"DON PACHO"
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"born",
+"10 May 1950"
+],
+[
+"citizenship",
+"Colombia"
+],
+[
+"nationality",
+"Colombia"
+],
+[
+"address",
+"c/o FLOREZ HERMANOS LTDA., Medellin, Colombia"
+],
+[
+"address",
+"c/o CANALES VENECIA LTDA., Envigado, Antioquia, Colombia"
+],
+[
+"address",
+"Calle 4 Sur No. 43B-60, Medellin, Colombia"
+]
+],
+"papers": [
+[
+"Cedula No.",
+"8308988",
+"Colombia"
+],
+[
+"Passport",
+"AG708213",
+"Colombia"
+]
+]
+},
+[
+{
+"number": "17032",
+"type": "Individual",
+"names": [
+"ROJAS, Edinson Rodolfo",
+"PICHI"
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"born",
+"26 Sep 1973"
+],
+[
+"place of birth",
+"Medellin, Colombia"
+],
+[
+"citizenship",
+"Colombia"
+]
+],
+"papers": [
+[
+"Cedula No.",
+"98593559",
+"Colombia"
+]
+]
+}
+]
+],
+[
+"new-6719",
+{
+"11880": "OPEN"
+},
+{
+"number": "6719",
+"type": "Entity",
+"names": [
+"AGRICOLA GANADERA HENAO GONZALEZ Y CIA. S.C.S."
+],
+"programs": [
+"SDNT"
+],
+"rows": [
+[
+"address",
+"Carrera 4A No. 16-04 apt. 303, Cartago, Colombia"
+],
+[
+"address",
+"Km. 5 Via Aeropuerto, Cartago, Colombia"
+],
+[
+"address",
+"Carrera 1 No. 13-08, Cartago, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"800021615-1",
+"Colombia"
+]
+]
+},
+[
+{
+"number": "11880",
+"type": "Entity",
+"names": [
+"AGUILAR AGUILAR Y CIA. LTDA."
+],
+"programs": [
+"SDNTK"
+],
+"rows": [
+[
+"address",
+"Carrera 70H No. 127A-26, Bogota, Colombia"
+]
+],
+"papers": [
+[
+"NIT #",
+"900039614-6",
+"Colombia"
+]
+]
+}
+]
+],
+[
+"new-8349",
+{
+"6897": "OPEN",
+"37417": "OPEN"
+},
+{
+"number": "8349",
+"type": "Individual",
+"names": [
+"ATIA, Hachim K."
+],
+"programs": [
+"IRAQ2"
+],
+"rows": [
+[
+"address",
+"Hay Al-Adil Mahala-645, Zukak-8, No.-39, Baghdad, Iraq"
+]
+],
+"papers": []
+},
+[
+{
+"number": "6897",
+"type": "Entity",
+"names": [
+"SALAFIST GROUP FOR CALL AND COMBAT",
+"GSPC",
+"LE GROUPE SALAFISTE POUR LA PREDICATION ET LE COMBAT",
+"SALAFIST GROUP FOR PREACHING AND COMBAT",
+"AL-QA'IDA IN THE ISLAMIC MAGHREB",
+"AQIM",
+"TANZIM AL-QA'IDA FI BILAD AL-MAGHRIB AL-ISLAMIYA"
+],
+"programs": [
+"FTO",
+"SDGT"
+],
+"rows": [],
+"papers": [
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+},
+{
+"number": "37417",
+"type": "Individual",
+"names": [
+"ATTIA, Hussein Kamel",
+"ATTIEH, Hussein Kamel",
+"ATIYAH, Husayn",
+"ATTIYAH, Husayn",
+"ATIEH, Hussein"
+],
+"programs": [
+"SDGT"
+],
+"rows": [
+[
+"born",
+"19 Dec 1965"
+],
+[
+"nationality",
+"Lebanon"
+],
+[
+"address",
+"Lebanon"
+],
+[
+"remark",
+"(Linked To: ABDALLAH, Ahmad Jalal Reda)"
+]
+],
+"papers": [
+[
+"Gender",
+"Male",
+""
+],
+[
+"Secondary sanctions risk",
+"section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+""
+]
+]
+}
+]
+]
 ]
 }

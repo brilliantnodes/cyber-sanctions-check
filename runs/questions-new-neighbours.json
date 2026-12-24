@@ -1,0 +1,1183 @@
+[
+ {
+  "case": "new-46628",
+  "tx": "0xfa34d479c313f668be250f53047a2f75e6be9c3dd86f7d81f74b6e55af56311d",
+  "want": {
+   "49346": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"49346\": \"OPEN\"}",
+   "raw": [
+    "49346 OPEN DIFFERENT | The names of the two records are distinctly different:\n- **MEGASAN ELEKTRONIK TICARET VE SANAYI ANONIM SIRKETI**\n- **TAKSAN MAKINA SANAYI VE TICARET ANONIM SIRKETI**\n\nNo variation in spelling, translation, or abbreviation aligns them. The addresses, tax IDs, and business registration numbers are also entirely different.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "49346": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-12843",
+  "tx": "0xf93e5af43120854c51b84b005a0230686e89744e89d3e4df43fd068b6705bac8",
+  "want": {
+   "32171": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"32171\": \"OPEN\"}",
+   "raw": [
+    "32171 OPEN DIFFERENT | rn between 1957 and 1969 with aliases like \"AL-LIBI\"), whereas Record 2 refers to \"AL-JAMAL, Sa'id Ahmad Muhammad\" (a Yemeni national born in 1978 or 1979 residing in Iran). The primary names, aliases, nationalities, dates of birth, and identifying details are entirely different, representing two completely distinct individuals. \n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "32171": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-35738",
+  "tx": "0x1d9150215bc7c946d877c7b65d67fd642655eb14a89271fa2bb4b4e07769132c",
+  "want": {
+   "32292": "OPEN",
+   "27225": "OPEN",
+   "55454": "OPEN",
+   "32370": "OPEN",
+   "11277": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11277\": \"OPEN\", \"27225\": \"OPEN\", \"32292\": \"OPEN\", \"32370\": \"OPEN\", \"55454\": \"OPEN\"}",
+   "raw": [
+    "32292 OPEN DIFFERENT | The names differ: \u201cAung Hlaing\u201d versus \u201cAung Naing\u201d (with additional aliases for Record 2). Their birth dates also differ (1977 vs 1962/1969), and Record 2 has additional identifying details inconsistent with Record 1. These are two different parties.\n\nANSWER: DIFFERENT",
+    "27225 OPEN DIFFERENT | The names are not the same: \u201cOO, Aung Hlaing\u201d differs from \u201cHLAING, Min Aung\u201d in both surname and given-name order/content. Their birth dates also differ sharply (11 Jun 1977 vs. 03 Jul 1956), and one has a listed birthplace while the other does not. These differences indicate two different people.\n\nANSWER: DIFFERENT",
+    "55454 OPEN DIFFERENT | The names differ: \u201cAung Hlaing\u201d versus \u201cAung Ko Ko.\u201d Their birth dates also differ: 11 Jun 1977 versus 10 Jan 1971. These are different parties.\n\nANSWER: DIFFERENT",
+    "32370 OPEN DIFFERENT | The names are not the same: \u201cOO, Aung Hlaing\u201d versus \u201cAUNG, Hlaing Bwar\u201d (with other name \u201cAUNG, U Hlaing Bwar\u201d). The birth dates also differ: 11 Jun 1977 versus 22 May 1993. These details indicate two different people.\n\nANSWER: DIFFERENT",
+    "11277 OPEN DIFFERENT | The names are not the same: Record 1 is Aung Hlaing Oo, while Record 2 is Aung Hla with several aliases. Their birth dates also differ (11 Jun 1977 vs. 09 Feb 1969), which speaks against them being the same person. Therefore these records describe different parties.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+  },
+  "answers": {
+   "11277": "OPEN",
+   "27225": "OPEN",
+   "32292": "OPEN",
+   "32370": "OPEN",
+   "55454": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-6722",
+  "tx": "0x2a5749408874d849b847d9a2741414f8f2da0969ac5ec3274673ed73665c4ddb",
+  "want": {
+   "58055": "OPEN",
+   "11610": "OPEN",
+   "35990": "OPEN",
+   "18631": "OPEN",
+   "43123": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11610\": \"OPEN\", \"18631\": \"OPEN\", \"35990\": \"OPEN\", \"43123\": \"OPEN\", \"58055\": \"OPEN\"}",
+   "raw": [
+    "58055 OPEN DIFFERENT | ity in Cuba named \"MILICIAS DE TROPAS TERRITORIALES\" (also known as \"TERRITORIAL TROOP MILITIAS\" or \"MTT\"). Although the acronym \"MTT\" matches the abbreviation for \"M.T.T. LTDA.\", the underlying names, countries of operation, and organizational natures are entirely different. Therefore, these are two completely distinct entities.\n\nANSWER: DIFFERENT",
+    "11610 OPEN DIFFERENT |  a Colombian NIT number, operating under the SDNT program. Record 2 refers to \"METAL & MINERAL TRADE S.A.R.L.\" (also known as MMT) based in Luxembourg with a Luxembourgish Registration ID, operating under the IRAN program. The names, locations, registration details, and sanction programs of the two records are entirely unrelated.\n\nANSWER: DIFFERENT",
+    "35990 OPEN DIFFERENT | INARIA TECNICA Y TIERRAS LTDA.\" (also known as M.T.T. LTDA.), whereas Record 2 is a Russian individual named \"Mikhail Iskrilsky\" with the aliases \"Tropa\" and \"Mty\". There is no overlap in the names, types of entities, or geographic locations between the two records. Therefore, they clearly refer to two entirely different parties.\n\nANSWER: DIFFERENT",
+    "18631 OPEN DIFFERENT | ECNICA Y TIERRAS LTDA.\" (associated with the SDNT program), while Record 2 refers to a militant group based in Indonesia named \"MUJAHIDIN INDONESIA TIMUR\" (associated with the SDGT program). The names, locations, and nature of the entities are completely distinct and unrelated. Therefore, these are two entirely different parties.\n\nANSWER: DIFFERENT",
+    "43123 OPEN DIFFERENT | ted liability company named \"Obshchestvo s Ogranichennoi Otvetstvennostiu Mezhdunarodye Transportnye Uslugi\" (OOO MTU) with Russian registration and tax IDs. The names, languages, countries of operation, and identifying numbers are completely different. Therefore, these records pertain to two entirely separate corporate entities.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "11610": "OPEN",
+   "18631": "OPEN",
+   "35990": "OPEN",
+   "43123": "OPEN",
+   "58055": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-45791",
+  "tx": "0xc5b96c8dd4a4d01b62203eafd96142de8a54c002a060a6251865f63052e5d65e",
+  "want": {
+   "53149": "OPEN",
+   "35765": "OPEN",
+   "39217": "OPEN",
+   "41068": "OPEN",
+   "41536": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"35765\": \"OPEN\", \"39217\": \"OPEN\", \"41068\": \"OPEN\", \"41536\": \"OPEN\", \"53149\": \"OPEN\"}",
+   "raw": [
+    "53149 OPEN DIFFERENT |  like \"SUN TEC\") are phonetically and structurally distinct from the name in RECORD 2 (\"SUN SCIENCE INTERNATIONAL CO., LIMITED\"). The addresses (Burma vs. Hong Kong) and establishment dates (1996 vs. 2024) differ significantly. There is no overlap in aliases, registration details, or sanctions programs to suggest the same entity.\n\nANSWER: DIFFERENT",
+    "35765 OPEN DIFFERENT | TIONAL TRADING COMPANY LIMITED\") and RECORD 2 (\"HTOO GROUP OF COMPANIES\") are entirely distinct with no overlapping variations. The addresses are different (Nay Pyi Taw/Yangon vs. Yangon only), and the linked individuals (\"AUNG, Sit Taing\" vs. \"ZA, Tay\") are unrelated. No shared identifiers or connections suggest the same entity.\n\nANSWER: DIFFERENT",
+    "39217 OPEN DIFFERENT | TAC INTERNATIONAL TRADING COMPANY LIMITED,\" \"SUN TEC\") and RECORD 2 (e.g., \"DYNASTY INTERNATIONAL COMPANY LIMITED,\" \"DGC\") are entirely distinct with no overlapping variations. The addresses and linked individuals (\"AUNG, Sit Taing\" vs. \"MYINT, Aung Moe\") also differ. There is no indication these records refer to the same entity.\n\nANSWER: DIFFERENT",
+    "41068 OPEN DIFFERENT | ECORD 1** (e.g., *SUNTAC INTERNATIONAL TRADING COMPANY LIMITED*, *SUN TEC*) and **RECORD 2** (e.g., *CLOSED JOINT STOCK COMPANY RSK TECHNOLOGIES*, *RSK GROUP*) share no overlapping or transliterated variations. The addresses (Burma vs. Russia) and organizational details (e.g., registration numbers, tax IDs) are entirely distinct.\n\nANSWER: DIFFERENT",
+    "41536 OPEN DIFFERENT | , \"SUNTAC,\" \"SUN TEC\") and RECORD 2 (\"ASIA SUN TRADING\") share no clear overlap in core branding or spelling. The addresses (Nay Pyi Taw/Yangon vs. Bahan, Yangon) and organization types (\"Management consultancy\" vs. \"Wholesale of fuels\") differ significantly. The establishment dates (1996 vs. 2015) also suggest distinct entities.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "35765": "OPEN",
+   "39217": "OPEN",
+   "41068": "OPEN",
+   "41536": "OPEN",
+   "53149": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-47352",
+  "tx": "0x1e727dde658a4285f086c80926fb611d30e3d2e12414f3ec8f42f8bd8c99f411",
+  "want": {
+   "41187": "OPEN",
+   "49389": "OPEN",
+   "54749": "OPEN",
+   "44659": "OPEN",
+   "19892": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"19892\": \"OPEN\", \"41187\": \"OPEN\", \"44659\": \"OPEN\", \"49389\": \"OPEN\", \"54749\": \"OPEN\"}",
+   "raw": [
+    "41187 OPEN DIFFERENT | Names differ in order and spelling (Tin Latt Min vs Tun Min Latt) but could be variants. Birth dates (1968 vs 1969), genders (female vs male), and National ID numbers are incompatible. Addresses and other details also fail to align.  \nANSWER: DIFFERENT",
+    "49389 OPEN DIFFERENT |  ordering (\"MIN, Tin Latt\" vs. \"JOINT STOCK COMPANY OLOVYANNAYA RUDNAYA KOMPANIYA\"/\"TIN MINING COMPANY\"). RECORD 1 describes a female individual born in 1968 with Burmese ID, while RECORD 2 describes a Russian-registered company with tax and registration numbers. Per the rules, a person and a company are always different parties.\n\nANSWER: DIFFERENT",
+    "54749 OPEN DIFFERENT | Names differ substantially (MIN/Tin Latt vs WIN/Tin or Saw Tin) with no plausible spelling, order, or shortening match. Conflicting details include opposite genders plus mismatched birth dates and ID numbers.  \nANSWER: DIFFERENT",
+    "44659 OPEN DIFFERENT | Names differ completely: \"Tin Latt Min\" (female) vs. \"Zaw Min Tun/Htun\" (male) show no spelling, order, or translation overlap. Birth dates (1968 vs. 2001), genders, and ID numbers also conflict directly. These are unrelated individuals.\n\nANSWER: DIFFERENT",
+    "19892 OPEN DIFFERENT | Names differ completely (\"MIN, Tin Latt\" vs. \"ISIL-YEMEN\" and variants) with no possible spelling, translation, or shortening match. One record describes a female individual born in 1968 in Burma; the other describes a Yemen-based terrorist group. A person and an organization are always distinct parties.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+  },
+  "answers": {
+   "19892": "OPEN",
+   "41187": "OPEN",
+   "44659": "OPEN",
+   "49389": "OPEN",
+   "54749": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-6539",
+  "tx": "0x5edafdbefca7d02a9d20ed51feb08d598a43905dd9a1c28d935d790efdcf5487",
+  "want": {
+   "33938": "OPEN",
+   "56319": "OPEN",
+   "27345": "OPEN",
+   "15871": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"15871\": \"OPEN\", \"27345\": \"OPEN\", \"33938\": \"OPEN\", \"56319\": \"OPEN\"}",
+   "raw": [
+    "33938 OPEN DIFFERENT | Neither DISTRIBUIDORA DE ELEMENTOS PARA LA CONSTRUCCION S.A. nor D'ELCON S.A. matches COCHAN S.A. or any of its listed aliases. The Colombian address and NIT versus the Angolan address and registration further support that these are distinct companies.\n\nANSWER: DIFFERENT",
+    "56319 OPEN DIFFERENT | \u201cDISTRIBUIDORA DE ELEMENTOS PARA LA CONSTRUCCION S.A.\u201d and its alias \u201cD'ELCON S.A.\u201d do not match \u201cCUCINA DEL PORTO S.A. DE C.V.\u201d by spelling, abbreviation, or translation. The records also identify companies in different countries\u2014Colombia and Mexico\u2014with different registration identifiers and no shared identifying details.\n\nANSWER: DIFFERENT",
+    "27345 OPEN DIFFERENT | Neither DISTRIBUIDORA DE ELEMENTOS PARA LA CONSTRUCCION S.A. nor D'ELCON S.A. matches any of RECORD 2\u2019s names. The different Colombian NIT numbers and addresses in Cali versus Barranquilla further support that these are distinct companies.\n\nANSWER: DIFFERENT",
+    "15871 OPEN DIFFERENT | DISTRIBUIDORA DE ELEMENTOS PARA LA CONSTRUCCION S.A. and D\u2019ELCON S.A. do not match CLAN DEL GOLFO or any of its listed aliases. Record 1 identifies a company in Cali with a Colombian tax number, while Record 2 identifies a criminal and terrorist organization; sharing Colombia does not establish identity.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+  },
+  "answers": {
+   "15871": "OPEN",
+   "27345": "OPEN",
+   "33938": "OPEN",
+   "56319": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-13367",
+  "tx": "0xe89e963f44ef3920c14174334dd23c95323f592583d0b746bb55a4a67bae3b31",
+  "want": {
+   "30648": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"30648\": \"OPEN\"}",
+   "raw": [
+    "30648 OPEN DIFFERENT | The names do not identify the same person: \u201cMUHAMMAD\u201d and \u201cMohammad\u201d are common name variants, while \u201cSANA\u201d and \u201cSANAI\u201d are only superficially similar aliases. The birth dates (1984 or 1990 versus 1972) and birthplaces (Rabak, Sudan versus Semnan, Iran) also conflict.\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "30648": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-12096",
+  "tx": "0xa9f46504375e123fe8c50c34ff260cff115f497d242daa11a5e995d3726a7dde",
+  "want": {
+   "12193": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"12193\": \"OPEN\"}",
+   "raw": [
+    "12193 OPEN DIFFERENT | The names \"MASA FACIL, S.A. DE C.V.\" and \"MANTENIMIENTO, AERONAUTICA, TRANSPORTE, Y SERVICIOS AEREOS S.A. DE C.V.\" (abbr. M.A.T.S.A.) share no words, meaning, spelling, or abbreviation.  \nAddresses, identifiers, and programs also differ with no overlap.  \nThese are unrelated companies.  \nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+  },
+  "answers": {
+   "12193": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8371",
+  "tx": "0x26c721ae9429dbc0eb045304a13bbd3f3edb0ff48bc550b2268395681660d7cb",
+  "want": {
+   "11619": "OPEN",
+   "49456": "OPEN",
+   "15950": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11619\": \"OPEN\", \"15950\": \"OPEN\", \"49456\": \"OPEN\"}",
+   "raw": [
+    "11619 OPEN DIFFERENT | I.P.C. INTERNATIONAL LIMITED. The two records list completely different primary names, distinct programs (IRAQ2 vs IRAN) and disparate addresses (United Kingdom only vs multiple sites in Iran, Turkey, India, Korea and China). There is no explicit evidence that the UK company is a branch or alias of the Iranian petrochemical firm.\n\nANSWER: DIFFERENT",
+    "49456 OPEN DIFFERENT | \n\nThe names are not the same or plausible variants: \u201cI.P.C. INTERNATIONAL LIMITED\u201d does not match \u201cPAKO INTERNATIONAL TRADING LIMITED.\u201d Their addresses and programs also differ, with no shared identifying details. Therefore they are separate parties.\nANSWER: DIFFERENT",
+    "15950 OPEN DIFFERENT | AL LIMITED\u201d versus \u201cBANDAR IMAM PETROCHEMICAL COMPANY,\u201d and none of the alternate names match the first record. The addresses and programs also point to different jurisdictions and sanctions contexts, with the first in the UK/IRAQ2 and the second in Iran/IRAN-related programs. Therefore, the records describe two different parties.\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "disagree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+  },
+  "answers": {
+   "11619": "OPEN",
+   "15950": "OPEN",
+   "49456": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-6709",
+  "tx": "0x4dbb6c0a5359fbf073fa8e3317c84439ce747faad0da48c3026f4f81d1818dbf",
+  "want": {
+   "33938": "OPEN",
+   "11278": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11278\": \"OPEN\", \"33938\": \"OPEN\"}",
+   "raw": [
+    "33938 OPEN DIFFERENT | re entirely distinct and do not overlap in any spelling, translation, or variation. RECORD 1 pertains to an individual (a person) with ties to Burma and drug trafficking, while RECORD 2 describes a company group in Angola linked to a different individual. No shared details (birth dates, places, or aliases) suggest any connection.\n\nANSWER: DIFFERENT",
+    "11278 OPEN DIFFERENT |  1 (e.g., CHANG, Chi Fu; KHUN SA) and RECORD 2 (e.g., CHANG, Chin Sung; AH SUNG) do not overlap or show clear transliteration matches. The birth years (1932/1933 vs. 1959) and places (Burma for both, but no further overlap) strongly suggest different individuals. The Thai National ID in RECORD 2 further distinguishes the parties.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "11278": "OPEN",
+   "33938": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8323",
+  "tx": "0x6292d8fd4395e2af3f84a16d195cc06172763799dbf72d61b2a612a3bf083dd3",
+  "want": {
+   "6939": "OPEN",
+   "28571": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"28571\": \"OPEN\", \"6939\": \"OPEN\"}",
+   "raw": [
+    "6939 OPEN DIFFERENT | di) does not match Mohammad Hamdi Mohammad Sadiq al-Ahdal or any of his listed aliases; the resemblance between Hamadi and al-Hamati is insufficient given the different personal names. Record 1 identifies a former Iraqi minister, while Record 2 identifies a Yemeni national born in Medina, with no identifying details linking them.\n\nANSWER: DIFFERENT",
+    "28571 OPEN DIFFERENT | Hamid Yusif al-Hammadi (Hamed Yussef Hamadi) does not match Ahmad al-Hamidawi or any of his listed aliases; the similar-looking surnames do not make the full names equivalent. Their shared connection to Iraq does not establish identity, and Record 1\u2019s former ministerial role provides no link to Record 2.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "answers": {
+   "28571": "OPEN",
+   "6939": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8416",
+  "tx": "0x7b5b6d6582d42895e2b94653ea589f11c64c070b5f9233f4252a6381bee4f3a3",
+  "want": {
+   "47622": "OPEN",
+   "51273": "OPEN",
+   "50736": "OPEN",
+   "7718": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"47622\": \"OPEN\", \"50736\": \"OPEN\", \"51273\": \"OPEN\", \"7718\": \"OPEN\"}",
+   "raw": [
+    "47622 OPEN DIFFERENT |  Ltd. (alias RWR International Commodities) is a London company listed under the Iraq program. In Record 2, Sovtest ATE is a Kursk, Russia company listed under the Russia program, and \"ATE\" there likely stands for a Russian electronics-related term. The names, locations and programs all differ, and nothing links the two entities.\n\nANSWER: DIFFERENT",
+    "51273 OPEN DIFFERENT | .T.E. International Ltd.\" and its alias \"RWR International Commodities\" share nothing with \"Powerman International Pte Ltd\" except the generic word \"International\". The addresses are in different countries (London vs Singapore), and the sanctions programs differ (Iraq-related vs Russia EO 14024), so nothing links the two records.\n\nANSWER: DIFFERENT",
+    "50736 OPEN DIFFERENT | s are not the same name: \"A.T.E. International Ltd.\" and \"RWR International Commodities\" do not match \"Athree Company Limited,\" \"Athree Co Ltd,\" or \"OOO Atri.\" The records also differ in place and sanctions program. One is a UK company under the Iraq program, and the other is a Russian company under EO 14024, established in 1998.\n\nANSWER: DIFFERENT",
+    "7718 OPEN DIFFERENT | Record 1 is a company (A.T.E. International Ltd., alias RWR International Commodities) in London under the Iraq program. Record 2 is a person (Dragan Lalovic, alias Mate) born in Bosnia under the Balkans program. The names do not match, the entity types differ, and nothing in the details links them.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "answers": {
+   "47622": "OPEN",
+   "50736": "OPEN",
+   "51273": "OPEN",
+   "7718": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-19348",
+  "tx": "0x162eeb40c05c50143c8e3f0815717d5d5cf57aac630473a963569d01ef92b31c",
+  "want": {
+   "15590": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"15590\": \"OPEN\"}",
+   "raw": [
+    "15590 OPEN DIFFERENT | The primary names and aliases do not match; the shared alias surname AL-QAHTANI appears with different given names, Faruq and Mus'ab. Record 1 gives a 1979\u20131981 birth range in Saudi Arabia and Qatari/Saudi nationality, while Record 2 gives 1 June 1976, birthplaces in Iraq, and Iraqi citizenship.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "15590": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-6859",
+  "tx": "0x3a1c19fdcac2dd6da5fc38b8cb847c2e02b1002cc3328e87b2b9b34fc19ec5c3",
+  "want": {
+   "58884": "OPEN",
+   "23012": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"23012\": \"OPEN\", \"58884\": \"OPEN\"}",
+   "raw": [
+    "58884 OPEN DIFFERENT | The names do not match: CHANG, Ping Yun / KHUN, Saeng is not a variant of KIM, Sung Gwan / KIM, Su'ng-kwan. Their birth dates and birthplaces are also inconsistent (1940 in Burma versus 1999 in Pyongyang). These are different parties.\n\nANSWER: DIFFERENT",
+    "23012 OPEN DIFFERENT | The names do not match: \u201cCHANG, Ping Yun\u201d and \u201cKHUN, Saeng\u201d are not plausible variants of \u201cCHA, Sung Jun\u201d or \u201cCH'A, Su'ng-chun.\u201d The birth dates are also very different, with 1940 versus 1966. These details indicate two different people.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "23012": "OPEN",
+   "58884": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-45468",
+  "tx": "0x90fd75f00bfb9b56144e3273c8a55f819c3499ed2c8e5bf34bee92ddb87ddbc9",
+  "want": {
+   "22687": "OPEN",
+   "41316": "OPEN",
+   "48702": "OPEN",
+   "16852": "OPEN",
+   "50080": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"16852\": \"OPEN\", \"22687\": \"OPEN\", \"41316\": \"OPEN\", \"48702\": \"OPEN\", \"50080\": \"OPEN\"}",
+   "raw": [
+    "22687 OPEN DIFFERENT |  names from SUNWAY TECH CO., LTD.; their shared technology-related wording does not establish identity. The records also identify different jurisdictions, registration numbers, addresses, and linked parties: a Burmese company linked to Sit Taing Aung versus a Chinese company linked to Shiraz Electronics Industries and Liu Baoxia.\n\nANSWER: DIFFERENT",
+    "41316 OPEN DIFFERENT | None of the SUNTAC names matches ASIA SUN GROUP or ASIA SUN GROUP COMPANY LIMITED. Their business registration numbers and establishment dates also differ, and their addresses are distinct despite both being in Hlaing Township.\n\nANSWER: DIFFERENT",
+    "48702 OPEN DIFFERENT | SUNTAC TECHNOLOGIES COMPANY LIMITED and its aliases do not match SONATEC LIMITED LIABILITY COMPANY or SONATEK LLC; their slight phonetic similarity does not establish the same name. The records also identify companies registered in different countries, with different registration numbers and addresses in Burma and Russia.\n\nANSWER: DIFFERENT",
+    "16852 OPEN DIFFERENT | \u201cSuntac Technologies,\u201d \u201cSuntac Group,\u201d and their listed variants are not the same name as \u201cSinotech Industry Co., Ltd.\u201d The records also identify different locations\u2014Burma versus China\u2014and different sanctions programs, with no shared identifiers linking them.\n\nANSWER: DIFFERENT",
+    "50080 OPEN DIFFERENT | SUNTAC Technologies Company Limited and its aliases do not match Yemen Telecommunication Asset Company for Information Technology or its aliases, Y-TAC and YTAC Company. They also have different countries, registration numbers, establishment dates, and linked parties, indicating distinct organizations.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "16852": "OPEN",
+   "22687": "OPEN",
+   "41316": "OPEN",
+   "48702": "OPEN",
+   "50080": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-15801",
+  "tx": "0x7110657eeecec9283a4906a116fef9fe18bc07b30bf0197cbef8bc8cb2d5cd71",
+  "want": {
+   "20225": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"20225\": \"OPEN\"}",
+   "raw": [
+    "20225 OPEN DIFFERENT | , Yisra Muhammad Ibrahim\u201d (Egyptian, born 1968). While both records contain \u201cHamam/Al\u2011Sa\u2018idi, Abu\u202fHammam\u201d\u2011type elements, the other aliases (e.g., Jamel\u202fAkacha vs. Bayumi variants) and the mismatched birth years and nationalities argue against them being the same individual. Therefore the evidence points to two distinct parties.  \n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "20225": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-16937",
+  "tx": "0xb3bdfc90512e9137f3b5399142d9aa5cff46c8d17c99c5a1e5f1bd54cf8b1093",
+  "want": {
+   "48304": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"48304\": \"OPEN\"}",
+   "raw": [
+    "48304 OPEN DIFFERENT | RECORD 1 refers to \"AL-NUSRAH FRONT\" and its various aliases, which are known militant groups/organizations. RECORD 2 refers to \"AL-TA'IR COMPANY,\" a transportation and storage company based in Damascus. There are no overlapping names or aliases between the two records.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "48304": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-11483",
+  "tx": "0xad6c9a7e01be7c4793d2a378b4aeb0e74f83e1f378d98b026f4aec0cca119d09",
+  "want": {
+   "54400": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"54400\": \"OPEN\"}",
+   "raw": [
+    "54400 OPEN DIFFERENT | \n\nThe names are different legal entities, with no indication that TTR GO is a shortened, translated, or reordered form of Aeronautica Condor. Their Mexican R.F.C. identifiers, locations, and associated programs are also distinct.\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "answers": {
+   "54400": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8330",
+  "tx": "0x0709dab4976ec80c9911630f8a24b0f912a6a060312ddd060daf7229f8b42000",
+  "want": {
+   "24528": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24528\": \"OPEN\"}",
+   "raw": [
+    "24528 OPEN DIFFERENT |  are not the same: Record 1 is Hussein Kamel Hassan Al-Majid (Iraqi, former Minister of Industry), while Record 2 is Husayn Al-Khalil (Lebanese, Hizballah political adviser). Only the first name Hussein and the birth year 1955 match. The surnames, places, roles, and sanctions programs all differ, so they are two different people.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "answers": {
+   "24528": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8404",
+  "tx": "0xc0eec66a3ffb2f6b487c8b6a209f7fb635e2cc59496829fc4f674d2f0ee7827b",
+  "want": {
+   "19950": "OPEN",
+   "15609": "OPEN",
+   "23419": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"15609\": \"OPEN\", \"19950\": \"OPEN\", \"23419\": \"OPEN\"}",
+   "raw": [
+    "19950 OPEN DIFFERENT | ondon, United Kingdom, under the Iraq sanctions program, whereas Record 2 refers to the \"TARIQ GIDAR GROUP\" (also known by various acronyms like TGG and TTP-related names) located in Pakistan, under the global terrorism (SDGT) program. The names and locations are entirely dissimilar, indicating two completely different entities. \n\nANSWER: DIFFERENT",
+    "15609 OPEN DIFFERENT | gdom, associated with the IRAQ2 sanctions program, whereas Record 2 names a militant Islamist group (\"MOVEMENT FOR UNITY AND JIHAD IN WEST AFRICA\" / MUJAO) based in Mali, associated with the SDGT program. The names, locations, and organizational types are completely unrelated. Therefore, these are two entirely different entities.\n\nANSWER: DIFFERENT",
+    "23419 OPEN DIFFERENT | ties are entirely different (\"T.E.G. LIMITED\" versus \"ADJ TRADING LIMITED\"). Furthermore, they are associated with completely different addresses (London, United Kingdom versus Malta and Marshall Islands) and different sanctions programs (IRAQ2 versus LIBYA3). There is no indication that these two records refer to the same party.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree"
+  },
+  "answers": {
+   "15609": "OPEN",
+   "19950": "OPEN",
+   "23419": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-41508",
+  "tx": "0xcaacf8d4dd5283424997d8a125ba62b0d382c402f1b7d5ca31ff991ef734d9a1",
+  "want": {
+   "11895": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11895\": \"OPEN\"}",
+   "raw": [
+    "11895 OPEN DIFFERENT | Marilena Georgiou and Jose Maria Negrete Luna are distinct names, not spelling variants or reordered versions of one another. Their birth dates (31 October 1987 versus 6 June 1971), birthplaces (Cyprus versus Colombia), and nationalities also differ.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "answers": {
+   "11895": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-34024",
+  "tx": "0x148dd746643da8d4f6033ec45fcea656170665171f4cf30bd916fa05f56579f5",
+  "want": {
+   "11281": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11281\": \"OPEN\"}",
+   "raw": [
+    "11281 OPEN DIFFERENT |  against \"CHA, Ta Fa\" and its aliases, which include \"LU, Chin Shun\" and \"LU TA FA\". The shared surname \"Lu\" is a different name from the given names Hezheng and Ta Fa or Chin Shun. The details also differ: born 1974 in Shanghai versus born 1958, a Chinese ID versus a Thai ID, and North Korea sanctions versus narcotics sanctions.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+  },
+  "answers": {
+   "11281": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-7583",
+  "tx": "0xd79af1f3fb3272ab000d560ff0c5f8b9b32c82389307d4c40e5a71187a2db577",
+  "want": {
+   "10652": "OPEN",
+   "10653": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"10652\": \"OPEN\", \"10653\": \"OPEN\"}",
+   "raw": [
+    "10652 OPEN DIFFERENT | OTRIZ S.A. are Colombian, whereas COMERCIALIZADORA BRIMAR'S, S.A. DE C.V. is Mexican. The shared word \"Comercializadora\" is a generic term meaning \"trading company\". The addresses (Cali, Colombia vs. Culiac\u00e1n, Mexico), identifiers (NIT vs. RFC) and programs (SDNT vs. SDNTK) are also different, so these are two separate companies.\n\nANSWER: DIFFERENT",
+    "10653 OPEN DIFFERENT | related: CREDISA S.A. / COMERCIALIZADORA AUTOMOTRIZ S.A. versus COMERCIALIZADORA TOQUIN, S.A. DE C.V. / CHIKA'S COSMETICS AND ACCESSORIES. The only overlap is the generic word \"Comercializadora\". The addresses are in different countries (Cali, Colombia versus Mexico), and the identifiers differ (Colombian NIT versus Mexican RFC).\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+  },
+  "answers": {
+   "10652": "OPEN",
+   "10653": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-33535",
+  "tx": "0x0e551d63f8025a15ef581938b06274767ac31999c1d7de279869b2d52d5318c7",
+  "want": {
+   "4693": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"4693\": \"OPEN\"}",
+   "raw": [
+    "4693 OPEN DIFFERENT | amed Abraha Kassa Nemariam, sanctioned under the Ethiopia-related program. RECORD 2 is the Basque organization Euzkadi Ta Askatasuna (ETA) with its various aliases, sanctioned under the SDGT terrorism program. No name in one record matches or resembles any name in the other, and one is a person while the other is an organization.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "4693": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8372",
+  "tx": "0xb7e851b417f93d1e1ab79fc20a64bf1fa1750905cf5569cbb5f0bbe60ffb97a9",
+  "want": {
+   "11619": "OPEN",
+   "15950": "OPEN",
+   "26848": "OPEN",
+   "43175": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11619\": \"OPEN\", \"15950\": \"OPEN\", \"26848\": \"OPEN\", \"43175\": \"OPEN\"}",
+   "raw": [
+    "11619 OPEN UNCLEAR / DIFFERENT | \n\nThe first record is a UK \u201cI.P.C. Marketing Limited,\u201d while the second is Iran Petrochemical Commercial Company with aliases IPCC and PCC. Their core names and legal forms do not match, and the UK versus Iran context points to separate entities. No detail makes them clearly the same party.\nANSWER: DIFFERENT",
+    "15950 OPEN DIFFERENT | \n\nThe names do not match, since \u201cI.P.C. MARKETING LIMITED\u201d is not a spelling, translation, shortening, or reordering of \u201cBANDAR IMAM PETROCHEMICAL COMPANY\u201d or its aliases. The records also have unrelated locations and programs, with one in the United Kingdom and the other in Iran. Therefore they describe two different parties.\n\nANSWER: DIFFERENT",
+    "26848 OPEN DIFFERENT | The names are unrelated: I.P.C. Marketing Limited is not a known variant of Urmi Petrochemical Company or UPC. The addresses (United Kingdom versus Iran) and programs also point to separate entities. Therefore the records describe different parties.\nANSWER: DIFFERENT",
+    "43175 OPEN DIFFERENT |  a UK entity named I.P.C. Marketing Limited, while the second is a Russian research institute, the Institute of Petroleum Chemistry Siberian Branch of the Russian Academy of Sciences. The names are not the same, and the locations, legal forms, and sanctions programs differ. The shared \"IPC\" letters do not make them the same party.\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+  },
+  "answers": {
+   "11619": "OPEN",
+   "15950": "OPEN",
+   "26848": "OPEN",
+   "43175": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-33451",
+  "tx": "0x13f6a4d8d22f1e27cc4830dad92efc85158062612c18c6d6808cc32b5b4a0f76",
+  "want": {
+   "4702": "OPEN",
+   "6366": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"4702\": \"OPEN\", \"6366\": \"OPEN\"}",
+   "raw": [
+    "4702 OPEN DIFFERENT | People's Front for Democracy and Justice does not match Kurdistan Workers' Party or any of its listed aliases; shared words such as \u201cPeople\u2019s\u201d and \u201cDemocracy\u201d do not make them the same name. Record 1 identifies an Eritrean political organization, distinct from the Kurdish organization in Record 2.\n\nANSWER: DIFFERENT",
+    "6366 OPEN DIFFERENT | People\u2019s Front for Democracy and Justice does not match Al Qa\u2019ida or any of its listed aliases. Record 1 identifies an Eritrean political organization established in 1993, distinct from the organization in Record 2.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "answers": {
+   "4702": "OPEN",
+   "6366": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-21727",
+  "tx": "0xfe3315fddc321406dcc65e3be10eec0c20838adb17dbbb14d618a7d93301ab08",
+  "want": {
+   "7263": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"7263\": \"OPEN\"}",
+   "raw": [
+    "7263 OPEN DIFFERENT | The names in Record 1 (Muhammad Wanndy Bin Mohamed Jedi) and Record 2 (Wa'el Hamza Abd Al-Fatah Julaidan) are completely different and do not appear to be aliases of one another. Additionally, the dates of birth (1990 vs 1958), nationalities (Malaysia vs Saudi Arabia), and places of birth are entirely distinct.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+  },
+  "answers": {
+   "7263": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-11312",
+  "tx": "0x35a343083a2c82723880e7d4e1ce73a80334f5ca0dabaf1099eaf7ee7e4b5c7c",
+  "want": {
+   "16498": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"16498\": \"OPEN\"}",
+   "raw": [
+    "16498 OPEN DIFFERENT | nothing: Record 1 is Issa Osman Issa, with aliases such as Musse, Bur, Atto, Sudani and Afadey. Record 2 is Abd Al-Rahman Muhammad Mustafa Al-Qaduli, with Arabic aliases such as Abu Shuayb and Hajji Iman. The details also differ: Record 1 is a Kenyan born in 1973 in Malindi, and Record 2 is an Iraqi born in 1957 or 1959 in Mosul.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree"
+  },
+  "answers": {
+   "16498": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-40539",
+  "tx": "0x2479af9c85d43262ebd24bd1635af5a0e860e8a8019d54b772a38f4f56919f7f",
+  "want": {
+   "7649": "OPEN",
+   "56372": "OPEN",
+   "21732": "OPEN",
+   "49775": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"21732\": \"OPEN\", \"49775\": \"OPEN\", \"56372\": \"OPEN\", \"7649\": \"OPEN\"}",
+   "raw": [
+    "7649 OPEN DIFFERENT | The names are entirely different: \"Dominicana Acquisition S.A.\" is a Paraguayan company under the GLOMAG program, while \"Albanian National Army\" (ANA/AKSH) is an Albanian nationalist militant group under the BALKANS program. There is no overlap in names, location, program, or other details.\n\nANSWER: DIFFERENT",
+    "56372 OPEN DIFFERENT | Record 1 is a Paraguayan company, DOMINICANA ACQUISITION S.A., and Record 2 is an Italian man, Cristian Diana. The names do not match, and a company is a different kind of party from a person. Nothing links the two in their details.\n\nANSWER: DIFFERENT",
+    "21732 OPEN DIFFERENT | Record 1 is a Paraguayan company (Dominicana Acquisition S.A.) under the GLOMAG program. Record 2 is an individual, Shane Dominic Crawford, a Trinidadian designated under SDGT. The names do not match, and a company cannot be the same party as a person.\n\nANSWER: DIFFERENT",
+    "49775 OPEN DIFFERENT | The names \"DOMINICANA ACQUISITION S.A.\" and \"EXITON\" (alias \"EKSITON\") are entirely unrelated. The addresses are in different countries (Paraguay and Russia), and the registration and tax numbers differ. The sanctions programs also differ (GLOMAG and RUSSIA-EO14024). Nothing links the two records.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+  },
+  "answers": {
+   "21732": "OPEN",
+   "49775": "OPEN",
+   "56372": "OPEN",
+   "7649": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-25400",
+  "tx": "0x0c6086c2da7eba512be455f68d909782ac9c68ddcc51a3e0decf4c0a7f801f6d",
+  "want": {
+   "9332": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"9332\": \"OPEN\"}",
+   "raw": [
+    "9332 OPEN DIFFERENT |  overlap is the given name \"Muhammad Da'ud/Dawoud\", which is a common name. The surnames differ (Muzzamil vs. Salman), and the details also differ: a Taliban-linked Afghan from Helmand versus an Iraqi from Baghdad (Iraq program, Syria addresses). The birth year 1983 appears in both, but that is coincidental given everything else.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "answers": {
+   "9332": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-12484",
+  "tx": "0x52d29907a2c83e3d401aef48bf6a7615d748b938e2324d3c4f2a1269315a9ac0",
+  "want": {
+   "15252": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"15252\": \"OPEN\"}",
+   "raw": [
+    "15252 OPEN DIFFERENT |  Cenobio\" with the alias \"CASTRO VILLA, Luis Fernando.\" Although one of the aliases in Record 2 shares the first and middle names \"Luis Fernando,\" the surnames and primary names are completely distinct, and the dates of birth (1960/1966/1972 versus 1974) do not match. Therefore, these represent two entirely different individuals.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "15252": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-17175",
+  "tx": "0x7e2cf7f3affd877930c25e454336038c838d3a591ea9c72f240c03231896b63e",
+  "want": {
+   "10044": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"10044\": \"OPEN\"}",
+   "raw": [
+    "10044 OPEN DIFFERENT | The names are entirely different: Record 1 is a Kuwaiti Arabic name (Al-Ajmi, Hajjaj Fahd), while Record 2 is Fayad, Sobhi Mahmoud, with no shared name or variant. The details also differ: birth years are 1987 and 1965, birthplaces are Kuwait and Lebanon, and the nationalities are Kuwaiti versus Lebanese/Paraguayan.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "answers": {
+   "10044": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-45552",
+  "tx": "0x6dcfd2df2273e2ad9bc1dfdd064fe773489163d5250acdfb5e2220bd89df497e",
+  "want": {
+   "33879": "OPEN",
+   "36658": "OPEN",
+   "45986": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"33879\": \"OPEN\", \"36658\": \"OPEN\", \"45986\": \"OPEN\"}",
+   "raw": [
+    "33879 OPEN DIFFERENT | D.O.O. LAKTASI vs. DOO BABUDOVAC BRNJAK), different addresses (Laktasi, Bosnia and Herzegovina vs. Srpska Crnja, Serbia), and are linked to different individuals (DODIK, Gorica vs. RADISAVLJEVIC, Miljojko). They operate under different sanctions programs (BALKANS-EO14033 vs. GLOMAG). There is no meaningful overlap in any details.\n\nANSWER: DIFFERENT",
+    "36658 OPEN DIFFERENT | The names are different: \"AGRO VOCE\" versus \"AGRO-REGION\" \u2014 these are not the same name or a transliteration of each other. The addresses are in different countries (Bosnia and Herzegovina vs Russia), and the tax/registration numbers are entirely different. These are two unrelated companies.\n\nANSWER: DIFFERENT",
+    "45986 OPEN DIFFERENT | The two records concern entirely different entities. Record 1 is a Bosnian fruit production/trading company, while Record 2 is a Russian public organization promoting cultural heritage. The names, countries, addresses, registration numbers, and sanctioned programs are all completely different.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+  },
+  "answers": {
+   "33879": "OPEN",
+   "36658": "OPEN",
+   "45986": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-19199",
+  "tx": "0xf9a82ea535aef0991752931833c9f30f6b06160cc9640684a3d2c64d97ed9926",
+  "want": {
+   "56745": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"56745\": \"OPEN\"}",
+   "raw": [
+    "56745 OPEN DIFFERENT | The names are completely different: \"Medal Inversiones, S.A.\" versus \"Inversiones Laurita L and L SA\". Only the generic Spanish word \"Inversiones\" is shared. The details also differ: Panama with a Panamanian RUC versus Costa Rica with a Costa Rican tax ID, and different sanctions programs (SDNTK versus ILLICIT-DRUGS-EO14059).\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+  },
+  "answers": {
+   "56745": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-48640",
+  "tx": "0x40f164925276770fd3c3892fb5ccfc4ce744a7bd3814dd7789757869d2a1e196",
+  "want": {
+   "50193": "OPEN",
+   "36009": "OPEN",
+   "36076": "OPEN",
+   "36078": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"36009\": \"OPEN\", \"36076\": \"OPEN\", \"36078\": \"OPEN\", \"50193\": \"OPEN\"}",
+   "raw": [
+    "50193 OPEN DIFFERENT | The names share no common elements, roots, abbreviations, or translations (Etasis Elektronik Tart\u0131 vs. Taha Savunma). Addresses, identifiers, and establishment details also differ with no overlaps or indications of rebranding/relocation.  \nANSWER: DIFFERENT",
+    "36009 OPEN DIFFERENT | Names have zero overlap or similarity (ETASIS/ETASIS A.S. vs BASLAM), and addresses, registration numbers, tax IDs, and programs are all distinct. No shared details or aliases suggest a match.  \nANSWER: DIFFERENT",
+    "36076 OPEN DIFFERENT | S A.S.\" and \"PERLITE INSAAT SANAYI VE TICARET ANONIM SIRKETI\" share no words, structure, or meaning.  \nRecord 1 and Record 2 list unrelated Turkish registration numbers, addresses in different cities, and sanctions programs tied to separate executive orders.  \nNo detail in either record links the two entities as the same party.  \n\nANSWER: DIFFERENT",
+    "36078 OPEN DIFFERENT | Names differ completely (ETASIS vs. SOMAS, with unrelated following words and no plausible spelling/translation variants). Addresses, registration numbers, and sanction programs also mismatch with no shared details.  \nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "answers": {
+   "36009": "OPEN",
+   "36076": "OPEN",
+   "36078": "OPEN",
+   "50193": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-6719",
+  "tx": "0x1d9ccaeef8b29a2827a74b7e7206ef7bef0e221231ff61ea6376fc7f6bdbd25a",
+  "want": {
+   "11880": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"11880\": \"OPEN\"}",
+   "raw": [
+    "11880 OPEN DIFFERENT | The company names are distinct: AGRICOLA GANADERA HENAO GONZALEZ Y CIA. S.C.S. is not a spelling variant or abbreviation of AGUILAR AGUILAR Y CIA. LTDA. Their Colombian NIT numbers also differ (800021615-1 versus 900039614-6), and their listed addresses are in different cities.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "11880": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-8349",
+  "tx": "0x3d35b160bbddf3d8e5b3166936b2f936bf77f4c290a663cc51c93ba1bdf9dcf7",
+  "want": {
+   "6897": "OPEN",
+   "37417": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"37417\": \"OPEN\", \"6897\": \"OPEN\"}",
+   "raw": [
+    "6897 OPEN UNCLEAR / DIFFERENT | RECORD 1 names an individual person, \u201cATIA, Hachim K.,\u201d while RECORD 2 names an organization, \u201cSALAFIST GROUP FOR CALL AND COMBAT\u201d and its aliases. None of the names or aliases in either record match, translate, or shorten to the other. The kinds of parties are also different.  \nANSWER: DIFFERENT",
+    "37417 OPEN DIFFERENT | sayn Atiyah (a Lebanese man linked to SDGT). The surnames are variants of the same Arabic name (Atia/Attia/Atiyah), but the first names differ: Hachim (Hashim) is not Hussein/Husayn. The K. could stand for Kamel, but the given names, programs, and locations (Iraq vs. Lebanon) do not match, so these look like two different people.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+  },
+  "answers": {
+   "37417": "OPEN",
+   "6897": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-19186",
+  "tx": "0xd6b15a3137a2d9bcb86dda8998aa195387991d211b5952fb6acc4381b6cb2b4d",
+  "want": {
+   "48095": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"48095\": \"OPEN\"}",
+   "raw": [
+    "48095 OPEN DIFFERENT | UTLETS, S.A.\" located in Panama, while Record 2 is a clothing retail business named \"TOTAL LOOK\" (with various aliases like OUTLETTLOOK) located in Culiacan, Sinaloa, Mexico. The names of the two companies are completely unrelated and they operate in entirely different jurisdictions. Therefore, they are clearly distinct entities.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "48095": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "new-11554",
+  "tx": "0xd246aee25e680c5c6c0885fa3fb9a867b45370822786b67976f0f63a30523468",
+  "want": {
+   "17032": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"17032\": \"OPEN\"}",
+   "raw": [
+    "17032 OPEN DIFFERENT | The names \u201cFrancisco Antonio Florez Upegui\u201d and \u201cEdinson Rodolfo Rojas\u201d are not the same, and the aliases \u201cDon Pacho\u201d and \u201cPichi\u201d also differ. Their birth dates and Cedula numbers are different. These details indicate two different people.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+  },
+  "answers": {
+   "17032": "OPEN"
+  },
+  "bad": {}
+ }
+]

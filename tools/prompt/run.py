@@ -1,5 +1,5 @@
 """Ask Studio's models about real and made-up pairs of records, each case once, with the question of the contract.
-usage: LIVE_KEY_DIR=<keys> python run.py <real or made_up> <output.json> [words of the case names]"""
+usage: LIVE_KEY_DIR=<keys> python run.py <real, made_up or new_neighbours> <output.json> [words of the case names]"""
 import json
 import os
 import sys

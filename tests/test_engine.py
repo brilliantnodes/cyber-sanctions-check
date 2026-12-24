@@ -130,9 +130,11 @@ def test_scores(E):
 
 
 def test_every_word_is_matched_once(E):
-    N = E.Nearness({str(i): ("Entity", [n], "") for i, n in enumerate((("zvezda", "nord"), ("zvezda", "zvezda", "oslo"), ("harbour",), ("lantern",)))})
+    N = E.Nearness({str(i): ("Entity", [n], "") for i, n in enumerate((("zvezda", "nord"), ("zvezda", "zvezda", "oslo"), ("harbour",), ("lantern",), ("zvezdana",)))})
     mine = lambda *name: {w: N.own(w) for w in name}
     assert N.score(mine("zvezda", "zvezdna"), ("zvezda", "nord")) < N.score(mine("nord", "zvezda"), ("zvezda", "nord")) and N.score(mine("zvezda", "zvezdna"), ("zvezda",)) < N.score(mine("zvezda"), ("zvezda",))
+    assert N.score({"zvezda": 9}, ("zvezda",)) == 200 * N.weight("zvezda") // (9 + N.weight("zvezda") + N.rarest)                                 # the smaller weight counts
+    assert 50 <= N.alike("zvezda")["zvezdana"] < 100 and N.score(mine("zvezda"), ("zvezda", "zvezdana")) == 200 * N.weight("zvezda") // (2 * N.weight("zvezda") + 2 * N.rarest)
     assert N.score(mine("nord", "zvezda"), ("nord", "zvezda")) == 200 * (N.weight("nord") + N.weight("zvezda")) // (2 * N.weight("nord") + 2 * N.weight("zvezda") + N.rarest)
 
 
@@ -196,7 +198,24 @@ def test_there_are_always_five(E):
         r = near(E, WHOLE, ORBITAL.but(name=name, aka=()))
         assert len(r) == 5 and all(n["score"] <= 60 for n in r), name
     here = Party("80001", "TDPMOULDINGS")
-    assert near(E, the_list(here), ORBITAL.but(name="TDPMOLDS", aka=()))[0]["number"] == "80001"
+    r = near(E, the_list(here), ORBITAL.but(name="TDPMOLDS", aka=()))
+    assert r[0]["number"] == "80001" and all(r[0]["score"] >= n["score"] > 0 for n in r)          # the ones that fill up have their score too
+    empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
+    few = [Party("81000", "LANTERN QQ"), Party("81001", "LANTERN XX")] + [Party(str(81002 + i), "HARBOUR " + w) for i, w in enumerate(("QQ", "XX", "ZZ"))]
+    assert [n["number"] for n in near(E, the_list(*few, base=empty), Party("70001", "LANTERN HARBOUR"))] == ["81000", "81001", "81002", "81003", "81004"]     # HARBOUR is not the rarest word of the name
+
+
+def test_the_ordinary_way_comes_first(E):
+    """Entries found in the ordinary way keep their score and their place before the ones that only fill up."""
+    empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
+    look = lambda parties, name: [(n["number"], n["score"]) for n in near(E, the_list(*parties, base=empty), Party("70001", name))]
+    five = [Party(str(81000 + i), f"HARBOUR ONE{i}A TWO{i}B THREE{i}C FOUR{i}D FIVE{i}E") for i in range(5)]
+    r = look(five + [Party("80001", "NORTEN")], "HARBOUR LANTERN")                             # NORTEN is a little like LANTERN and would have a higher score, but five have HARBOUR
+    assert [n for n, _s in r] == ["81000", "81001", "81002", "81003", "81004"]
+    parties = [Party("81000", "TDPMOULDINGS LANTERN")] + [Party(str(81001 + i), "ORTE" + w) for i, w in enumerate(("QQ", "XX", "ZZ", "WW"))]
+    r, N = look(parties, "TDPMOLDS NORTEN"), E.Nearness(E.read_list(the_list(*parties, base=empty))[1])
+    ordinary = N.scores([("tdpmolds", "norten")])
+    assert len(ordinary) < 5 and len(r) == 5 and {n: s for n, s in r if n in ordinary} == ordinary and r[0][0] == "81000"
 
 
 def test_the_question(E):

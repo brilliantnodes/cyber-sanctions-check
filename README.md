@@ -54,7 +54,7 @@ The fact stores the removed record in the same form, and its **neighbours**, eac
 
 - the **five nearest names** among the persons and companies on the list;
 - every one that has a **number** of the removed entry: of an identity document, a digital currency address, an email address, a website or a phone number;
-- every one with the **same name and the same date** of birth or of founding;
+- every one with the **same name** (two words or more) **and the same date** of birth or of founding;
 - every one that the model once called `SAME` for this entry number, as long as it is on the list.
 
 Two of these forbid a release (`blocks`):
@@ -64,7 +64,7 @@ Two of these forbid a release (`blocks`):
 | `SAME_NUMBER` | The neighbour has a digital currency address of the removed entry. Or it has the number of one of its identity documents, both are persons or both are companies, and the Treasury does not print two different countries for that number. |
 | `SAME_NAME_AND_DATE` | Both are persons or both are companies. The neighbour has a name with the same words (two words or more), and a date of birth or of founding that is printed the same. |
 
-**How near is a name?** Code compares every name of the removed entry with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to 100. It is no probability: 60 can be a stranger and 40 the same party. Entries that share only very common words with the removed one are not looked at, unless there are fewer than five others. With equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `nearest`.
+**How near is a name?** Code compares every name of the removed entry with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to 100. It is no probability: 60 can be a stranger and 40 the same party. Entries that share only very common words with the removed one are not looked at, unless there are fewer than five others. With equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `words`, `likeness`, `score` and `nearest`.
 
 **What is compared of a number:** all its letters and digits together, when there are five or more. `searched` in the fact lists the numbers that code looked for.
 
@@ -112,7 +112,7 @@ The answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a la
 ## Limits
 
 - One country, and only its SDN List. Ships and aircraft are not compared.
-- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. The list prints names in Latin letters only, so a name in another alphabet finds nothing.
+- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 594 pairs of very alike spellings of one party, taken from the list itself, 11 were not among the five. The list prints names in Latin letters only, so a name in another alphabet finds nothing.
 - A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.

@@ -520,15 +520,21 @@ RULES = {
     "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
                "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that removed the entry "
                "earlier than the last one read here is refused, and so is a list that is older than one already read here, or dated later than tomorrow.",
-    "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name and the same date, or was once called "
+    "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
                   "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the name, as with a name in "
                   "another alphabet only.",
-    "nearest": "Every name of the removed entry is compared with every name on the list, word by word, in any order, without capitals and accents. Apostrophes, and a point between two single letters, are left out (S.A. is SA); "
-               "every other sign divides words. The same word counts 100; words of three letters or more count "
-               "50 to 100 when their pairs of letters, and the consonants that sound alike, are alike. A word weighs the number of binary digits of (persons and companies on the list) / (entries that have the word). "
-               "A word that is not on the list weighs as much as the rarest listed word that is like it. Score = 2 x the sum of (likeness x the smaller weight) of the matched words / (all weights of both names + the weight of a word "
-               "that one entry has). Every word is matched once, the pair with the largest product first. A name is also tried with two neighbouring words joined or one word divided, where that gives words of the list. An entry is looked at when it has a word like the rarest word of the "
-               "name (of its words that are like any on the list), or any like word that fewer than one in 40 entries have. When that gives fewer than five entries, the rest of the five are the nearest of all others, and for them all words and all likenesses from 1 count. With equal scores the lower entry number comes first.",
+    "words": "Every name of the removed entry is compared with every name on the list, word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out "
+             "(S.A. is SA). Every other sign divides words. A word that stands in a name twice counts once.",
+    "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
+                "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
+                "j as g, and no letter twice in a row. The likeness is the half of both together, rounded down, or only the first when one of the sounds has fewer than two letters. Below 50 it is no likeness.",
+    "score": "A word weighs the number of binary digits of (persons and companies on the list) / (those that have the word), rounded down. A word of the removed entry that is not on the list weighs as much as the heaviest "
+             "listed word that is like it, or, without one, as much as a word that one entry has. Score of two names = 2 x the sum of (likeness x the smaller weight) of the matched words / (all weights of both names + the weight "
+             "of a word that one entry has), rounded down. Every word is matched once, the pair with the largest product first. A name of the removed entry is also tried with two neighbouring words joined, where that gives a "
+             "word of the list, or with one word that is not on the list divided into two that are, of three letters or more. The score of an entry is the best one of all its names.",
+    "nearest": "An entry is looked at when it has a word like the heaviest word of the name (of its words that are like any on the list; the first in the alphabet of equal ones), or any like word that fewer than one in 40 "
+               "persons and companies have. The five with the highest scores are the nearest. With equal scores the lower entry number comes first. When fewer than five are looked at, all others follow, and for them every "
+               "likeness from 1 counts.",
     "numbers": "Code looks for the numbers of the identity documents of the removed entry, its digital currency addresses, websites, email addresses and phone numbers, when they have five letters and digits or more, "
                "in all identification fields of the list. Only letters and digits count.",
     "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it, both are persons or both are companies, and the Treasury does not print two "
