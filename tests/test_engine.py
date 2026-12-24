@@ -161,7 +161,7 @@ def test_blocks(E):
     gone = base.but(number="70001")
     row = lambda other, removed=gone: next(((n["shared"], n["blocks"]) for n in near(E, the_list(other), removed) if n["number"] == other.number), None)
     other = lambda *papers, **new: Party("80001", "COMPLETELY OTHER NAME", papers=papers, **new)
-    for paper, blocked in ((("Registration Number", "AB-12345", "Norway"), True), (("Registration Number", "ab 12345", "Norway"), True), (("Registration ID", "AB12345", "Norway"), True), (("Registration Number", "AB12345", ""), True),
+    for paper, blocked in ((("Registration Number", "AB-12345", "Norway"), True), (("Registration Number", "ab 12345", "Norway"), True), (("Registration ID", "AB12345", "Norway"), True), (("Registration Number", "AB12345", ""), True), (("Registration Number", "AB12345", "NORWAY"), True),
                            (("Tax ID No.", "AB12345", "Sweden"), False), (("Registration Number", "AB12345", "Sweden"), False)):
         assert row(other(paper)) == ([f"{paper[0]} {paper[1]}" + (f" ({paper[2]})" if paper[2] else "")], ["SAME_NUMBER"] if blocked else []), paper
     for paper in (("Registration Number", "AB-12346", "Norway"), ("Registration Number", "AB-123456", "Norway"), ("Registration Number", "B-12345", "Norway")):
@@ -175,8 +175,9 @@ def test_blocks(E):
     assert row(other(wallet), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"] and row(other(site), gone.but(rows=(site,))) == (["Website www.lantern.example"], [])
     founded = lambda *dates: tuple(("Organization Established Date", x, "") for x in dates)
     for here, removed, blocked in (((), (), True), (("01 Feb 1999",), (), True), ((), ("1999",), True), (("01 Feb 1999",), ("03 Mar 1999",), True), (("01 Feb 1999",), ("2000",), False), (("1998 to 2001",), ("circa 2000",), True),
-                                   (("",), ("",), True), (("1990", "2000"), ("1995",), False), (("Unknown",), ("1995",), True)):                  # one name: a block, unless both have years and none in common
+                                   (("",), ("",), True), (("1990", "2000"), ("1995",), False), (("Unknown",), ("1995",), True), (("1990 or 2000",), ("1995",), False), (("1990 or 2000",), ("2000",), True)):                  # one name: a block, unless both have years and none in common
         assert row(base.but(papers=(), rows=founded(*here)), gone.but(papers=(), rows=founded(*removed)))[1] == (["SAME_NAME"] if blocked else []), (here, removed)
+    assert E.begun({"type": "Individual", "rows": [["born", "1961"]], "papers": [["Organization Established Date", "1950", ""]]}) == {1961} and E.begun({"type": "Entity", "rows": [["born", "1961"]], "papers": [["Organization Established Date", "1950", ""]]}) == {1950}
     assert row(base.but(name="HARBOUR S.A.", papers=()), gone.but(name="HARBOUR SA", papers=()))[1] == ["SAME_NAME"]
     assert row(base.but(name="LANTERN", papers=()), gone.but(name="LANTERN", papers=()))[1] == []                       # a name of one word proves too little
     assert row(base.but(name="HARBOUR LANTERN", papers=(), rows=founded("1999")), gone.but(papers=(), rows=founded("1999")))[1] == []       # the rules about birth are for persons only
@@ -209,11 +210,11 @@ def test_blocks_between_two_persons(E):
                                     ("LINDQUIST", "Per Olof", day, [DATE]), ("LINDQVIST", "Nils Olof", ("1960", "12 Mar 1961"), [DATE]), ("LINDQVIST", "Nils Olof", ("1961", "12 Mar 1960"), []), ("LINDQVIST", "Nils Olof", (), []),
                                     ("LINDQVIST", "Per Olof Nils", ("Mar 1961",), [WITHIN]), ("LINDQVIST", "Per Olof Nils", ("Mar 1962",), []), ("LINDQVIST", "Per Olof Nils", (), []), ("LINDQVIST", "Per", ("1961",), [])):
         assert blocks((last, first, born), per + (day,)) == want, (last, first, born)
-    for one, two, same in (("circa 12 Mar 1961", "12 Mar 1961", True), ("circa 12 Mar 1961", "circa 12 Mar 1961", True), ("Mar 1961", "Mar 1961", False), ("circa 1961", "circa 1961", False), ("12 Mar 1961 to 14 Mar 1961", "12 Mar 1961 to 14 Mar 1961", False),
+    for one, two, same in (("circa 12 Mar 1961", "12 Mar 1961", True), ("circa 12 Mar 1961", "circa 12 Mar 1961", True), ("Mar 1961", "Mar 1961", False), ("circa 1961", "circa 1961", False), ("1955 or 1965", "1961", False), ("12 Mar 1961 to 14 Mar 1961", "12 Mar 1961 to 14 Mar 1961", False),
                            ("12 Mar 1961 to 14 Mar 1961", "12 Mar 1961", False), ("01 Jan 1961", "01 Jan 1961", True)):                                                                                                       # only one day counts as a birthday
         assert blocks(("LINDQVIST", "Nils Olof", (one,)), per + ((two,),)) == ([DATE] if same else []), (one, two)
     for one, two, born, same in (("Oslo, Norway", "Oslo, Norway", "Jul 1961", True), ("OSLO Norway,", "Norway - Oslo", "1961", False), ("OSLO Norway,", "Norway, Oslo", "1961", True), ("Norway", "Norway", "1961", False), ("Oslo, Norway", "Bergen, Norway", "1961", False),
-                                 ("Oslo, Norway", "Oslo, Norway", "1962", False), ("Oslo, Norway", "Oslo, Norway", "1960 to 1965", True)):
+                                 ("Oslo, Norway", "Oslo, Norway", "1962", False), ("Oslo, Norway", "Oslo, Norway", "1960 to 1965", True), ("Korea, North", "Korea, North", "1961", True), ("Oslo Norway", "Oslo, Norway", "1961", False), (",", " , ", "1961", False)):
         assert blocks(("LINDQVIST", "Nils Olof", (born,), (one,)), per + (day, (two, "Hamar, Norway"))) == ([PLACE] if same else []), (one, two, born)
     assert blocks(("LINDQVIST", "Nils Olof", (), ("Oslo, Norway",)), per + (day, ("Oslo, Norway",))) == []                         # a place alone, without a year in common
     assert blocks(("LINDQVIST", "Per", day), ("LINDQVIST", "Per", day)) == [NAME, DATE]

@@ -23,7 +23,7 @@ REMOVALS = [("36397", "929", "REMOVED", {"24143": ["SAME_NAME", "SAME_BIRTH_DATE
             ("48640", "789", "REMOVED", {}), ("54707", "872", "REMOVED", {"57795": ["SAME_NUMBER", "SAME_NAME", "SAME_BIRTH_DATE", "SAME_BIRTH_YEAR_AND_PLACE", WITHIN]}), ("22260", "700", "REMOVED", {"22259": ["SAME_BIRTH_DATE"]}),
             ("22263", "700", "REMOVED", {}), ("24143", "929", "refused: NOT_IN_FILE", {}), ("31212", "930", "refused: NO_FILE", {}), ("9639", "929", "refused: NOT_SDN", {}),
             ("52327", "929", "refused: OTHER_TYPE", {}), ("8397", "929", "REMOVED", {}), ("12751", "1116", "REMOVED", {})]          # the last two: see TWICE
-TWICE = ("8397", "12751")                 # the texts of these facts are so long that an earlier build could not read them twice in one call (runs/README.md)
+TWICE = ("8397", "12751")                 # the texts of these facts are so long that Studio's engine gives back a damaged text when they are read twice in one call (24 December 2026)
 # Whole releases: (entry number, change file, name, what blocks it)
 GONE = [("6863", "929", "HIGUERA GUERRERO, Ismael", []), ("12487", "1116", "RODRIGUEZ OLIVERA, Miguel", []), ("34558", "884", "SECHIN, Ivan Igorevich", []), ("40205", "1123", "KIM, Myong Chol", []),
         ("52293", "929", "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU", ["SAME_NAME:11599"]), ("8378", "1046", "JASIM, Latif Nusayyif", [WITHIN + ":7860"])]

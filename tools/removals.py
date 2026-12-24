@@ -4,6 +4,7 @@ python tools/removals.py <SDN.XML> <folder with change files, each named <public
     every person or company that a change file removes from the SDN List, against the whole list, as read_removal() does it
 python tools/removals.py <SDN.XML> <output.json>
     every person and company on the list, one after the other, as if the Treasury had removed it now: how often does a rule about names, dates and places block it because of another entry?"""
+import copy
 import json
 import re
 import sys
@@ -36,11 +37,24 @@ def removal(todo):
     return publication, number, "REMOVED", {"change_file": publication, "published": r["published"], "name": r["removed"]["names"][0], "type": r["removed"]["type"], "neighbours": near}
 
 
+def without(near, number):
+    """The same Nearness as for a list that never had this entry: its words count for one entry less, and the words that only this entry has are gone."""
+    mine = {w for name in near.names[number] for w in name}
+    gone = {w for w in mine if len(near.having[w]) == 1}
+    less = copy.copy(near)
+    less.names = {n: names for n, names in near.names.items() if n != number}
+    less.having = {w: [n for n in numbers if n != number] if w in mine else numbers for w, numbers in near.having.items() if w not in gone}
+    less.total = len(less.names)
+    less.rarest = less.total.bit_length()
+    less.weights = {w: (less.total // len(numbers)).bit_length() for w, numbers in less.having.items()}
+    less.known = {w: {v: x for v, x in near.alike(w).items() if v not in gone} for w in mine}
+    return less
+
+
 def as_if_removed(number):
     """The five nearest names and every entry with the same name, as neighbours() chooses them. Numbers are left out: a row of the whole list does not say whether it is a paper."""
-    entries, near = LIST[1], LIST[2]
+    entries, near = LIST[1], without(LIST[2], number)
     record, scores = E["list_record"](entries[number][2]), near.scores(set(entries[number][1]))
-    scores.pop(number, None)
     chosen = set(sorted(scores, key=lambda n: (-scores[n], int(n)))[:E["NEAREST"]])
     chosen |= {n for name in entries[number][1] if len(name) >= 2 for n in SAME[name]} - {number}
     found = {n: E["blocks_between"](record, E["list_record"](entries[n][2]), False) for n in sorted(chosen, key=int)}

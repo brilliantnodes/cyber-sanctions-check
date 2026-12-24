@@ -37,7 +37,7 @@ PARTIES = ("Individual", "Entity")          # a payee is a person or a company; 
 WALLET = "Digital Currency Address"
 CONTACTS = ("Website", "Email Address", "Phone Number")
 FOUNDED = "Organization Established Date"
-MIN_NUMBER = 5              # letters and digits that a paper number must have to be compared
+MIN_NUMBER = 5              # letters and digits that a number must have to be compared
 FEATURE_ROWS = {"Birthdate": "born", "Place of Birth": "place of birth", "Nationality Country": "nationality", "Citizenship Country": "citizenship"}
 WHY_NOT = {
     "FETCH": "a file of the Treasury could not be loaded just now",
@@ -307,17 +307,17 @@ def born(record: dict) -> list:
 
 
 def years(dates: list) -> set:
-    """The years in these dates. A span of dates has every year from its first to its last one; 'circa' does not count."""
+    """The years in these dates. A span of dates, printed with 'to', has every year from its first to its last one; 'circa' does not count."""
     out = set()
     for date in dates:
         found = [int(y) for y in re.findall(r"(?<![0-9])[0-9]{4}(?![0-9])", date)]
-        out |= set(range(min(found), max(found) + 1)) if found else set()
+        out |= set(range(min(found), max(found) + 1)) if found and "to" in words(date) else set(found)
     return out
 
 
 def begun(record: dict) -> set:
-    """The years of birth of a person, or of the founding of a company."""
-    return years(born(record) + [n for k, n, _c in record["papers"] if k == FOUNDED])
+    """The years of birth of a person, or the years of the founding of a company."""
+    return years(born(record) if record["type"] == "Individual" else [n for k, n, _c in record["papers"] if k == FOUNDED])
 
 
 def birthdays(record: dict) -> set:
@@ -326,8 +326,8 @@ def birthdays(record: dict) -> set:
 
 
 def birthplaces(record: dict) -> set:
-    """Places of birth that say more than a country: they are printed with a comma."""
-    return {form(t) for k, t in record["rows"] if k == "place of birth" and "," in t}
+    """Places of birth that are printed with a comma, as in 'Oslo, Norway': a country alone does not count, except one that the Treasury prints with a comma, such as 'Korea, North'."""
+    return {form(t) for k, t in record["rows"] if k == "place of birth" and "," in t} - {()}
 
 
 def shared_numbers(wanted: list, record: dict, kind: str) -> tuple:
@@ -338,7 +338,7 @@ def shared_numbers(wanted: list, record: dict, kind: str) -> tuple:
         for k, n, c in record["papers"]:
             if letters(n) == letters(number):
                 found.append(f"{k} {n}" + (f" ({c})" if c else ""))
-                same = same or k1.startswith(WALLET) or (paper and record["type"] == kind and (c == country or not c or not country))
+                same = same or k1.startswith(WALLET) or (paper and record["type"] == kind and (form(c) == form(country) or not form(c) or not form(country)))
     return sorted(set(found)), same
 
 
@@ -507,11 +507,11 @@ RULES = {
               "remarks and identification rows (type, number, country) of the entry, as the Treasury prints them, only with single spaces and without a colon or hyphen at the end of the name of a field. Nothing else of the entry is stored: for example not the kind of an alias, such as weak or former; which of several dates, places or "
               "countries is the main one; and the dates of issue and expiry of a paper. Only persons and companies (the types Individual and Entity).",
     "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
-               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. When the "
+               "When the change file has the removal, and the whole list, dated on that day or later, still has the number or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. When the "
                "list no longer has the number, a change file is refused that is older than the newest one of a REMOVED fact for this entry number, or of the same day with a lower number, or older than the list of its last LISTED fact. "
-               "A list is refused that is older than the list of any fact stored here, or dated later than tomorrow. The removed record is stored in the same form, with its names in all alphabets, the parts of an address in the order of "
-               "the change file, and its links to other parties. Nothing else of it is stored: for example not whether the Treasury calls a detail confirmed or a "
-               "paper valid, who issued a paper and where, and comments.",
+               "A list is refused that is older than the change file (OLD_LIST), older than the list of any fact stored here, or dated later than tomorrow. The removed record is stored in the same form, with its names and addresses in all alphabets and spellings, the parts of an address in the order of "
+               "the change file and then the country, and its links to other parties. Nothing else of it is stored: for example not whether the Treasury calls a detail confirmed or a "
+               "paper valid, the authority and the town that issued a paper, and comments.",
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number or has a name in common, of two "
                   "words or more. There is no answer 'nobody'. Nothing is stored when fewer than five entries have a score above 0 (TOO_FEW), or when there would be more than 40 neighbours "
                   "(TOO_MANY). The fact has for each one its number, record, score, blocks, shared (the identification rows of the neighbour that have a number of the removed entry) and "
@@ -519,7 +519,7 @@ RULES = {
                   "and remarks that have the same words as one of the same kind in the removed record).",
     "name": "In all these rules a name is the set of its words. Their order does not count, and a word that stands in it twice counts once. Capitals and accents do not count, and full width, joined and raised "
             "letters and digits are the plain ones. The crossed letters \u0141, \u00d8 and \u0110 are L, O and D, an i without a dot is an i, and a sharp s is ss; all other letters stay what they are. Left out are apostrophes "
-            "(' ` \u00b4 \u2018 \u2019 \u201b \u2032 \u2035 \uff07 and the signs U+02B9 to U+02CF) and a point between two single letters (S.A. is SA). Every other sign that is no letter and no digit divides words. Two names are the same when they have the same words, and so are two places of birth and two other rows of a record.",
+            "(' ` \u00b4 \u2018 \u2019 \u201b \u2032 \u2035 \uff07 and the signs U+02B9 to U+02CF) and a point between two single letters (S.A. is SA). Every other sign that is no letter and no digit divides words. Two names are the same when they have the same words, and so are two places of birth, two countries and two other rows of a record.",
     "likeness": "Digits count as letters here. The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
                 "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
                 "j as g, and no letter twice in a row. The likeness is the half of both together, rounded down, or only the first when one of the sounds has fewer than two letters. Below 40 it is 0.",
@@ -530,7 +530,7 @@ RULES = {
     "nearest": "Every name of the removed entry is compared with every name of every person and company on the list. The score of an entry is the best one of all its comparisons. The five entries with the highest scores are the "
                "nearest. With equal scores the lower entry number comes first. The other neighbours have their score in the same way, and all stand in this order.",
     "numbers": "Code looks for the numbers of the identity documents of the removed entry, its digital currency addresses, websites, email addresses and phone numbers, when they have five letters and digits or more, "
-               "in all identification fields of the list, of every kind. Only letters and digits count, and capitals do not.",
+               "in all identification fields of the list, of every kind. Only letters and digits count, capitals do not, and full width ones are the plain ones.",
     "blocks": "A neighbour that can be the same party by one of the five fixed rules below has a block. Every block forbids a release as long as it is in the last reading. Nobody can "
               "lift a block, also when it is wrong: the payment then stays on hold here. A neighbour without a block can still be the same party: only the named person can find that.",
     "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it in any identification field, both are persons or "
@@ -538,15 +538,15 @@ RULES = {
     "SAME_NAME": "Both are persons or both are companies, and they have a name in common, of two words or more. The only exception: both records have years of birth or of founding, and not "
                  "one year in common.",
     "years": "The years of birth of a person are all the years in the dates of birth, and the years of founding of a company are those in the rows Organization Established Date. A year is "
-             "a number of four digits in the date. A span of dates has every year from its first to its last one. 'circa' does not count: circa 1960 is 1960.",
+             "a number of four digits in the date. A span of dates, printed with 'to', has every year from its first to its last one. 'circa' does not count: circa 1960 is 1960.",
     "SAME_BIRTH_DATE": "Both are persons, and a date of birth with a day, a month and a year, printed as in 04 May 1961, is the same in both. 'circa' in front of it does not count, and a span of "
                        "dates is no such date.",
-    "SAME_BIRTH_YEAR_AND_PLACE": "Both are persons, and they have a year of birth in common and also a place of birth that has the same words in both. The place must be printed with a comma, so it is more "
-                                 "than a country.",
+    "SAME_BIRTH_YEAR_AND_PLACE": "Both are persons, and they have a year of birth in common and also a place of birth that has the same words in both. The place must be printed with a comma in both, as in "
+                                 "Oslo, Norway: a country alone does not count, except one that the Treasury prints with a comma, such as Korea, North.",
     "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME": "Both are persons, they have a year of birth in common, and all words of a name of the one, three or more, stand in one name of the other.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of "
                "these; the last reading was made after the hold was opened and at most 24 hours ago; no neighbour in it has a block; and the person types the entry numbers of all of "
-               "them.",
+               "them, each once, and no other.",
     "payment": "RELEASED only while the release is valid: less than 24 hours after it, and until a later fact shows the entry as listed, or a neighbour or a record that the reading "
                "before it did not have, or until the person keeps the payment on hold.",
     "limits": "One country's list, and only the SDN List. A party that comes back under a name that is not alike, with other numbers, is not found. The five nearest names are not a "
@@ -718,7 +718,7 @@ class CyberSanctionsCheck(gl.Contract):
     def open_hold(self, fact_id: int, name: str, payment_ref: str, person: str) -> dict:
         """Hold one payment. fact_id: a LISTED, LISTED_CYBER or REMOVED fact about the payee. name: one of the names in that fact. person: the only account that can end the hold."""
         f = self._fact(fact_id)
-        record = f.get("record") or f.get("removed") or refuse("a hold needs a LISTED, LISTED_CYBER or REMOVED fact")
+        record = f.get("record") or f["removed"]
         typed = form(name) if isinstance(name, str) and len(name) <= MAX_NAME else ()
         known = next((x for x in record["names"] if typed and form(x) == typed), "") or refuse("this is not one of the names in that fact")
         me, who = self._me(), self._address(person)
@@ -793,7 +793,7 @@ class CyberSanctionsCheck(gl.Contract):
 
     @gl.public.view
     def entry(self, entry_number: str) -> dict:
-        """The newest LISTED fact of an entry number, the first and the last REMOVED fact since then, and the newest change file of all its REMOVED facts."""
+        """The newest LISTED fact of an entry number, the first and the last REMOVED fact since then, the newest change file of all its REMOVED facts (its date and its number), and changed: the last REMOVED fact with a neighbour or a record that the reading before it did not have."""
         return self._state(entry_number)
 
     @gl.public.view
