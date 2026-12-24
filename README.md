@@ -81,7 +81,7 @@ Asks about the neighbours of the last reading: the ones whose entry numbers you 
 
 Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date, so code cannot block. In all our recorded runs on Studio (24 December 2026) the stored answer was `SAME`.
 
-The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` when none is. An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again. One doubtful neighbour is enough for that, so it can help to ask about the neighbours one by one.
+The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` when none is. An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again. One doubtful neighbour is enough for that, so it can help to ask about the neighbours one by one. It happened in one of our recorded runs, with five neighbours.
 
 ## Holding and releasing a payment
 
