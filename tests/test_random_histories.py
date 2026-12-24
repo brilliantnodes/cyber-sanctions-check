@@ -70,10 +70,10 @@ class Book:
                 if d["near"] - seen:
                     return "HOLD"
                 seen = d["near"]
-        return "HOLD" if t - at > timedelta(hours=24) else "RELEASED"
+        return "HOLD" if t - at >= timedelta(hours=24) else "RELEASED"
 
 
-@pytest.mark.parametrize("seed", range(40))
+@pytest.mark.parametrize("seed", range(50))
 def test_history(desk, seed):
     rnd, book, t, holds, released = random.Random(seed), Book(), START, {}, 0
     on_list, twins = True, []

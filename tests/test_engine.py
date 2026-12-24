@@ -182,6 +182,10 @@ def test_blocks(E):
     founded = (("Organization Established Date", "01 Feb 1999", ""),)
     assert row(base.but(papers=(), rows=founded), gone.but(papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
     assert row(base.but(name="HARBOUR S.A.", papers=(), rows=founded), gone.but(name="HARBOUR SA", papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
+    empty = (("Organization Established Date", "", ""),)
+    assert row(base.but(papers=(), rows=empty), gone.but(papers=(), rows=empty))[1] == []
+    two = gone.but(papers=(("Registration Number", "AB-12345", "Norway"), ("Registration Number", "AB-12345", "Sweden")))
+    assert row(other(("Registration Number", "AB-12345", "Norway")), two)[1] == ["SAME_NUMBER"] and row(other(("Registration Number", "AB-12345", "Peru")), two)[1] == []
     crowd = [Party(str(81000 + i), "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)) for i in range(7)]
     assert len(near(E, the_list(*crowd), man)) == 7                                              # all of them, not only five
     many = [Party(str(81000 + i), "COMPLETELY OTHER NAME", papers=base.papers) for i in range(36)]
@@ -196,6 +200,9 @@ def test_a_name_is_the_set_of_its_words(E):
     """The same form is used for the score, for the same name and for "two words or more"."""
     for one, two in (("MOHAMED, Mire Mohamed", "MIRE, Mohamed"), ("TIKRITI, Hani 'Abd al-Latif Tilfah", "AL-TIKRITI, Hani abd-al-Latif Tilfah"), ("HARBOUR S.A.", "sa Harbour SA"), ("\u0141\u00d3D\u0179 \u00d8ST", "ost lodz")):
         assert E.form(one) == E.form(two) and len(E.form(one)) >= 2
+    for sign in "'`\u00b4\u2018\u2019\u201b\u2032\u2035\uff07\u02b9\u02bb\u02bc\u02bd\u02be\u02bf\u02c8\u02ca\u02cb\u02cf":
+        assert E.form(f"SA{sign}ID, O{sign}Neil") == ("oneil", "said"), hex(ord(sign))
+    assert E.words("X_A.B") == ("x", "ab") and E.words("\u01fe \u00d8\u0301 \u00df \u00d0 \uff21\uff22 A.\u00c9.1") == ("o", "o", "ss", "\u00f0", "ab", "ae", "1")
     assert E.form("AHMED, Ahmed") == ("ahmed",) and E.form("Zeta alpha") == ("alpha", "zeta") and E.form(" - ") == ()
     man = lambda number, last, first: Party(number, last, first, "Individual", born=("1962",))
     row = lambda gone, here: next(n for n in near(E, the_list(here), gone) if n["number"] == here.number)

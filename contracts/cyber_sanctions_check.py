@@ -63,14 +63,15 @@ def letters(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKC", text).casefold() if c.isalnum())
 
 
-STROKES = str.maketrans("\u0141\u0142\u00d8\u00f8\u0110\u0111\u0131", "LlOoDdi", "'`\u00b4\u02b9\u02bb\u02bc\u02be\u02bf\u2018\u2019\u2032")          # crossed letters, and every kind of apostrophe
-INITIALS = re.compile(r"\b([^\W\d_])\.(?=[^\W\d_]\b)")
+APOSTROPHES = str.maketrans("", "", "'`\u00b4\u2018\u2019\u201b\u2032\u2035\uff07" + "".join(map(chr, range(0x02B9, 0x02D0))))
+STROKES = str.maketrans("\u0141\u0142\u00d8\u00f8\u0110\u0111\u0131", "LlOoDdi")
+INITIALS = re.compile(r"(?<![^\W_])([^\W\d_])\.(?=[^\W\d_](?![^\W_]))")
 
 
 def words(name: str) -> tuple:
     """The words of a name, in order, without capitals and accents. Apostrophes, and a point between two single letters, are left out: S.A. is SA. Every other sign divides words."""
-    text = "".join(c for c in unicodedata.normalize("NFKD", name.translate(STROKES)) if unicodedata.category(c) != "Mn").casefold()
-    return tuple("".join(c if c.isalnum() else " " for c in INITIALS.sub(r"\1", text)).split())
+    plain = "".join(c for c in unicodedata.normalize("NFKD", name.translate(APOSTROPHES)) if unicodedata.category(c) != "Mn").translate(STROKES).casefold()
+    return tuple("".join(c if c.isalnum() else " " for c in INITIALS.sub(r"\1", plain)).split())
 
 
 def form(name: str) -> tuple:
@@ -297,7 +298,7 @@ class Nearness:
 
 def dates(record: dict) -> set:
     """Dates of birth and of founding, as printed."""
-    return {t for k, t in record["rows"] if k == "born"} | {p[1] for p in record["papers"] if p[0] == FOUNDED}
+    return ({t for k, t in record["rows"] if k == "born"} | {p[1] for p in record["papers"] if p[0] == FOUNDED}) - {""}
 
 
 def shared_numbers(wanted: list, record: dict, kind: str) -> tuple:
@@ -388,7 +389,7 @@ def look_at_removal(load, number: str, publication: str, watched: list) -> dict:
 
 
 def record_text(record: dict) -> str:
-    """One record as the model gets it: every stored field, one on a line."""
+    """One record as the model gets it: every stored field but the entry number, one on a line."""
     rows = [["name", record["names"][0]]] + [["other name", n] for n in record["names"][1:]] + record["rows"]
     rows += [[k, n + (f" ({c})" if c else "")] for k, n, c in record["papers"]] + [["program", ", ".join(record["programs"])]]
     return "\n".join([f"kind: {'person' if record['type'] == 'Individual' else 'company, group or organisation'}"] + [f"{k}: {t}" for k, t in rows])
@@ -504,18 +505,20 @@ RULES = {
     "files": "Both files come from " + HOST + ": the change file changes/<publication number>, and the whole SDN List api/PublicationPreview/exports/SDN.XML. The whole list is used only when it is complete: "
              "its own count of the entries must be right.",
     "listed": "check stores LISTED, or LISTED_CYBER when a program of the entry begins with CYBER, with the number, type, names (as last name, comma, first name), programs, dates and places of birth, nationalities, citizenships, addresses, titles, "
-              "remarks and identification rows (type, number, country) of the entry. Nothing else of the entry is stored: for example not the kind of an alias, such as weak or former; which of several dates, places or "
+              "remarks and identification rows (type, number, country) of the entry, as the Treasury prints them, only with single spaces and without a colon or hyphen at the end of the name of a field. Nothing else of the entry is stored: for example not the kind of an alias, such as weak or former; which of several dates, places or "
               "countries is the main one; and the dates of issue and expiry of a paper. Only persons and companies (the types Individual and Entity).",
     "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
-               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that is "
-               "older than the newest one read here for the entry, or of the same day with a lower number, or older than a list that still had the entry here, is refused. So is a list that is older than one already read "
-               "here, or dated later than tomorrow. The removed record is stored in the same form, with its links to other parties. Nothing else of it is stored: for example not whether the Treasury calls a detail confirmed or a "
+               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. When the "
+               "list no longer has the number, a change file is refused that is older than the newest one of a REMOVED fact for this entry number, or of the same day with a lower number, or older than the list of its last LISTED fact. "
+               "A list is refused that is older than the list of any fact stored here, or dated later than tomorrow. The removed record is stored in the same form, with its names in all alphabets, the parts of an address in the order of "
+               "the change file, and its links to other parties. Nothing else of it is stored: for example not whether the Treasury calls a detail confirmed or a "
                "paper valid, who issued a paper and where, and comments.",
-    "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
-                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored when there would be more than 40 neighbours, or when fewer than five entries have a score above 0.",
-    "name": "In all these rules a name is the set of its words. Their order does not count, and a word that stands in it twice counts once. Capitals and accents do not count. The crossed letters \u0141, \u00d8 and \u0110 are L, O and D, and an i without a dot is an i. Apostrophes and signs that look like one, "
-            "and a point between two single letters, are left out (S.A. is SA). Every other sign divides words. Two names are the same when they have the same words.",
-    "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
+    "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has a name in common, of two words or more, and a date that is printed the same, or was once called "
+                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored when fewer than five entries have a score above 0 (TOO_FEW), or when there would be more than 40 neighbours (TOO_MANY).",
+    "name": "In all these rules a name is the set of its words. Their order does not count, and a word that stands in it twice counts once. Capitals and accents do not count, and full width, joined and raised "
+            "letters and digits are the plain ones. The crossed letters \u0141, \u00d8 and \u0110 are L, O and D, an i without a dot is an i, and a sharp s is ss; all other letters stay what they are. Left out are apostrophes "
+            "(' ` \u00b4 \u2018 \u2019 \u201b \u2032 \u2035 \uff07 and the signs U+02B9 to U+02CF) and a point between two single letters (S.A. is SA). Every other sign that is no letter and no digit divides words. Two names are the same when they have the same words.",
+    "likeness": "Digits count as letters here. The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
                 "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
                 "j as g, and no letter twice in a row. The likeness is the half of both together, rounded down, or only the first when one of the sounds has fewer than two letters. Below 40 it is 0.",
     "score": "A word weighs the number of binary digits of (persons and companies on the list) / (those that have the word), rounded down. A word of the removed entry that is not on the list weighs as much as the heaviest "
@@ -525,16 +528,16 @@ RULES = {
     "nearest": "Every name of the removed entry is compared with every name of every person and company on the list. The score of an entry is the best one of all its comparisons. The five entries with the highest scores are the "
                "nearest. With equal scores the lower entry number comes first. The other neighbours have their score in the same way, and all stand in this order.",
     "numbers": "Code looks for the numbers of the identity documents of the removed entry, its digital currency addresses, websites, email addresses and phone numbers, when they have five letters and digits or more, "
-               "in all identification fields of the list. Only letters and digits count, and capitals do not.",
-    "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it, both are persons or both are companies, and the Treasury does not print two "
-                   "different countries for that number. This forbids a release.",
+               "in all identification fields of the list, of every kind. Only letters and digits count, and capitals do not.",
+    "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it in any identification field, both are persons or both are "
+                   "companies, and the two fields do not print two different countries. When a number is printed more than once, one such pair of fields is enough. This forbids a release.",
     "SAME_NAME_AND_DATE": "Both are persons or both are companies, and they have a name in common, of two words or more, and a date of birth or of founding that is printed the same. This forbids a release.",
-    "model": "Every validator asks its own model about the removed record and each neighbour. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. OPEN means only that the model "
+    "model": "Every validator asks its own model about the removed record and each neighbour. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. A reply without any text is not counted, and with the third one nothing is stored. OPEN means only that the model "
              "did not say SAME twice. "
              "SAME forbids a release as long as that neighbour is on the list. An answer is final for exactly these two records.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of these; the last reading was made after the "
                "hold was opened and at most 24 hours ago; no neighbour in it is SAME_NUMBER or SAME_NAME_AND_DATE; the model has answered about every one and never SAME; and the person types the entry numbers of all of them.",
-    "payment": "RELEASED only while the release is valid: 24 hours, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have, or until the person "
+    "payment": "RELEASED only while the release is valid: less than 24 hours after it, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have, or until the person "
                "keeps the payment on hold.",
     "limits": "One country's list, and only the SDN List. A party that comes back under a name that is not alike, with other numbers, is not found. The five nearest names are not a finding. The model can be wrong, and the "
               "named person decides. A removal can only be read when the Treasury has a change file for it. This is not legal advice."}
@@ -630,13 +633,14 @@ class CyberSanctionsCheck(gl.Contract):
 
     def _state(self, number: str) -> dict:
         """What the facts say about one entry number: listed is the newest LISTED fact, first and last are the first and the last REMOVED fact
-        since then, newest_file is the newest change file read for it (its date and its number), changed is the number of the last one that has a neighbour or a record which the reading before it did not have, and same are
+        since then, newest_file is the newest change file of all its REMOVED facts (its date and its number), changed is the number of the last one that has a neighbour or a record which the reading before it did not have, and same are
         the neighbours that the model once called the same party, each with the number of that fact."""
         return json.loads(self.entries[number]) if number in self.entries else {"listed": None, "first": None, "last": None, "newest_file": None, "changed": 0, "same": {}}
 
     def _add(self, number: str, outcome: str, fields: dict) -> int:
         """Append one fact. Facts are numbered from 1 in the order they were stored, and nothing ever changes them."""
         n, i = len(self.facts) + 1, self._get(self.entry_count, number)
+        self.newest_list = max(self.newest_list, fields.get("list_date", ""))
         self.facts.append(json.dumps(dict(fields, id=n, outcome=outcome, entry_number=number, by=self._me(), at=self._now()), sort_keys=True))
         self.entry_item[f"{number}|{i}"] = u32(n)
         self.entry_count[number] = u32(i + 1)
@@ -644,15 +648,14 @@ class CyberSanctionsCheck(gl.Contract):
         return n
 
     def _read(self, read) -> dict:
-        """What the validators agreed on. A file that could not be used, a list that is older than one already read here, and a list of a later day than tomorrow store nothing."""
+        """What the validators agreed on. A file that could not be used, a list that is older than the one of a stored fact, and a list of a later day than tomorrow store nothing."""
         f = agreed(read)
         if f["state"] in WHY_NOT:
             refuse(f"{f['state']}: {WHY_NOT[f['state']]}" + (f" (list of {f['list_date']})" if "list_date" in f else "") + "; nothing was stored")
         if f["list_date"] > stamp_after(self._now(), 86400)[:10]:
             refuse(f"FUTURE_LIST: this list is dated {f['list_date']}, which is not yet; nothing was stored")
         if f["list_date"] < self.newest_list:
-            refuse(f"OLD_LIST: this list is of {f['list_date']}, and one of {self.newest_list} was already read here; nothing was stored")
-        self.newest_list = f["list_date"]
+            refuse(f"NOT_THE_NEWEST_LIST: this list is of {f['list_date']}, and a fact here is from one of {self.newest_list}; nothing was stored")
         return f
 
     def _listed(self, number: str, f: dict) -> dict:
@@ -807,7 +810,7 @@ class CyberSanctionsCheck(gl.Contract):
             why = "SAME_SINCE"
         elif state["changed"] > last["after"]:
             why = "NEW_NEIGHBOUR"
-        elif seconds_of(self._now()) > seconds_of(last["valid_until"]):
+        elif seconds_of(self._now()) >= seconds_of(last["valid_until"]):
             why = "EXPIRED"
         return {"answer": "RELEASED" if why == "RELEASED" else "HOLD", "why": why, "hold_id": n, "valid_until": last["valid_until"]}
 
@@ -822,7 +825,7 @@ class CyberSanctionsCheck(gl.Contract):
 
     @gl.public.view
     def entry(self, entry_number: str) -> dict:
-        """The newest LISTED fact of an entry number, the first and the last REMOVED fact since then, the newest change file read for it, and the neighbours that the model called the same party."""
+        """The newest LISTED fact of an entry number, the first and the last REMOVED fact since then, the newest change file of all its REMOVED facts, and the neighbours that the model called the same party."""
         return self._state(entry_number)
 
     @gl.public.view

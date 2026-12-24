@@ -28,7 +28,7 @@ def test_check_stores_the_whole_entry(desk):
     assert desk.check(LISTED, "31212")["name"] == "SOUTHFRONT"
     n = desk.c.totals()["facts"]
     for whole, number, why in ((LISTED, "70002", "NOT_ON_LIST"), (the_list(ORBITAL.but(kind="Vessel")), "70001", "OTHER_TYPE"), (None, "70001", "FETCH"), ("blocked", "70001", "LAYOUT"), (the_list(ORBITAL, count=411), "70001", "LAYOUT"),
-                               (LISTED.replace("</sdnList>", ""), "70001", "LAYOUT"), (the_list(ORBITAL, ORBITAL), "70001", "LAYOUT"), (the_list(ORBITAL, date="12/20/2026"), "70001", "OLD_LIST")):
+                               (LISTED.replace("</sdnList>", ""), "70001", "LAYOUT"), (the_list(ORBITAL, ORBITAL), "70001", "LAYOUT"), (the_list(ORBITAL, date="12/20/2026"), "70001", "NOT_THE_NEWEST_LIST")):
         refused(lambda: desk.check(whole, number), why)
     for number in ("070001", "", "70001 ", 70001, "7000x", None, "12345678", "\u0661\u0662"):
         refused(lambda: desk.check(LISTED, number), "entry_number")
@@ -49,7 +49,7 @@ def test_a_removal_is_stored_with_its_neighbours(desk):
     changed, added = ORBITAL.removed(action=""), ORBITAL.removed(action=' action="add"')
     for whole, changes, why in ((the_list(ORBITAL.but(kind="Vessel")), FILE, "OTHER_TYPE"), (GONE, change_file(changed), "NOT_IN_FILE"), (GONE, change_file(added), "NOT_IN_FILE"), (GONE, change_file(ORBITAL.but(number="7000")), "NOT_IN_FILE"),
                                 (GONE, change_file(ORBITAL, changed), "NOT_IN_FILE"), (GONE, change_file(ORBITAL.removed(lists=("Consolidated List",))), "NOT_SDN"), (GONE, change_file(ORBITAL.but(kind="Vessel")), "OTHER_TYPE"),
-                                (GONE, change_file(ORBITAL, date="2026-12-24"), "OLD_LIST"), (the_list(date="12/22/2026"), FILE, "OLD_LIST"), (GONE, "blocked", "LAYOUT"), (GONE, FILE[:-1], "LAYOUT"), (GONE, None, "FETCH"), (None, FILE, "FETCH"),
+                                (GONE, change_file(ORBITAL, date="2026-12-24"), "OLD_LIST"), (the_list(date="12/22/2026"), FILE, "NOT_THE_NEWEST_LIST"), (GONE, "blocked", "LAYOUT"), (GONE, FILE[:-1], "LAYOUT"), (GONE, None, "FETCH"), (None, FILE, "FETCH"),
                                 (GONE.replace("<sdnEntry>", "<sdnentry>", 1), FILE, "LAYOUT"), (GONE, change_file(ORBITAL.but(name="\u041e\u0420\u0411\u0418\u0422\u0410", aka=())), "TOO_FEW")):
         refused(lambda: desk.removal(whole, changes), why)
     desk.web(GONE, '"Could not retrieve delta with publication ID 1130."', status=400)
@@ -102,8 +102,10 @@ def test_a_whole_release(desk):
     assert desk.release(hold, ",".join(reversed(numbers)))["valid_until"] == "2026-12-26T10:00:00Z" and desk.payment() == ("RELEASED", "RELEASED")
     h = desk.c.get_hold(hold)
     assert (h["status"], h["name"], h["entry_number"], sorted(h["releases"][0]["compared"])) == ("RELEASED", "ORBITAL QUARTZ TRADING", "70001", sorted(numbers))
-    desk.vm.warp("2026-12-26T10:00:00Z")
+    desk.vm.warp("2026-12-26T09:59:59Z")
     assert desk.payment() == ("RELEASED", "RELEASED")
+    desk.vm.warp("2026-12-26T10:00:00Z")
+    assert desk.payment() == ("HOLD", "EXPIRED") and desk.missing(hold) == []                # exactly 24 hours: the release is over, and the reading is just good enough
     desk.vm.warp("2026-12-26T10:00:01Z")
     assert desk.payment() == ("HOLD", "EXPIRED") and desk.missing(hold) == ["LAST_READING_TOO_OLD"]
     refused(lambda: desk.release(hold), "LAST_READING_TOO_OLD")
@@ -184,7 +186,9 @@ def test_change_files_and_lists_in_the_wrong_order(desk):
     refused(lambda: desk.removal(the_list(date="12/25/2026"), FILE, publication="1132", at=D23), "FUTURE_LIST")
     refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2027")), "FUTURE_LIST")
     assert desk.c.totals()["newest_list"] == "2026-12-23" and desk.check(the_list(ORBITAL, date="12/24/2026"))["list_date"] == "2026-12-24"
-    refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2026")), "OLD_LIST")
+    refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2026")), "NOT_THE_NEWEST_LIST")
+    refused(lambda: desk.check(the_list(date="12/25/2026"), at="2026-12-24T10:00:00Z"), "NOT_ON_LIST")           # a call that stores nothing leaves nothing behind
+    assert desk.c.totals()["newest_list"] == "2026-12-24"
     assert desk.c.entry("70001")["newest_file"] == ["2026-12-23", 1132]
 
 
