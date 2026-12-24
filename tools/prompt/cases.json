@@ -62751,5 +62751,3713 @@
     }
    ]
   ]
+ ],
+ "spellings": [
+  [
+   "alias-31921",
+   {
+    "31921": "SAME"
+   },
+   {
+    "number": "990300",
+    "type": "Individual",
+    "names": [
+     "PLYSHEUSKI, Igar Anatolievich"
+    ],
+    "programs": [
+     "BELARUS"
+    ],
+    "rows": [
+     [
+      "born",
+      "19 Feb 1979"
+     ],
+     [
+      "place of birth",
+      "Lyuban, Belarus"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Minsk, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "31921",
+     "type": "Individual",
+     "names": [
+      "PLYSHEWSKI, Ihar Anatoljevich"
+     ],
+     "programs": [
+      "BELARUS"
+     ],
+     "rows": [
+      [
+       "born",
+       "19 Feb 1979"
+      ],
+      [
+       "place of birth",
+       "Lyuban, Belarus"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Minsk, Belarus"
+      ]
+     ],
+     "papers": [
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-50199",
+   {
+    "50199": "SAME"
+   },
+   {
+    "number": "990301",
+    "type": "Individual",
+    "names": [
+     "PAULENKA, Uladzislau Mikalaevych"
+    ],
+    "programs": [
+     "BELARUS-EO14038"
+    ],
+    "rows": [
+     [
+      "born",
+      "11 Apr 1993"
+     ],
+     [
+      "place of birth",
+      "Belarus"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "66L, Apt. 31, Pravdy St., Vitebsk, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "50199",
+     "type": "Individual",
+     "names": [
+      "PAVLENKO, Vladislav Nikolaevich"
+     ],
+     "programs": [
+      "BELARUS-EO14038"
+     ],
+     "rows": [
+      [
+       "born",
+       "11 Apr 1993"
+      ],
+      [
+       "place of birth",
+       "Belarus"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "66L, Apt. 31, Pravdy St., Vitebsk, Belarus"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "BM2519180",
+       "Belarus"
+      ],
+      [
+       "National ID No.",
+       "3110493H047PB9",
+       "Belarus"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-40238",
+   {
+    "40238": "SAME"
+   },
+   {
+    "number": "990302",
+    "type": "Individual",
+    "names": [
+     "NIKOLAEV, Aisen Sergeevich"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "22 Jan 1972"
+     ],
+     [
+      "place of birth",
+      "St. Petersburg, Russia"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "citizenship",
+      "Russia"
+     ],
+     [
+      "address",
+      "Republic of Sakha (Yakutia), Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "40238",
+     "type": "Individual",
+     "names": [
+      "NIKOLAYEV, Aysen Sergeyevich"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "22 Jan 1972"
+      ],
+      [
+       "place of birth",
+       "St. Petersburg, Russia"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "citizenship",
+       "Russia"
+      ],
+      [
+       "address",
+       "Republic of Sakha (Yakutia), Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "143514375097",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-18429",
+   {
+    "18429": "SAME"
+   },
+   {
+    "number": "990303",
+    "type": "Individual",
+    "names": [
+     "YUNUS, 'Umar"
+    ],
+    "programs": [
+     "CAR"
+    ],
+    "rows": [
+     [
+      "born",
+      "02 Apr 1970"
+     ],
+     [
+      "place of birth",
+      "Tullus, Southern Darfur, Sudan"
+     ],
+     [
+      "nationality",
+      "Sudan"
+     ],
+     [
+      "address",
+      "Bria, Haute-Kotto Prefecture, Central African Republic"
+     ],
+     [
+      "address",
+      "Birao, Vakaga Prefecture, Central African Republic"
+     ],
+     [
+      "address",
+      "Darfur, Sudan"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "18429",
+     "type": "Individual",
+     "names": [
+      "YOUNOUS, Oumar"
+     ],
+     "programs": [
+      "CAR"
+     ],
+     "rows": [
+      [
+       "born",
+       "02 Apr 1970"
+      ],
+      [
+       "place of birth",
+       "Tullus, Southern Darfur, Sudan"
+      ],
+      [
+       "nationality",
+       "Sudan"
+      ],
+      [
+       "address",
+       "Bria, Haute-Kotto Prefecture, Central African Republic"
+      ],
+      [
+       "address",
+       "Birao, Vakaga Prefecture, Central African Republic"
+      ],
+      [
+       "address",
+       "Darfur, Sudan"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "D00000898",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-16958",
+   {
+    "16958": "SAME"
+   },
+   {
+    "number": "990304",
+    "type": "Individual",
+    "names": [
+     "PUSHYLIN, Denys"
+    ],
+    "programs": [
+     "UKRAINE-EO13660"
+    ],
+    "rows": [
+     [
+      "born",
+      "09 May 1981"
+     ],
+     [
+      "place of birth",
+      "Makeevka, Ukraine"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "16958",
+     "type": "Individual",
+     "names": [
+      "PUSHILIN, Denis"
+     ],
+     "programs": [
+      "UKRAINE-EO13660"
+     ],
+     "rows": [
+      [
+       "born",
+       "09 May 1981"
+      ],
+      [
+       "place of birth",
+       "Makeevka, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-31911",
+   {
+    "31911": "SAME"
+   },
+   {
+    "number": "990305",
+    "type": "Individual",
+    "names": [
+     "DOROSHENKO, Olga Leonidovna"
+    ],
+    "programs": [
+     "BELARUS"
+    ],
+    "rows": [
+     [
+      "born",
+      "1976"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Mogilev Oblast, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Female",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "31911",
+     "type": "Individual",
+     "names": [
+      "DARASHENKA, Volha Lieanidawna"
+     ],
+     "programs": [
+      "BELARUS"
+     ],
+     "rows": [
+      [
+       "born",
+       "1976"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Mogilev Oblast, Belarus"
+      ]
+     ],
+     "papers": [
+      [
+       "Gender",
+       "Female",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-40601",
+   {
+    "40601": "SAME"
+   },
+   {
+    "number": "990306",
+    "type": "Individual",
+    "names": [
+     "ASIYABANI, Koresh"
+    ],
+    "programs": [
+     "IRAN-HR",
+     "IRGC",
+     "CAATSA - IRAN"
+    ],
+    "rows": [
+     [
+      "born",
+      "31 May 1962"
+     ],
+     [
+      "born",
+      "31 May 1961"
+     ],
+     [
+      "place of birth",
+      "Harsin, Iran"
+     ],
+     [
+      "nationality",
+      "Iran"
+     ],
+     [
+      "address",
+      "Number 0, Floor 2, Golrizan Boulevard, Fajr Alley, District 22 Bahman, Kermanshah, 6714699785, Iran"
+     ],
+     [
+      "address",
+      "Unit 1, Paradise Building, across from Kokab Rashidi Mosque, Nobehar Boulevard, between Shahid Iraj Faizi Alley and Shahid Khosro Abassi Alley, District 22 Bahman, Kermanshah, 6714699785, Iran"
+     ],
+     [
+      "title",
+      "Deputy Commander of IRGC West Regional Headquarters (Najaf Ashraf); Second Brigadier General"
+     ],
+     [
+      "remark",
+      "(Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "40601",
+     "type": "Individual",
+     "names": [
+      "ASIABANI, Kourosh"
+     ],
+     "programs": [
+      "IRAN-HR",
+      "IRGC",
+      "CAATSA - IRAN"
+     ],
+     "rows": [
+      [
+       "born",
+       "31 May 1962"
+      ],
+      [
+       "born",
+       "31 May 1961"
+      ],
+      [
+       "place of birth",
+       "Harsin, Iran"
+      ],
+      [
+       "nationality",
+       "Iran"
+      ],
+      [
+       "address",
+       "Number 0, Floor 2, Golrizan Boulevard, Fajr Alley, District 22 Bahman, Kermanshah, 6714699785, Iran"
+      ],
+      [
+       "address",
+       "Unit 1, Paradise Building, across from Kokab Rashidi Mosque, Nobehar Boulevard, between Shahid Iraj Faizi Alley and Shahid Khosro Abassi Alley, District 22 Bahman, Kermanshah, 6714699785, Iran"
+      ],
+      [
+       "title",
+       "Deputy Commander of IRGC West Regional Headquarters (Najaf Ashraf); Second Brigadier General"
+      ],
+      [
+       "remark",
+       "(Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "3319728962",
+       "Iran"
+      ],
+      [
+       "Birth Certificate Number",
+       "28",
+       "Iran"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-38719",
+   {
+    "38719": "SAME"
+   },
+   {
+    "number": "990307",
+    "type": "Individual",
+    "names": [
+     "KRILLO, Pavlo Valeriyovich"
+    ],
+    "programs": [
+     "UKRAINE-EO13685"
+    ],
+    "rows": [
+     [
+      "born",
+      "01 Dec 1981"
+     ],
+     [
+      "place of birth",
+      "Omsk, Russia"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "address",
+      "Sevastopol, Ukraine"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "38719",
+     "type": "Individual",
+     "names": [
+      "KRYLLO, Pavel Velerevich"
+     ],
+     "programs": [
+      "UKRAINE-EO13685"
+     ],
+     "rows": [
+      [
+       "born",
+       "01 Dec 1981"
+      ],
+      [
+       "place of birth",
+       "Omsk, Russia"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "address",
+       "Sevastopol, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-58267",
+   {
+    "58267": "SAME"
+   },
+   {
+    "number": "990308",
+    "type": "Individual",
+    "names": [
+     "GHASEMPUR, Sa'id"
+    ],
+    "programs": [
+     "IRAN-EO13902"
+    ],
+    "rows": [
+     [
+      "born",
+      "10 Feb 1980"
+     ],
+     [
+      "place of birth",
+      "Babol, Iran"
+     ],
+     [
+      "nationality",
+      "Iran"
+     ],
+     [
+      "address",
+      "Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: BANK-E SHAHR)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "58267",
+     "type": "Individual",
+     "names": [
+      "GHASEMPOUR, Saeed"
+     ],
+     "programs": [
+      "IRAN-EO13902"
+     ],
+     "rows": [
+      [
+       "born",
+       "10 Feb 1980"
+      ],
+      [
+       "place of birth",
+       "Babol, Iran"
+      ],
+      [
+       "nationality",
+       "Iran"
+      ],
+      [
+       "address",
+       "Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: BANK-E SHAHR)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "2060455065",
+       "Iran"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 2 of E.O. 13902",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-46868",
+   {
+    "46868": "SAME"
+   },
+   {
+    "number": "990309",
+    "type": "Individual",
+    "names": [
+     "DOURI, Ahmad"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "12 Jan 1987"
+     ],
+     [
+      "place of birth",
+      "Aleppo, Syria"
+     ],
+     [
+      "nationality",
+      "Turkey"
+     ],
+     [
+      "nationality",
+      "Syria"
+     ],
+     [
+      "address",
+      "Seyitnizam Mahallesi Turan Gunes Sokak Realistanbul Site, Zeytinburnu, Istanbul, 34025, Turkey"
+     ],
+     [
+      "remark",
+      "(Linked To: AL-JAMAL, Sa'id Ahmad Muhammad)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "46868",
+     "type": "Individual",
+     "names": [
+      "DURI, Ahmet"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "12 Jan 1987"
+      ],
+      [
+       "place of birth",
+       "Aleppo, Syria"
+      ],
+      [
+       "nationality",
+       "Turkey"
+      ],
+      [
+       "nationality",
+       "Syria"
+      ],
+      [
+       "address",
+       "Seyitnizam Mahallesi Turan Gunes Sokak Realistanbul Site, Zeytinburnu, Istanbul, 34025, Turkey"
+      ],
+      [
+       "remark",
+       "(Linked To: AL-JAMAL, Sa'id Ahmad Muhammad)"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "U15854473",
+       "Turkey"
+      ],
+      [
+       "National ID No.",
+       "74383101388",
+       "Turkey"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-47108",
+   {
+    "47108": "SAME"
+   },
+   {
+    "number": "990310",
+    "type": "Individual",
+    "names": [
+     "SHAMALLAKH, Ahmad"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "09 Feb 1986"
+     ],
+     [
+      "nationality",
+      "Palestinian"
+     ],
+     [
+      "address",
+      "Region: Gaza"
+     ],
+     [
+      "remark",
+      "(Linked To: HAMAS)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47108",
+     "type": "Individual",
+     "names": [
+      "SHAMLAKH, Ahmed"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "09 Feb 1986"
+      ],
+      [
+       "nationality",
+       "Palestinian"
+      ],
+      [
+       "address",
+       "Region: Gaza"
+      ],
+      [
+       "remark",
+       "(Linked To: HAMAS)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "80148715",
+       "Palestinian"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-16669",
+   {
+    "16669": "SAME"
+   },
+   {
+    "number": "990311",
+    "type": "Individual",
+    "names": [
+     "ROTENBERH, Arkadii Romanovych"
+    ],
+    "programs": [
+     "RUSSIA-EO14024",
+     "UKRAINE-EO13661"
+    ],
+    "rows": [
+     [
+      "born",
+      "15 Dec 1951"
+     ],
+     [
+      "place of birth",
+      "St. Petersburg, Russia"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "address",
+      "Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "16669",
+     "type": "Individual",
+     "names": [
+      "ROTENBERG, Arkady Romanovich"
+     ],
+     "programs": [
+      "RUSSIA-EO14024",
+      "UKRAINE-EO13661"
+     ],
+     "rows": [
+      [
+       "born",
+       "15 Dec 1951"
+      ],
+      [
+       "place of birth",
+       "St. Petersburg, Russia"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "address",
+       "Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "780619032880",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-38281",
+   {
+    "38281": "SAME"
+   },
+   {
+    "number": "990312",
+    "type": "Individual",
+    "names": [
+     "STRIMOUSOV, Kirill Sergeevich"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "26 Dec 1976"
+     ],
+     [
+      "nationality",
+      "Ukraine"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "address",
+      "Apartment 48, Ilyushin Kulika Street 129, Kherson, Kherson Region, 73009, Ukraine"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "38281",
+     "type": "Individual",
+     "names": [
+      "STREMOUSOV, Kyrylo Serhiyovych"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "26 Dec 1976"
+      ],
+      [
+       "nationality",
+       "Ukraine"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "address",
+       "Apartment 48, Ilyushin Kulika Street 129, Kherson, Kherson Region, 73009, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "2811903133",
+       "Ukraine"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-58553",
+   {
+    "58553": "SAME"
+   },
+   {
+    "number": "990313",
+    "type": "Individual",
+    "names": [
+     "WAHIBI, Ghayth Husayn"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "17 Dec 1985"
+     ],
+     [
+      "nationality",
+      "Lebanon"
+     ],
+     [
+      "address",
+      "Lebanon"
+     ],
+     [
+      "remark",
+      "(Linked To: HIZBALLAH)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "58553",
+     "type": "Individual",
+     "names": [
+      "WEHBE, Ghaith Hussein"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "17 Dec 1985"
+      ],
+      [
+       "nationality",
+       "Lebanon"
+      ],
+      [
+       "address",
+       "Lebanon"
+      ],
+      [
+       "remark",
+       "(Linked To: HIZBALLAH)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "000025122133",
+       "Lebanon"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-23305",
+   {
+    "23305": "SAME"
+   },
+   {
+    "number": "990315",
+    "type": "Individual",
+    "names": [
+     "BADJI, Yankouba"
+    ],
+    "programs": [
+     "GLOMAG"
+    ],
+    "rows": [
+     [
+      "born",
+      "25 Feb 1973"
+     ],
+     [
+      "born",
+      "24 Feb 1973"
+     ],
+     [
+      "place of birth",
+      "New Jeshwang, Kanifang Municipality, The Gambia"
+     ],
+     [
+      "address",
+      "Banjul, The Gambia"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "23305",
+     "type": "Individual",
+     "names": [
+      "BADJIE, Yankuba"
+     ],
+     "programs": [
+      "GLOMAG"
+     ],
+     "rows": [
+      [
+       "born",
+       "25 Feb 1973"
+      ],
+      [
+       "born",
+       "24 Feb 1973"
+      ],
+      [
+       "place of birth",
+       "New Jeshwang, Kanifang Municipality, The Gambia"
+      ],
+      [
+       "address",
+       "Banjul, The Gambia"
+      ]
+     ],
+     "papers": [
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-44924",
+   {
+    "44924": "SAME"
+   },
+   {
+    "number": "990316",
+    "type": "Individual",
+    "names": [
+     "GHEYBPARVAR, Gholam Hossein"
+    ],
+    "programs": [
+     "IRAN-HR",
+     "IRGC",
+     "IFSR"
+    ],
+    "rows": [
+     [
+      "born",
+      "22 Dec 1960"
+     ],
+     [
+      "place of birth",
+      "Shiraz, Iran"
+     ],
+     [
+      "nationality",
+      "Iran"
+     ],
+     [
+      "address",
+      "Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "44924",
+     "type": "Individual",
+     "names": [
+      "GHEIB PARVAR, Gholamhossein"
+     ],
+     "programs": [
+      "IRAN-HR",
+      "IRGC",
+      "IFSR"
+     ],
+     "rows": [
+      [
+       "born",
+       "22 Dec 1960"
+      ],
+      [
+       "place of birth",
+       "Shiraz, Iran"
+      ],
+      [
+       "nationality",
+       "Iran"
+      ],
+      [
+       "address",
+       "Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS)"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "R55505958",
+       "Iran"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-23663",
+   {
+    "23663": "SAME"
+   },
+   {
+    "number": "990317",
+    "type": "Individual",
+    "names": [
+     "KANSO, Jehad Mohamed"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "10 Feb 1966"
+     ],
+     [
+      "address",
+      "Jinah-Hafez Al Asad Street, Abedah Building-1st Floor, Beirut, Lebanon"
+     ],
+     [
+      "address",
+      "Hafez Al Assaad Street, Abadi Building, 1st Floor, Jnah, Baabda, Lebanon"
+     ],
+     [
+      "address",
+      "Hafez Al Assaad Street, Ebadi Building, 1st Floor, Jnah, Baabda, Lebanon"
+     ],
+     [
+      "remark",
+      "(Linked To: AL-INMAA ENGINEERING AND CONTRACTING)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "23663",
+     "type": "Individual",
+     "names": [
+      "QANSU, Jihad Muhammad"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "10 Feb 1966"
+      ],
+      [
+       "address",
+       "Jinah-Hafez Al Asad Street, Abedah Building-1st Floor, Beirut, Lebanon"
+      ],
+      [
+       "address",
+       "Hafez Al Assaad Street, Abadi Building, 1st Floor, Jnah, Baabda, Lebanon"
+      ],
+      [
+       "address",
+       "Hafez Al Assaad Street, Ebadi Building, 1st Floor, Jnah, Baabda, Lebanon"
+      ],
+      [
+       "remark",
+       "(Linked To: AL-INMAA ENGINEERING AND CONTRACTING)"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "RL2647015",
+       "Lebanon"
+      ],
+      [
+       "Passport",
+       "127298342",
+       "Venezuela"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-37726",
+   {
+    "37726": "SAME"
+   },
+   {
+    "number": "990318",
+    "type": "Individual",
+    "names": [
+     "DZYNIKASHVILI, Dmytro Volodymyrovych"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "17 Jul 1987"
+     ],
+     [
+      "address",
+      "Rostov-na-Donu, Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: INTERREGIONAL SOCIAL ORGANIZATION UNION OF DONBAS VOLUNTEERS)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "37726",
+     "type": "Individual",
+     "names": [
+      "DZINIKASHVILI, Dmitriy Vladimirovich"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "17 Jul 1987"
+      ],
+      [
+       "address",
+       "Rostov-na-Donu, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: INTERREGIONAL SOCIAL ORGANIZATION UNION OF DONBAS VOLUNTEERS)"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-32751",
+   {
+    "32751": "SAME"
+   },
+   {
+    "number": "990319",
+    "type": "Individual",
+    "names": [
+     "SIKORSKIY, Artem Igorevich"
+    ],
+    "programs": [
+     "BELARUS-EO14038"
+    ],
+    "rows": [
+     [
+      "born",
+      "1983"
+     ],
+     [
+      "place of birth",
+      "Soligorsk, Minsk Oblast, Belarus"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Minsk, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "32751",
+     "type": "Individual",
+     "names": [
+      "SIKORSKI, Artsiom Igaravich"
+     ],
+     "programs": [
+      "BELARUS-EO14038"
+     ],
+     "rows": [
+      [
+       "born",
+       "1983"
+      ],
+      [
+       "place of birth",
+       "Soligorsk, Minsk Oblast, Belarus"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Minsk, Belarus"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "MP3785448",
+       "Belarus"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-28028",
+   {
+    "28028": "SAME"
+   },
+   {
+    "number": "990320",
+    "type": "Individual",
+    "names": [
+     "MUHAMADI, Kahira"
+    ],
+    "programs": [
+     "GLOMAG"
+    ],
+    "rows": [
+     [
+      "born",
+      "1963 to 1969"
+     ],
+     [
+      "place of birth",
+      "Kampala District, Central Region, Uganda"
+     ],
+     [
+      "nationality",
+      "Uganda"
+     ],
+     [
+      "address",
+      "Congo, Democratic Republic of the"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "28028",
+     "type": "Individual",
+     "names": [
+      "MUHAMMAD, Kayiira"
+     ],
+     "programs": [
+      "GLOMAG"
+     ],
+     "rows": [
+      [
+       "born",
+       "1963 to 1969"
+      ],
+      [
+       "place of birth",
+       "Kampala District, Central Region, Uganda"
+      ],
+      [
+       "nationality",
+       "Uganda"
+      ],
+      [
+       "address",
+       "Congo, Democratic Republic of the"
+      ]
+     ],
+     "papers": [
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-46830",
+   {
+    "46830": "SAME"
+   },
+   {
+    "number": "990321",
+    "type": "Individual",
+    "names": [
+     "SHAH, Noor Habib"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "1966"
+     ],
+     [
+      "place of birth",
+      "Pakistan"
+     ],
+     [
+      "nationality",
+      "Pakistan"
+     ],
+     [
+      "address",
+      "Pakistan"
+     ],
+     [
+      "remark",
+      "(Linked To: HU, Xiaoxun)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "46830",
+     "type": "Individual",
+     "names": [
+      "SHAKH, Nur Khabib"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "1966"
+      ],
+      [
+       "place of birth",
+       "Pakistan"
+      ],
+      [
+       "nationality",
+       "Pakistan"
+      ],
+      [
+       "address",
+       "Pakistan"
+      ],
+      [
+       "remark",
+       "(Linked To: HU, Xiaoxun)"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "KE110109",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-43520",
+   {
+    "43520": "SAME"
+   },
+   {
+    "number": "990322",
+    "type": "Individual",
+    "names": [
+     "PIRHOSEINLU, Puya"
+    ],
+    "programs": [
+     "IRAN-EO13846"
+    ],
+    "rows": [
+     [
+      "born",
+      "10 Jan 1990"
+     ],
+     [
+      "place of birth",
+      "Tehran, Iran"
+     ],
+     [
+      "nationality",
+      "Iran"
+     ],
+     [
+      "address",
+      "Tehran, Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: NAVYAN ABR ARVAN PRIVATE LIMITED COMPANY)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "43520",
+     "type": "Individual",
+     "names": [
+      "PIRHOSSEINLOO, Pouya"
+     ],
+     "programs": [
+      "IRAN-EO13846"
+     ],
+     "rows": [
+      [
+       "born",
+       "10 Jan 1990"
+      ],
+      [
+       "place of birth",
+       "Tehran, Iran"
+      ],
+      [
+       "nationality",
+       "Iran"
+      ],
+      [
+       "address",
+       "Tehran, Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: NAVYAN ABR ARVAN PRIVATE LIMITED COMPANY)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "0011395036",
+       "Iran"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-42730",
+   {
+    "42730": "SAME"
+   },
+   {
+    "number": "990323",
+    "type": "Individual",
+    "names": [
+     "SAKOULINE, Alexandre"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "15 Mar 1955"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "address",
+      "Finland"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "42730",
+     "type": "Individual",
+     "names": [
+      "SAKULIN, Alexander"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "15 Mar 1955"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "address",
+       "Finland"
+      ]
+     ],
+     "papers": [
+      [
+       "Identification Number",
+       "150355",
+       "Finland"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-16532",
+   {
+    "16532": "SAME"
+   },
+   {
+    "number": "990324",
+    "type": "Individual",
+    "names": [
+     "MALAKOTIPOUR, Hamid Reza"
+    ],
+    "programs": [
+     "SDGT",
+     "IFSR"
+    ],
+    "rows": [
+     [
+      "born",
+      "18 Oct 1960"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "16532",
+     "type": "Individual",
+     "names": [
+      "MALEKOUTI POUR, Hamidreza"
+     ],
+     "programs": [
+      "SDGT",
+      "IFSR"
+     ],
+     "rows": [
+      [
+       "born",
+       "18 Oct 1960"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "B5660433",
+       "Iran"
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-37724",
+   {
+    "37724": "SAME"
+   },
+   {
+    "number": "990325",
+    "type": "Individual",
+    "names": [
+     "PUHACHOV, Oleh Ivanovych"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "27 Jul 1987"
+     ],
+     [
+      "address",
+      "Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: INTERREGIONAL SOCIAL ORGANIZATION UNION OF DONBAS VOLUNTEERS)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "37724",
+     "type": "Individual",
+     "names": [
+      "PUGACHYOV, Oleg Ivanovich"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "27 Jul 1987"
+      ],
+      [
+       "address",
+       "Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: INTERREGIONAL SOCIAL ORGANIZATION UNION OF DONBAS VOLUNTEERS)"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-50252",
+   {
+    "50252": "SAME"
+   },
+   {
+    "number": "990326",
+    "type": "Individual",
+    "names": [
+     "TSITOVA, Alena Uladzimirauna"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "10 Nov 1976"
+     ],
+     [
+      "place of birth",
+      "Village Lubonichi, Kirovsky, Mogilev Region, Belarus"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Apt 62 St. Bogatyreva 131, Rogachev City, Gomel Region, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Female",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "50252",
+     "type": "Individual",
+     "names": [
+      "TITOVA, Elena Vladimirovna"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "10 Nov 1976"
+      ],
+      [
+       "place of birth",
+       "Village Lubonichi, Kirovsky, Mogilev Region, Belarus"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Apt 62 St. Bogatyreva 131, Rogachev City, Gomel Region, Belarus"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "4101176M005PB3",
+       "Belarus"
+      ],
+      [
+       "Gender",
+       "Female",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-10481",
+   {
+    "10481": "SAME"
+   },
+   {
+    "number": "990327",
+    "type": "Individual",
+    "names": [
+     "SOLEYMANI, Ghasem"
+    ],
+    "programs": [
+     "NPWMD",
+     "IRGC",
+     "SDGT",
+     "IFSR"
+    ],
+    "rows": [
+     [
+      "born",
+      "11 Mar 1957"
+     ],
+     [
+      "place of birth",
+      "Qom, Iran"
+     ],
+     [
+      "nationality",
+      "Iran"
+     ],
+     [
+      "citizenship",
+      "Iran"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "10481",
+     "type": "Individual",
+     "names": [
+      "SOLEIMANI, Qasem"
+     ],
+     "programs": [
+      "NPWMD",
+      "IRGC",
+      "SDGT",
+      "IFSR"
+     ],
+     "rows": [
+      [
+       "born",
+       "11 Mar 1957"
+      ],
+      [
+       "place of birth",
+       "Qom, Iran"
+      ],
+      [
+       "nationality",
+       "Iran"
+      ],
+      [
+       "citizenship",
+       "Iran"
+      ]
+     ],
+     "papers": [
+      [
+       "Diplomatic Passport",
+       "008827",
+       "Iran"
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-54589",
+   {
+    "54589": "SAME"
+   },
+   {
+    "number": "990328",
+    "type": "Individual",
+    "names": [
+     "BDEIR, Mohamad Sleiman"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "14 Jul 1975"
+     ],
+     [
+      "place of birth",
+      "Nmairiyeh, South Lebanon"
+     ],
+     [
+      "nationality",
+      "Lebanon"
+     ],
+     [
+      "address",
+      "Al-Musaytbeh, Beirut, Lebanon"
+     ],
+     [
+      "remark",
+      "(Linked To: AL-QARD AL-HASSAN ASSOCIATION)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "54589",
+     "type": "Individual",
+     "names": [
+      "BADIR, Mohammed Suleiman"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "14 Jul 1975"
+      ],
+      [
+       "place of birth",
+       "Nmairiyeh, South Lebanon"
+      ],
+      [
+       "nationality",
+       "Lebanon"
+      ],
+      [
+       "address",
+       "Al-Musaytbeh, Beirut, Lebanon"
+      ],
+      [
+       "remark",
+       "(Linked To: AL-QARD AL-HASSAN ASSOCIATION)"
+      ]
+     ],
+     "papers": [
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-37508",
+   {
+    "37508": "SAME"
+   },
+   {
+    "number": "990329",
+    "type": "Individual",
+    "names": [
+     "NOVITSKI, Evgeni Grigorevich"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "19 Nov 1957"
+     ],
+     [
+      "place of birth",
+      "Asino, Tomoskoi Oblast, Russia"
+     ],
+     [
+      "nationality",
+      "Russia"
+     ],
+     [
+      "address",
+      "Moscow, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "37508",
+     "type": "Individual",
+     "names": [
+      "NOVITSKY, Evgeny Grigorievich"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "19 Nov 1957"
+      ],
+      [
+       "place of birth",
+       "Asino, Tomoskoi Oblast, Russia"
+      ],
+      [
+       "nationality",
+       "Russia"
+      ],
+      [
+       "address",
+       "Moscow, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "770100160851",
+       "Russia"
+      ],
+      [
+       "Passport",
+       "515458326",
+       "Russia"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-44480",
+   {
+    "44480": "SAME"
+   },
+   {
+    "number": "990330",
+    "type": "Individual",
+    "names": [
+     "NASEEN, Jinau"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "08 Aug 1994"
+     ],
+     [
+      "place of birth",
+      "Hithadhoo, Addu City, Maldives"
+     ],
+     [
+      "nationality",
+      "Maldives"
+     ],
+     [
+      "address",
+      "Hithadhoo, Addu City, Maldives"
+     ],
+     [
+      "address",
+      "Raaspareege, Male, Maldives"
+     ],
+     [
+      "remark",
+      "(Linked To: ISLAMIC STATE OF IRAQ AND THE LEVANT)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "44480",
+     "type": "Individual",
+     "names": [
+      "NASEEM, Jinaau"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "08 Aug 1994"
+      ],
+      [
+       "place of birth",
+       "Hithadhoo, Addu City, Maldives"
+      ],
+      [
+       "nationality",
+       "Maldives"
+      ],
+      [
+       "address",
+       "Hithadhoo, Addu City, Maldives"
+      ],
+      [
+       "address",
+       "Raaspareege, Male, Maldives"
+      ],
+      [
+       "remark",
+       "(Linked To: ISLAMIC STATE OF IRAQ AND THE LEVANT)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "A384648",
+       "Maldives"
+      ],
+      [
+       "Passport",
+       "LA29E1351",
+       "Maldives"
+      ],
+      [
+       "Passport",
+       "LA15E1477",
+       "Maldives"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-28344",
+   {
+    "28344": "SAME"
+   },
+   {
+    "number": "990331",
+    "type": "Individual",
+    "names": [
+     "HOTSANIUK, Iurii Mykhailovych"
+    ],
+    "programs": [
+     "UKRAINE-EO13660"
+    ],
+    "rows": [
+     [
+      "born",
+      "18 Jul 1966"
+     ],
+     [
+      "place of birth",
+      "Nove Selo, Ukraine"
+     ],
+     [
+      "address",
+      "Simferopol, Ukraine"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "28344",
+     "type": "Individual",
+     "names": [
+      "GOTSANYUK, Yuri Mikhailovich"
+     ],
+     "programs": [
+      "UKRAINE-EO13660"
+     ],
+     "rows": [
+      [
+       "born",
+       "18 Jul 1966"
+      ],
+      [
+       "place of birth",
+       "Nove Selo, Ukraine"
+      ],
+      [
+       "address",
+       "Simferopol, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-50192",
+   {
+    "50192": "SAME"
+   },
+   {
+    "number": "990332",
+    "type": "Individual",
+    "names": [
+     "ZHARSKII, Aleksandr Vladimirovich"
+    ],
+    "programs": [
+     "BELARUS-EO14038"
+    ],
+    "rows": [
+     [
+      "born",
+      "14 Dec 1971"
+     ],
+     [
+      "place of birth",
+      "Saligorsk, Belarus"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Belarus"
+     ],
+     [
+      "remark",
+      "(Linked To: OOO RUCHSERVOMOTOR)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "50192",
+     "type": "Individual",
+     "names": [
+      "ZHARSKI, Aliaksandr Uladzimiravich"
+     ],
+     "programs": [
+      "BELARUS-EO14038"
+     ],
+     "rows": [
+      [
+       "born",
+       "14 Dec 1971"
+      ],
+      [
+       "place of birth",
+       "Saligorsk, Belarus"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Belarus"
+      ],
+      [
+       "remark",
+       "(Linked To: OOO RUCHSERVOMOTOR)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "3141271A021PB4",
+       "Belarus"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-9536",
+   {
+    "9536": "SAME"
+   },
+   {
+    "number": "990334",
+    "type": "Individual",
+    "names": [
+     "CHAIVORASILP, Vilai"
+    ],
+    "programs": [
+     "SDNTK"
+    ],
+    "rows": [
+     [
+      "born",
+      "1934"
+     ],
+     [
+      "address",
+      "c/o HATKAEW COMPANY LTD., Bangkok, Thailand"
+     ],
+     [
+      "address",
+      "c/o MAESAI K.D.P. COMPANY LTD., Chiang Rai, Thailand"
+     ],
+     [
+      "address",
+      "c/o NICE FANTASY GARMENT COMPANY LTD., Bangkok, Thailand"
+     ],
+     [
+      "address",
+      "c/o RUNGRIN COMPANY LTD., Bangkok, Thailand"
+     ],
+     [
+      "address",
+      "c/o SCORE COMMERCIAL COMPANY LTD., Bangkok, Thailand"
+     ],
+     [
+      "address",
+      "c/o SIAM NICE COMPANY LTD., Bangkok, Thailand"
+     ],
+     [
+      "address",
+      "c/o V.R. FRUIT COMPANY, Chiang Mai, Thailand"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "9536",
+     "type": "Individual",
+     "names": [
+      "CHAIWORASIN, Wilai"
+     ],
+     "programs": [
+      "SDNTK"
+     ],
+     "rows": [
+      [
+       "born",
+       "1934"
+      ],
+      [
+       "address",
+       "c/o HATKAEW COMPANY LTD., Bangkok, Thailand"
+      ],
+      [
+       "address",
+       "c/o MAESAI K.D.P. COMPANY LTD., Chiang Rai, Thailand"
+      ],
+      [
+       "address",
+       "c/o NICE FANTASY GARMENT COMPANY LTD., Bangkok, Thailand"
+      ],
+      [
+       "address",
+       "c/o RUNGRIN COMPANY LTD., Bangkok, Thailand"
+      ],
+      [
+       "address",
+       "c/o SCORE COMMERCIAL COMPANY LTD., Bangkok, Thailand"
+      ],
+      [
+       "address",
+       "c/o SIAM NICE COMPANY LTD., Bangkok, Thailand"
+      ],
+      [
+       "address",
+       "c/o V.R. FRUIT COMPANY, Chiang Mai, Thailand"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "3102002529284",
+       "Thailand"
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-42318",
+   {
+    "42318": "SAME"
+   },
+   {
+    "number": "990335",
+    "type": "Individual",
+    "names": [
+     "BARRE, Marian"
+    ],
+    "programs": [
+     "SOMALIA"
+    ],
+    "rows": [
+     [
+      "born",
+      "01 Jan 1971"
+     ],
+     [
+      "born",
+      "10 Apr 1971"
+     ],
+     [
+      "place of birth",
+      "Kismayo, Somalia"
+     ],
+     [
+      "nationality",
+      "Djibouti"
+     ],
+     [
+      "nationality",
+      "Somalia"
+     ],
+     [
+      "address",
+      "Altawun Area, Alkhan, Sharjah, United Arab Emirates"
+     ],
+     [
+      "address",
+      "PO Box 80367, Ajman, United Arab Emirates"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Female",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "42318",
+     "type": "Individual",
+     "names": [
+      "BARREH, Mariam"
+     ],
+     "programs": [
+      "SOMALIA"
+     ],
+     "rows": [
+      [
+       "born",
+       "01 Jan 1971"
+      ],
+      [
+       "born",
+       "10 Apr 1971"
+      ],
+      [
+       "place of birth",
+       "Kismayo, Somalia"
+      ],
+      [
+       "nationality",
+       "Djibouti"
+      ],
+      [
+       "nationality",
+       "Somalia"
+      ],
+      [
+       "address",
+       "Altawun Area, Alkhan, Sharjah, United Arab Emirates"
+      ],
+      [
+       "address",
+       "PO Box 80367, Ajman, United Arab Emirates"
+      ]
+     ],
+     "papers": [
+      [
+       "Identification Number",
+       "156087",
+       "Djibouti"
+      ],
+      [
+       "Passport",
+       "19RF19428",
+       "Djibouti"
+      ],
+      [
+       "Gender",
+       "Female",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-56282",
+   {
+    "56282": "SAME"
+   },
+   {
+    "number": "990336",
+    "type": "Individual",
+    "names": [
+     "KASSIR, Mohamad Jaafar"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "24 May 1990"
+     ],
+     [
+      "nationality",
+      "Lebanon"
+     ],
+     [
+      "citizenship",
+      "Lebanon"
+     ],
+     [
+      "address",
+      "Lebanon"
+     ],
+     [
+      "remark",
+      "(Linked To: HIZBALLAH)"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "56282",
+     "type": "Individual",
+     "names": [
+      "QASIR, Ja'far Muhammad"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "24 May 1990"
+      ],
+      [
+       "nationality",
+       "Lebanon"
+      ],
+      [
+       "citizenship",
+       "Lebanon"
+      ],
+      [
+       "address",
+       "Lebanon"
+      ],
+      [
+       "remark",
+       "(Linked To: HIZBALLAH)"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "LR3609663",
+       "Lebanon"
+      ],
+      [
+       "Passport",
+       "LR1395783",
+       "Lebanon"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-15011",
+   {
+    "15011": "SAME"
+   },
+   {
+    "number": "990337",
+    "type": "Individual",
+    "names": [
+     "EL-BARNAOUI, Khaled"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "1976"
+     ],
+     [
+      "place of birth",
+      "Maiduguri, Nigeria"
+     ],
+     [
+      "address",
+      "Nigeria"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "15011",
+     "type": "Individual",
+     "names": [
+      "AL-BARNAWI, Khalid"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "1976"
+      ],
+      [
+       "place of birth",
+       "Maiduguri, Nigeria"
+      ],
+      [
+       "address",
+       "Nigeria"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-34277",
+   {
+    "34277": "SAME"
+   },
+   {
+    "number": "990338",
+    "type": "Individual",
+    "names": [
+     "AWAAD, Muhammad Sharif Muhammad Muhammad"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "08 Jul 1973"
+     ],
+     [
+      "nationality",
+      "Egypt"
+     ],
+     [
+      "nationality",
+      "Syria"
+     ],
+     [
+      "address",
+      "Brazil"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "34277",
+     "type": "Individual",
+     "names": [
+      "AWADD, Mohamed Sherif Mohamed Mohamed"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "08 Jul 1973"
+      ],
+      [
+       "nationality",
+       "Egypt"
+      ],
+      [
+       "nationality",
+       "Syria"
+      ],
+      [
+       "address",
+       "Brazil"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "713.286.841-13",
+       "Brazil"
+      ],
+      [
+       "Passport",
+       "A17058452",
+       "Egypt"
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-48754",
+   {
+    "48754": "SAME"
+   },
+   {
+    "number": "990339",
+    "type": "Individual",
+    "names": [
+     "BUTRIM, Natalya"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "born",
+      "14 Dec 1994"
+     ],
+     [
+      "nationality",
+      "Belarus"
+     ],
+     [
+      "address",
+      "Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Female",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "48754",
+     "type": "Individual",
+     "names": [
+      "BUTRYM, Natallia"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "born",
+       "14 Dec 1994"
+      ],
+      [
+       "nationality",
+       "Belarus"
+      ],
+      [
+       "address",
+       "Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "KH2926007",
+       "Belarus"
+      ],
+      [
+       "Gender",
+       "Female",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-10892",
+   {
+    "10892": "SAME"
+   },
+   {
+    "number": "990341",
+    "type": "Individual",
+    "names": [
+     "KANAAN, Maustaf Faouzi"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "Feb 1943"
+     ],
+     [
+      "born",
+      "01 Jun 1943"
+     ],
+     [
+      "born",
+      "07 Jun 1943"
+     ],
+     [
+      "place of birth",
+      "Betechelida, Lebanon"
+     ],
+     [
+      "place of birth",
+      "Lebanon"
+     ],
+     [
+      "place of birth",
+      "Baalbeck, Lebanon"
+     ],
+     [
+      "address",
+      "Calle 2, Residencias Cosmos, Fifth Floor, Apartment 5D, La Urbina, Caracas, Venezuela"
+     ],
+     [
+      "address",
+      "Esquina Bucare, Building 703, Second Floor, Apartment 20, Caracas, Venezuela"
+     ]
+    ],
+    "papers": [
+     [
+      "Gender",
+      "Male",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "10892",
+     "type": "Individual",
+     "names": [
+      "KAN'AN, Fawzi Mustafa"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "Feb 1943"
+      ],
+      [
+       "born",
+       "01 Jun 1943"
+      ],
+      [
+       "born",
+       "07 Jun 1943"
+      ],
+      [
+       "place of birth",
+       "Betechelida, Lebanon"
+      ],
+      [
+       "place of birth",
+       "Lebanon"
+      ],
+      [
+       "place of birth",
+       "Baalbeck, Lebanon"
+      ],
+      [
+       "address",
+       "Calle 2, Residencias Cosmos, Fifth Floor, Apartment 5D, La Urbina, Caracas, Venezuela"
+      ],
+      [
+       "address",
+       "Esquina Bucare, Building 703, Second Floor, Apartment 20, Caracas, Venezuela"
+      ]
+     ],
+     "papers": [
+      [
+       "Passport",
+       "0877677",
+       "Venezuela"
+      ],
+      [
+       "National ID No.",
+       "V-6.919.272",
+       "Venezuela"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Gender",
+       "Male",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-17427",
+   {
+    "17427": "SAME"
+   },
+   {
+    "number": "990342",
+    "type": "Individual",
+    "names": [
+     "MOZGOVOI, Aleksei"
+    ],
+    "programs": [
+     "UKRAINE-EO13660"
+    ],
+    "rows": [
+     [
+      "born",
+      "03 Apr 1975"
+     ],
+     [
+      "place of birth",
+      "Nyzhnya Duvanka, Ukraine"
+     ],
+     [
+      "address",
+      "Luhansk, Ukraine"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "17427",
+     "type": "Individual",
+     "names": [
+      "MOZGOVOY, Aleksey"
+     ],
+     "programs": [
+      "UKRAINE-EO13660"
+     ],
+     "rows": [
+      [
+       "born",
+       "03 Apr 1975"
+      ],
+      [
+       "place of birth",
+       "Nyzhnya Duvanka, Ukraine"
+      ],
+      [
+       "address",
+       "Luhansk, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "alias-10692",
+   {
+    "10692": "SAME"
+   },
+   {
+    "number": "990343",
+    "type": "Individual",
+    "names": [
+     "BAHADHIQ, Mahmud Muhammad Ahmad"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "born",
+      "17 Aug 1943"
+     ],
+     [
+      "born",
+      "1943"
+     ],
+     [
+      "born",
+      "1944"
+     ],
+     [
+      "born",
+      "21 Jun 1944"
+     ],
+     [
+      "place of birth",
+      "India"
+     ],
+     [
+      "nationality",
+      "Saudi Arabia"
+     ],
+     [
+      "citizenship",
+      "Saudi Arabia"
+     ],
+     [
+      "address",
+      "Jeddah, Saudi Arabia"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "10692",
+     "type": "Individual",
+     "names": [
+      "BAHAZIQ, Mahmoud Mohammad Ahmed"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "born",
+       "17 Aug 1943"
+      ],
+      [
+       "born",
+       "1943"
+      ],
+      [
+       "born",
+       "1944"
+      ],
+      [
+       "born",
+       "21 Jun 1944"
+      ],
+      [
+       "place of birth",
+       "India"
+      ],
+      [
+       "nationality",
+       "Saudi Arabia"
+      ],
+      [
+       "citizenship",
+       "Saudi Arabia"
+      ],
+      [
+       "address",
+       "Jeddah, Saudi Arabia"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration ID",
+       "4-6032-0048-1",
+       "Saudi Arabia"
+      ],
+      [
+       "National ID No.",
+       "1004860324",
+       "Saudi Arabia"
+      ],
+      [
+       "Passport",
+       "C284181",
+       "Saudi Arabia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ]
  ]
 }

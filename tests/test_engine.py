@@ -248,7 +248,7 @@ def test_the_question(E):
                       ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("FITS: x\nI say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("FITS: x\nANSWER: SAME or DIFFERENT", "UNCLEAR")):
         assert E.parse_answer(raw) == want, raw
     say = {"S": SAME, "D": DIFFERENT, "U": "ANSWER: UNCLEAR", "-": " "}
-    for replies, want, used in (("D", "OPEN", 1), ("SS", "SAME", 2), ("SDS", "SAME", 3), ("SDD", "OPEN", 3), ("UU", "OPEN", 2), ("UD", "OPEN", 2), ("USS", "SAME", 3), ("USU", "OPEN", 3), ("-S-S", "SAME", 4), ("-D", "OPEN", 2), ("SU-S", "SAME", 4)):
+    for replies, want, used in (("DD", "OPEN", 2), ("DSS", "SAME", 3), ("DSU", "OPEN", 3), ("SS", "SAME", 2), ("SDS", "SAME", 3), ("SDD", "OPEN", 3), ("UU", "OPEN", 2), ("UD", "OPEN", 2), ("USS", "SAME", 3), ("USU", "OPEN", 3), ("-S-S", "SAME", 4), ("-D-U", "OPEN", 4), ("SU-S", "SAME", 4)):
         asked = []
 
         def ask(prompt):
@@ -259,7 +259,7 @@ def test_the_question(E):
         assert all(p.endswith("ANSWER: UNCLEAR" + (E.IN_FULL if i else "")) and p.count("name: ORBITAL QUARTZ TRADING") == 2 for i, p in enumerate(asked))
     with pytest.raises(RuntimeError):
         E.pair_answer(lambda p: "", one, one)
-    asked = iter(("", "", DIFFERENT))
+    asked = iter(("", "", DIFFERENT, DIFFERENT))
     assert E.pair_answer(lambda p: next(asked), one, one) == "OPEN"
     asked = iter(("", "", "", DIFFERENT))
     with pytest.raises(RuntimeError):
