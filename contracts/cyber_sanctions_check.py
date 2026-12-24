@@ -388,10 +388,13 @@ def look_at_removal(load, number: str, publication: str, watched: list) -> dict:
 # ---- the question to the model
 
 
+ABOUT_SANCTIONS = {"sanctions", "prohibited", "information", "directive"}          # a row with one of these words in its type says nothing about who a party is
+
+
 def record_text(record: dict) -> str:
-    """One record as the model gets it: every stored field but the entry number and the sanctions programs, one on a line."""
+    """One record as the model gets it, one field on a line: every stored one but the entry number, the programs and the identification rows about sanctions."""
     rows = [["name", record["names"][0]]] + [["other name", n] for n in record["names"][1:]] + record["rows"]
-    rows += [[k, n + (f" ({c})" if c else "")] for k, n, c in record["papers"]]
+    rows += [[k, n + (f" ({c})" if c else "")] for k, n, c in record["papers"] if not ABOUT_SANCTIONS & set(words(k))]
     return "\n".join([f"kind: {'person' if record['type'] == 'Individual' else 'company, group or organisation'}"] + [f"{k}: {t}" for k, t in rows])
 
 
@@ -402,14 +405,16 @@ QUESTION = (
     "First compare only the names: every name of one record with every name of the other. The same name can be spelled in another way, translated, shortened, or have its words in another order. "
     "Two first names are one name only when one is the other in another spelling, in another language or in a short form: Yury and Iouri, Nikolay and Mykola, Alexander and Alex. Many people on the list have a Russian, a Belarusian and "
     "a Ukrainian form of one name. First names that only look, sound or begin alike are two names: Ivan and Igor, Maksim and Matvey. Do not take such a difference for a slip or a variant. "
+    "In the name of a company or a group the legal form does not count, such as LLC, JSC or LTD. But one more word or number that says something makes another name: ACADEMY OF SCIENCES and ACADEMY OF SCIENCES TRADE BUREAU are two names, and "
+    "so are STAR ONE and STAR TWO. "
     "Never conclude from the details that two names are one name: brothers, sisters and twins have the same family name and father's name, and two people can have the same date of birth, address and office.\n"
     "Then compare the details. The records need not have the same details: a missing detail says nothing, and an address or a job can change.\n\n"
     "DIFFERENT means: they are two parties. That is so when no name of one record is the same name as a name of the other, however much else is the same, or when the names are the same or alike and a detail speaks against it, "
     "such as another date or place of birth, another father's name, or another registration or tax number of the same country. A company and its owner, parent, branch, department or sister company are different parties, and so are two people with the same nickname.\n"
     "SAME means: both records are about one and the same party. They have the same name, nothing speaks against it, and at least one thing more fits: a second name that both have, a date or place of birth, an address with more "
     "than the country, a number, an activity, or a link to another party.\n"
-    "UNCLEAR means: the names can be the same name, and the details are not enough to tell. Two parties can have the same name. So when nothing else fits, or only the nationality, the country, the gender or a "
-    "remark about sanctions, the answer is UNCLEAR, however equal the names are.\n\n"
+    "UNCLEAR means: the names can be the same name, and the details are not enough to tell. Two parties can have the same name. So when nothing else fits, or only the nationality, the country or the "
+    "gender, the answer is UNCLEAR, however equal the names are.\n\n"
     "Begin your reply with the two names, one from each record, that are nearest to each other, and say whether they are the same name. Then compare the details. Use at most three short sentences. "
     "Then end your reply with two lines in plain text. The first is FITS: and the detail that both records have, besides the name, or FITS: NOTHING. "
     "The second is ANSWER: SAME or ANSWER: DIFFERENT or ANSWER: UNCLEAR")
@@ -544,7 +549,7 @@ RULES = {
                    "companies, and the two fields do not print two different countries. When a number is printed more than once, one such pair of fields is enough. This forbids a release.",
     "SAME_NAME_AND_DATE": "Both are persons or both are companies, and they have a name in common, of two words or more, and a date of birth or of founding that is printed the same. This forbids a release.",
     "model": "Every validator asks its own model about the removed record and each neighbour for which ask_model is called. A neighbour with a block is not asked about, and neither is a person beside a removed company or a company beside a removed "
-             "person (OTHER_KIND): code counts these as two parties. The model gets both records without their entry numbers and programs. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. SAME counts only when the reply also says what fits besides the name. A reply without any text is not counted, and with the third one nothing is stored. OPEN means only that the model "
+             "person (OTHER_KIND): code counts these as two parties. The model gets both records without their entry numbers, their programs, and the identification rows whose type has the word SANCTIONS, PROHIBITED, INFORMATION or DIRECTIVE. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. SAME counts only when the reply also says what fits besides the name. A reply without any text is not counted, and with the third one nothing is stored. OPEN means only that the model "
              "did not say SAME twice. "
              "SAME forbids a release as long as that neighbour is on the list. An answer is final for exactly these two records.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of these; the last reading was made after the "

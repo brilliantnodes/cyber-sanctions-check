@@ -239,6 +239,10 @@ def test_the_question(E):
     one, _w = E.change_record(ORBITAL.removed())
     assert E.record_text(one) == ("kind: company, group or organisation\nname: ORBITAL QUARTZ TRADING\nother name: ORBITAL QUARTZ LTD\nother name: KVARTS ORBITA\naddress: Oslo, Norway\n"
                                   "Tax ID No.: 7712-345678 (Norway)\nWebsite: www.orbital-quartz.example")
+    remarks = [["Secondary sanctions risk", "x", ""], ["Additional Sanctions Information", "x", ""], ["Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions", "x", ""], ["Executive Order 13846 information", "x", ""],
+               ["Executive Order 13662 Directive Determination", "x", ""], ["CAATSA Section 235 Information", "x", ""], ["Listing Date (EO 14024 Directive 2)", "x", ""]]
+    assert E.record_text(dict(one, papers=one["papers"] + remarks, programs=["CUBA"], number="1")) == E.record_text(one)
+    assert E.record_text(dict(one, papers=one["papers"] + [["Gender", "Male", ""]])) == E.record_text(one) + "\nGender: Male"
     for raw, want in (("x\nFITS: born 1970\nANSWER: SAME", "SAME"), ("**FITS: x**\n\n**ANSWER: SAME.**", "SAME"), ("fits: Not much, one address\nanswer: same", "SAME"), ("x\nANSWER: SAME", "UNCLEAR"), ("FITS: NOTHING\nANSWER: SAME", "UNCLEAR"),
                       ("FITS: nothing else.\nANSWER: SAME", "UNCLEAR"), ("FITS:\nANSWER: SAME", "UNCLEAR"), ("FITS: x\nFITS: None\nANSWER: SAME", "UNCLEAR"), ("FITS: N/A\nANSWER: SAME", "UNCLEAR"), ("FITS: No.\nANSWER: SAME", "UNCLEAR"), ("FITS: No. 129, Akbari Street\nANSWER: SAME", "SAME"), ("answer:  different ", "DIFFERENT"), ("ANSWER: UNCLEAR", "UNCLEAR"), ("SAME", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nANSWER: DIFFERENT", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nbut", "UNCLEAR"),
                       ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("FITS: x\nI say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("FITS: x\nANSWER: SAME or DIFFERENT", "UNCLEAR")):

@@ -58908,5 +58908,3848 @@
     }
    ]
   ]
+ ],
+ "companies": [
+  [
+   "companies-47490-47494",
+   {
+    "47494": "OPEN"
+   },
+   {
+    "number": "47490",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY FORT DIALOG",
+     "FORT DIALOGUE"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "Ul. Pushkina D. 33, Korpus 2, Office 209, Ufa, 450093, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "1160280122573",
+      "Russia"
+     ],
+     [
+      "Tax ID No.",
+      "0275908848",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47494",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY MANAGEMENT COMPANY FORT DIALOG",
+      "UPRAVLYAYUSHCHAYA KOMPANIYA FORT DIALOG"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pr-Kt Moskovskii D. 140, Office 215, Naberezhnyye Chelny, 423812, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1071650026139",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "1650164664",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-15950-26819",
+   {
+    "26819": "OPEN"
+   },
+   {
+    "number": "15950",
+    "type": "Entity",
+    "names": [
+     "BANDAR IMAM PETROCHEMICAL COMPANY",
+     "BANDAR IMAM PETROCHEMICAL",
+     "BANDAR IMAM PETROCHEMICAL COMPANY LTD",
+     "BANDAR IMAM PETROCHEMICAL CO",
+     "BIPC"
+    ],
+    "programs": [
+     "IRAN",
+     "NPWMD",
+     "IFSR"
+    ],
+    "rows": [
+     [
+      "address",
+      "North Kargar Street, Tehran, Iran"
+     ],
+     [
+      "address",
+      "Mahshahr, Bandar Imam, Khuzestan Province, Iran"
+     ],
+     [
+      "address",
+      "Imam Khumaini Port, Mahshahr, Khuzestan, Iran"
+     ],
+     [
+      "address",
+      "P.O. Box 314, Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: PERSIAN GULF PETROCHEMICAL INDUSTRY CO.)"
+     ]
+    ],
+    "papers": [
+     [
+      "National ID No.",
+      "6301",
+      "Iran"
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "26819",
+     "type": "Entity",
+     "names": [
+      "BANDAR IMAM ABNIROO PETROCHEMICAL COMPANY"
+     ],
+     "programs": [
+      "NPWMD",
+      "IFSR"
+     ],
+     "rows": [
+      [
+       "address",
+       "Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: PERSIAN GULF PETROCHEMICAL INDUSTRY CO.)"
+      ]
+     ],
+     "papers": [
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-47959-47960",
+   {
+    "47960": "OPEN"
+   },
+   {
+    "number": "47959",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY CYBERSTEEL"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "18 Lenina Street, Floor 4, Suite 410, Pervouralsk, 623101, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "6684036797",
+      "Russia"
+     ],
+     [
+      "Registration Number",
+      "1206600028315",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47960",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY CYBERSTEEL ALABUGA"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "SH-2 Street, Building 5/12, Suite 142, Elabuga, 423601, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "1646049669",
+       "Russia"
+      ],
+      [
+       "Registration Number",
+       "1216600067694",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-12481-25018",
+   {
+    "25018": "?"
+   },
+   {
+    "number": "12481",
+    "type": "Entity",
+    "names": [
+     "MEHR BANK",
+     "MEHR INTEREST-FREE BANK",
+     "MEHR FINANCE AND CREDIT INSTITUTE"
+    ],
+    "programs": [
+     "NPWMD",
+     "IFSR",
+     "IRGC",
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "address",
+      "204 Taleghani Ave., Tehran, Iran"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+      ""
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "25018",
+     "type": "Entity",
+     "names": [
+      "MEHR EQTESAD BANK",
+      "MEHR INTEREST-FREE BANK"
+     ],
+     "programs": [
+      "IFSR",
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "address",
+       "No. 182, Shahid Tohidi St, 4th Golsetan, Pasdaran Ave, Tehran, 1666943, Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: BONYAD TAAVON BASIJ; Linked To: BASIJ RESISTANCE FORCE)"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Website",
+       "www.mebank.ir",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-47537-47541",
+   {
+    "47541": "OPEN"
+   },
+   {
+    "number": "47537",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY IT1"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "ul. Godovikova d. 9, str. 17, str. 17, floor 6, pomeshch. 1,2,15,17,19, ch. 3,5,7, Moscow, 129085, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "1065010021284",
+      "Russia"
+     ],
+     [
+      "Tax ID No.",
+      "5010028861",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47541",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY IT1 SOLUTIONS"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "ul. Godovikova d. 9, str. 17, Moscow, 129085, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1237700297944",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "9717134195",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-47833-47758",
+   {
+    "47758": "OPEN"
+   },
+   {
+    "number": "47833",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY HYPERSPACE"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "40 Bolshoy Boulevard, Floor 5, Room 81, Moscow, 121205, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "9731083520",
+      "Russia"
+     ],
+     [
+      "Registration Number",
+      "1217700446171",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ],
+     [
+      "Organization Type",
+      "Activities of holding companies",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47758",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY HYPERSPACE TECHNOLOGIES"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "2 Surgutskaya Street, Room 301, Almetyevsk, 423461, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: JOINT STOCK COMPANY RIMERA)"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "1644100380",
+       "Russia"
+      ],
+      [
+       "Registration Number",
+       "1221600058899",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Computer programming activities",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-44209-44207",
+   {
+    "44207": "OPEN"
+   },
+   {
+    "number": "44209",
+    "type": "Entity",
+    "names": [
+     "PYRAMAXIA REAL ESTATE GMBH & CO. KG",
+     "PYRAMAXIA REAL ESTATE GMBH AND CO. KG"
+    ],
+    "programs": [
+     "GLOMAG"
+    ],
+    "rows": [
+     [
+      "address",
+      "Seestr 9, Herrenberg, Baden-Wurttemberg, 71083, Germany"
+     ],
+     [
+      "address",
+      "Johannes-Kepler-Str 14 + 18, Herrenberg, Baden-Wurttemberg, 71083, Germany"
+     ],
+     [
+      "remark",
+      "(Linked To: RAHMANI, Ajmal)"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "HRA 737102 (Stuttgart)",
+      "Germany"
+     ],
+     [
+      "Organization Established Date",
+      "18 Sep 2020",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "44207",
+     "type": "Entity",
+     "names": [
+      "PYRAMAXIA REAL ESTATE DEVELOPMENT GMBH & CO. KG",
+      "PYRAMAXIA REAL ESTATE DEVELOPMENT GMBH AND CO. KG"
+     ],
+     "programs": [
+      "GLOMAG"
+     ],
+     "rows": [
+      [
+       "address",
+       "Seestr 9, Herrenberg, Baden-Wurttemberg, 71083, Germany"
+      ],
+      [
+       "address",
+       "Johannes-Kepler-Str 14 + 18, Herrenberg, Baden-Wurttemberg, 71083, Germany"
+      ],
+      [
+       "remark",
+       "(Linked To: RAHMANI, Ajmal)"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "HRA 737095 (Stuttgart)",
+       "Germany"
+      ],
+      [
+       "Organization Established Date",
+       "16 Sep 2020",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-41379-42776",
+   {
+    "42776": "OPEN"
+   },
+   {
+    "number": "41379",
+    "type": "Entity",
+    "names": [
+     "YASON GENERAL MACHINERY CO., LTD.",
+     "SHENZHEN YASON GENERAL MACHINERY CO., LTD.",
+     "YASON GENERAL MACHINERY MANUFACTURING CO., LTD."
+    ],
+    "programs": [
+     "ILLICIT-DRUGS-EO14059"
+    ],
+    "rows": [
+     [
+      "address",
+      "301A, Fl. 3, No. 17 III of Xinxiang Industrial Park, Xinhe Street New and Emerging Industrial Area (A), Fuhai Street, Baoan District, Shenzhen, Guangdong Province, 518000, China"
+     ],
+     [
+      "address",
+      "Floor 3, Bldg 1, (Zone A) Zone 3, Xinhe Xinxing Ind. Zone, Fuyong Street, Baoan Dist., Shenzhen, Guangdong, China"
+     ],
+     [
+      "address",
+      "No 188-23, Xiangming RD, Fengcheng Town, Anxi County, Quanzhou, Fujian, China"
+     ]
+    ],
+    "papers": [
+     [
+      "Unified Social Credit Code (USCC)",
+      "91440300586742510R",
+      "China"
+     ],
+     [
+      "Organization Established Date",
+      "30 Nov 2011",
+      ""
+     ],
+     [
+      "Phone Number",
+      "8675536528786",
+      ""
+     ],
+     [
+      "Phone Number",
+      "8618170079734",
+      ""
+     ],
+     [
+      "Website",
+      "www.ytkmachine.com",
+      ""
+     ],
+     [
+      "Website",
+      "www.ytkpack.com",
+      ""
+     ],
+     [
+      "Website",
+      "www.medpacking.com",
+      ""
+     ],
+     [
+      "Email Address",
+      "worldyason@live.com",
+      ""
+     ],
+     [
+      "Email Address",
+      "jelly-yason@outlook.com",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "42776",
+     "type": "Entity",
+     "names": [
+      "SHENZHEN YASON GENERAL MACHINERY CO., LTD. NANCHANG BRANCH",
+      "SHENZHEN YAXIN GENERAL MACHINERY CO., LTD. NANCHANG BRANCH"
+     ],
+     "programs": [
+      "ILLICIT-DRUGS-EO14059"
+     ],
+     "rows": [
+      [
+       "address",
+       "Room 901, Building 2, Century Xinchen Building, No. 917, Fenglin West Street, Nanchang Economic and Technological Development Zone, Nanchang, Jiangxi, 33000, China"
+      ]
+     ],
+     "papers": [
+      [
+       "Unified Social Credit Code (USCC)",
+       "91360122MA3844AE0Y",
+       "China"
+      ],
+      [
+       "Phone Number",
+       "8618720979173",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-57839-57843",
+   {
+    "57843": "OPEN"
+   },
+   {
+    "number": "57839",
+    "type": "Entity",
+    "names": [
+     "FUTURE COSMOS LIMITED",
+     "CLOUD NINE NO. 6 LEASING COMPANY"
+    ],
+    "programs": [
+     "TCO"
+    ],
+    "rows": [
+     [
+      "address",
+      "Unit 2004, 20/F, K11 Atelier, No. 18 Salisbury Road, Tsim Sha Tsui, Hong Kong, China"
+     ],
+     [
+      "remark",
+      "(Linked To: HU, Xiaowei)"
+     ]
+    ],
+    "papers": [
+     [
+      "Business Registration Number",
+      "69433109",
+      "Hong Kong"
+     ],
+     [
+      "Legal Entity Number",
+      "98450095XC85G0D9A130",
+      ""
+     ],
+     [
+      "Organization Established Date",
+      "30 May 2018",
+      ""
+     ],
+     [
+      "Organization Type",
+      "Activities of holding companies",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "57843",
+     "type": "Entity",
+     "names": [
+      "FUTURE COSMOS TWO LIMITED",
+      "CLOUD NINE NO. 2 LEASING COMPANY LIMITED"
+     ],
+     "programs": [
+      "TCO"
+     ],
+     "rows": [
+      [
+       "address",
+       "Hong Kong, China"
+      ],
+      [
+       "remark",
+       "(Linked To: HU, Xiaowei)"
+      ]
+     ],
+     "papers": [
+      [
+       "Business Registration Number",
+       "69320562",
+       "Hong Kong"
+      ],
+      [
+       "Organization Established Date",
+       "07 May 2018",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-37023-24204",
+   {
+    "24204": "OPEN"
+   },
+   {
+    "number": "37023",
+    "type": "Entity",
+    "names": [
+     "LADOGA OOO"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "Ul. Vyatskaya D. 49, Str. 15, Kom. 10A, Moscow, 127015, Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: JOINT STOCK COMPANY MOSCOW INDUSTRIAL BANK)"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "7743160455",
+      ""
+     ],
+     [
+      "Registration Number",
+      "1167746583740",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ],
+     [
+      "Organization Established Date",
+      "21 Jun 2016",
+      ""
+     ],
+     [
+      "Organization Type",
+      "Short term accommodation activities",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "24204",
+     "type": "Entity",
+     "names": [
+      "LADOGA MENEDZHMENT, OOO",
+      "OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU LADOGA MENEDZHMENT",
+      "OOO LADOGA MANAGEMENT"
+     ],
+     "programs": [
+      "UKRAINE-EO13662"
+     ],
+     "rows": [
+      [
+       "address",
+       "10, naberezhnaya Presnenskaya, Moscow, 123317, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: SHAMALOV, Kirill Nikolaevich)"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration ID",
+       "1147748143971",
+       ""
+      ],
+      [
+       "Government Gazette Number",
+       "29437172",
+       ""
+      ],
+      [
+       "Tax ID No.",
+       "7729442761",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-46022-46028",
+   {
+    "46028": "OPEN"
+   },
+   {
+    "number": "46022",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY KISMET TELECOM INFRASTRUCTURE"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "4 Olkhovskaya Street, Building 2, Floor 4, Suite 472, Basmannyy Municipal District, Moscow, Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: LIMITED LIABILITY COMPANY KISMET CAPITAL GROUP)"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "9701122980",
+      "Russia"
+     ],
+     [
+      "Registration Number",
+      "1187746877273",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "46028",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY KISMET TELECOM INFRASTRUCTURE 2"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "4 Olkhovskaya Street, Building 2, Floor 4, Suite Part 463, Basmannyy Municipal District, Moscow, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: LIMITED LIABILITY COMPANY KISMET TELECOM INFRASTRUCTURE)"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "9701188727",
+       "Russia"
+      ],
+      [
+       "Registration Number",
+       "1217700533973",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-11439-39376",
+   {
+    "39376": "OPEN"
+   },
+   {
+    "number": "11439",
+    "type": "Entity",
+    "names": [
+     "LA FAMILIA MICHOACANA"
+    ],
+    "programs": [
+     "SDNTK",
+     "ILLICIT-DRUGS-EO14059"
+    ],
+    "rows": [
+     [
+      "address",
+      "Michoacan, Mexico"
+     ],
+     [
+      "address",
+      "Guerrero, Mexico"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "39376",
+     "type": "Entity",
+     "names": [
+      "LA NUEVA FAMILIA MICHOACANA",
+      "LNFM"
+     ],
+     "programs": [
+      "ILLICIT-DRUGS-EO14059",
+      "FTO",
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "address",
+       "Guerrero, Mexico"
+      ],
+      [
+       "address",
+       "Michoacan, Mexico"
+      ]
+     ],
+     "papers": [
+      [
+       "Organization Type",
+       "Transnational Terrorist Group",
+       ""
+      ],
+      [
+       "Target Type",
+       "Criminal Organization",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-36318-36321",
+   {
+    "36321": "OPEN"
+   },
+   {
+    "number": "36318",
+    "type": "Entity",
+    "names": [
+     "TSARGRAD OOO"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "B-r Novinskiy d. 31, office 5-01, Moscow, 123242, Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: MALOFEYEV, Konstantin)"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "1157746244017",
+      "Russia"
+     ],
+     [
+      "Tax ID No.",
+      "7703226533",
+      "Russia"
+     ],
+     [
+      "Organization Established Date",
+      "17 Mar 2015",
+      ""
+     ],
+     [
+      "Organization Type",
+      "Other financial service activities, except insurance and pension funding activities, n.e.c.",
+      ""
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "36321",
+     "type": "Entity",
+     "names": [
+      "TSARGRAD-MEDIA OOO"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "B-r Novinskii d. 31, office 5-01, Moscow, 123242, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: TSARGRAD OOO)"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1157746897604",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "7703398765",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ],
+      [
+       "Organization Established Date",
+       "30 Sep 2015",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Motion picture, video and television programme production activities",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-17023-22487",
+   {
+    "22487": "OPEN"
+   },
+   {
+    "number": "17023",
+    "type": "Entity",
+    "names": [
+     "LUHANSK PEOPLE'S REPUBLIC",
+     "LUGANSK PEOPLE'S REPUBLIC",
+     "PEOPLE'S REPUBLIC OF LUHANSK"
+    ],
+    "programs": [
+     "UKRAINE-EO13660",
+     "RUSSIA-EO14065"
+    ],
+    "rows": [
+     [
+      "address",
+      "Luhansk Region, Ukraine"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+      ""
+     ],
+     [
+      "Target Type",
+      "Unrecognized Government Entity",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "22487",
+     "type": "Entity",
+     "names": [
+      "STATE BANK LUHANSK PEOPLE'S REPUBLIC"
+     ],
+     "programs": [
+      "UKRAINE-EO13660"
+     ],
+     "rows": [
+      [
+       "address",
+       "Str. T. G. Shevchenko, d. 1, Luhansk, 91000, Ukraine"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ],
+      [
+       "Website",
+       "www.gosbank.su",
+       ""
+      ],
+      [
+       "Email Address",
+       "bank@gosbank.su",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-41977-41978",
+   {
+    "41978": "OPEN"
+   },
+   {
+    "number": "41977",
+    "type": "Entity",
+    "names": [
+     "SIMMETRON ELEKTRONNYE KOMPONENTY",
+     "SIMMETRON EK",
+     "SYMMETRON"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "ul. Tallinskaya d. 7, Saint Petersburg, 195196, Russia"
+     ],
+     [
+      "address",
+      "Leningradskoye shosse, 69, build. 1, Moscow, 125445, Russia"
+     ],
+     [
+      "address",
+      "Bluchera ul. 71b, Novosibirsk, 630073, Russia"
+     ],
+     [
+      "address",
+      "Very Khoruzhey ul., 1a, office 403, Minsk, 220005, Belarus"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "1187847001341",
+      "Russia"
+     ],
+     [
+      "Tax ID No.",
+      "7806296652",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "41978",
+     "type": "Entity",
+     "names": [
+      "TORGOVYI DOM SIMMETRON ELEKTRONNYE KOMPONENTY",
+      "TD SIMMETRON EK OOO",
+      "TH SYMMETRON ELECTRONIC COMPONENTS"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "Sh. Leningradskoe d. 69, korp. 1, Moscow, 125445, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1057749709380",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "7743581260",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-26201-26202",
+   {
+    "26202": "OPEN"
+   },
+   {
+    "number": "26201",
+    "type": "Entity",
+    "names": [
+     "RIM GROUP INVESTMENTS, CORP."
+    ],
+    "programs": [
+     "VENEZUELA-EO13850"
+    ],
+    "rows": [
+     [
+      "address",
+      "4100 Salzedo Street, Apt 1010, Coral Gables, FL, 33146, United States"
+     ],
+     [
+      "remark",
+      "(Linked To: GORRIN BELISARIO, Raul)"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "26202",
+     "type": "Entity",
+     "names": [
+      "RIM GROUP INVESTMENTS I CORP."
+     ],
+     "programs": [
+      "VENEZUELA-EO13850"
+     ],
+     "rows": [
+      [
+       "address",
+       "4100 Salzedo Street, Apt 1010, Miami, FL, 33146, United States"
+      ],
+      [
+       "address",
+       "4100 Salzedo Street, Unit 608, Coral Gables, FL, 33146, United States"
+      ],
+      [
+       "address",
+       "4100 Salzedo Street, Unit 807, Coral Gables, FL, 33146, United States"
+      ],
+      [
+       "remark",
+       "(Linked To: GORRIN BELISARIO, Raul)"
+      ]
+     ],
+     "papers": []
+    }
+   ]
+  ],
+  [
+   "companies-47959-47961",
+   {
+    "47961": "OPEN"
+   },
+   {
+    "number": "47959",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY CYBERSTEEL"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "18 Lenina Street, Floor 4, Suite 410, Pervouralsk, 623101, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "6684036797",
+      "Russia"
+     ],
+     [
+      "Registration Number",
+      "1206600028315",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "47961",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY CYBERSTEEL PROJECT 2"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "2 Surgutskaya Street, Floor 7, Room 709, Almetyevsk, 423458, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Tax ID No.",
+       "1644099086",
+       "Russia"
+      ],
+      [
+       "Registration Number",
+       "1216600067705",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-55570-55572",
+   {
+    "55572": "OPEN"
+   },
+   {
+    "number": "55570",
+    "type": "Entity",
+    "names": [
+     "DREW PROPERTIES PTE. LTD."
+    ],
+    "programs": [
+     "TCO"
+    ],
+    "rows": [
+     [
+      "address",
+      "Singapore"
+     ],
+     [
+      "remark",
+      "(Linked To: CHEN, Zhi)"
+     ]
+    ],
+    "papers": [
+     [
+      "Identification Number",
+      "201906997R",
+      "Singapore"
+     ]
+    ]
+   },
+   [
+    {
+     "number": "55572",
+     "type": "Entity",
+     "names": [
+      "DREW PROPERTIES II PTE. LTD."
+     ],
+     "programs": [
+      "TCO"
+     ],
+     "rows": [
+      [
+       "address",
+       "Singapore"
+      ],
+      [
+       "remark",
+       "(Linked To: CHEN, Zhi)"
+      ]
+     ],
+     "papers": [
+      [
+       "Identification Number",
+       "201907442C",
+       "Singapore"
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-30412-25625",
+   {
+    "25625": "OPEN"
+   },
+   {
+    "number": "30412",
+    "type": "Entity",
+    "names": [
+     "DAY COMPANY",
+     "DEY COMPANY",
+     "SHERKAT-E DEY"
+    ],
+    "programs": [
+     "IRAN-EO13876"
+    ],
+    "rows": [
+     [
+      "address",
+      "No 18, Fakhr Razi Street, Enghelab Street, Tehran, Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: ISLAMIC REVOLUTION MOSTAZAFAN FOUNDATION)"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "93",
+      "Iran"
+     ],
+     [
+      "National ID No.",
+      "10861092038",
+      "Iran"
+     ],
+     [
+      "Website",
+      "http://day-cc.com",
+      ""
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "25625",
+     "type": "Entity",
+     "names": [
+      "DAY BANK BROKERAGE COMPANY"
+     ],
+     "programs": [
+      "IFSR",
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "address",
+       "No. 58, 2nd, 3rd, and 4th floors, 14th street, Khaled Istanbuli Street, Tehran, Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: DAY BANK)"
+      ]
+     ],
+     "papers": [
+      [
+       "Website",
+       "www.daybankbroker.com",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-11880-11882",
+   {
+    "11882": "OPEN"
+   },
+   {
+    "number": "11880",
+    "type": "Entity",
+    "names": [
+     "AGUILAR AGUILAR Y CIA. LTDA."
+    ],
+    "programs": [
+     "SDNTK"
+    ],
+    "rows": [
+     [
+      "address",
+      "Carrera 70H No. 127A-26, Bogota, Colombia"
+     ]
+    ],
+    "papers": [
+     [
+      "NIT #",
+      "900039614-6",
+      "Colombia"
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11882",
+     "type": "Entity",
+     "names": [
+      "AGUILAR ALVAREZ Y CIA. LTDA."
+     ],
+     "programs": [
+      "SDNTK"
+     ],
+     "rows": [
+      [
+       "address",
+       "Carrera 35 No. 34B-37 of. 20T, Villavicencio, Colombia"
+      ]
+     ],
+     "papers": [
+      [
+       "NIT #",
+       "830122743-9",
+       "Colombia"
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-50377-50390",
+   {
+    "50390": "OPEN"
+   },
+   {
+    "number": "50377",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY MEZHREGIONSTROY",
+     "LIMITED LIABILITY COMPANY INTERREGIONCONSTRUCTION",
+     "LLC IRC"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pomeshch. 4/2, D. 3, Ul. Marshala Sokolovskogo, Moscow, 123060, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Registration Number",
+      "1097746504778",
+      "Russia"
+     ],
+     [
+      "Tax ID No.",
+      "7725675317",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "50390",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY MEZHREGIONSTROY RVS",
+      "LIMITED LIABILITY COMPANY INTERREGIONCONSTRUCTION VST",
+      "LLC IRC VST"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "Office 77, Kom. 3, Floor 1, Str. 3, D. 14, Pl. Spartakovskaya, Moscow, 105082, Russia"
+      ],
+      [
+       "remark",
+       "(Linked To: LIMITED LIABILITY COMPANY MEZHREGIONSTROY)"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1227700085106",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "9701197231",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-26209-26210",
+   {
+    "26210": "OPEN"
+   },
+   {
+    "number": "26209",
+    "type": "Entity",
+    "names": [
+     "RIM GROUP PROPERTIES OF NEW YORK, CORP."
+    ],
+    "programs": [
+     "VENEZUELA-EO13850"
+    ],
+    "rows": [
+     [
+      "address",
+      "4100 Salzedo St., Unit 1010, Coral Gables, FL, 33146, United States"
+     ],
+     [
+      "remark",
+      "(Linked To: GORRIN BELISARIO, Raul)"
+     ]
+    ],
+    "papers": []
+   },
+   [
+    {
+     "number": "26210",
+     "type": "Entity",
+     "names": [
+      "RIM GROUP PROPERTIES OF NEW YORK II CORP."
+     ],
+     "programs": [
+      "VENEZUELA-EO13850"
+     ],
+     "rows": [
+      [
+       "address",
+       "675 Third Avenue, 29th FL., New York, NY, 10017, United States"
+      ],
+      [
+       "address",
+       "20 West 53rd Street, Unit 47A, New York, NY, 10019, United States"
+      ],
+      [
+       "address",
+       "60 Riverside Boulevard, PH 3602, New York, NY, 10069, United States"
+      ],
+      [
+       "remark",
+       "(Linked To: GORRIN BELISARIO, Raul)"
+      ]
+     ],
+     "papers": []
+    }
+   ]
+  ],
+  [
+   "companies-42022-46677",
+   {
+    "46677": "OPEN"
+   },
+   {
+    "number": "42022",
+    "type": "Entity",
+    "names": [
+     "LIMITED LIABILITY COMPANY DM",
+     "DM, LLC"
+    ],
+    "programs": [
+     "RUSSIA-EO14024"
+    ],
+    "rows": [
+     [
+      "address",
+      "4-N-3/413, CH.P./Ofis, Liter A, 6B, Ul. Tallinskaya, St. Petersburg, 195196, Russia"
+     ],
+     [
+      "address",
+      "House 6, Litera A, Office 302, Tallinskaya Street, St. Petersburg City, 195196, Russia"
+     ],
+     [
+      "remark",
+      "(Linked To: PRIGOZHIN, Yevgeniy Viktorovich)"
+     ]
+    ],
+    "papers": [
+     [
+      "Tax ID No.",
+      "7806293796",
+      "Russia"
+     ],
+     [
+      "Registration Number",
+      "781434142955",
+      "Russia"
+     ],
+     [
+      "Secondary sanctions risk",
+      "See Section 11 of Executive Order 14024.",
+      ""
+     ],
+     [
+      "Organization Established Date",
+      "01 Nov 2017",
+      ""
+     ],
+     [
+      "Organization Type",
+      "Non-specialized wholesale trade",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "46677",
+     "type": "Entity",
+     "names": [
+      "LIMITED LIABILITY COMPANY DM TECHNOLOGIES"
+     ],
+     "programs": [
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "Proezd Starpetrovskii D. 1A, Pomeshch. 3/1, Moscow, 125130, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Registration Number",
+       "1227700242252",
+       "Russia"
+      ],
+      [
+       "Tax ID No.",
+       "9725082127",
+       "Russia"
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-16031-16032",
+   {
+    "16032": "OPEN"
+   },
+   {
+    "number": "16031",
+    "type": "Entity",
+    "names": [
+     "PARS OIL CO.",
+     "PARS OIL",
+     "SHERKAT NAFT PARS SAHAMI AAM"
+    ],
+    "programs": [
+     "IRAN",
+     "IRAN-EO13876"
+    ],
+    "rows": [
+     [
+      "address",
+      "No. 346, Pars Oil Company Building, Modarres Highway, East Mirdamad Boulevard, Tehran, 1549944511, Iran"
+     ],
+     [
+      "address",
+      "Postal Box 14155-1473, Tehran, 159944511, Iran"
+     ],
+     [
+      "address",
+      "Iran"
+     ],
+     [
+      "remark",
+      "(Linked To: TADBIR ENERGY DEVELOPMENT GROUP CO.)"
+     ]
+    ],
+    "papers": [
+     [
+      "National ID No.",
+      "10100302746",
+      "Iran"
+     ],
+     [
+      "Registration Number",
+      "6388",
+      "Iran"
+     ],
+     [
+      "Website",
+      "http://www.parsoilco.com",
+      ""
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "16032",
+     "type": "Entity",
+     "names": [
+      "COMMERCIAL PARS OIL CO."
+     ],
+     "programs": [
+      "IRAN"
+     ],
+     "rows": [
+      [
+       "address",
+       "9th Floor, No. 346, Mirdamad Avenue, Tehran, Iran"
+      ]
+     ],
+     "papers": [
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-29858-29860",
+   {
+    "29860": "OPEN"
+   },
+   {
+    "number": "29858",
+    "type": "Entity",
+    "names": [
+     "EMMA TEL LLC",
+     "EMATEL COMMUNICATIONS",
+     "EMATEL LLC",
+     "IMATEL FOR COMMUNICATIONS",
+     "EMATEL",
+     "EMMATEL"
+    ],
+    "programs": [
+     "PAARSSR-EO13894"
+    ],
+    "rows": [
+     [
+      "address",
+      "Shaalan, Damascus, Syria"
+     ],
+     [
+      "address",
+      "Mazzeh Highway, Damascus, Syria"
+     ],
+     [
+      "address",
+      "Behind Revolution Street, al-Lahoudiyeh, Tartous, Syria"
+     ],
+     [
+      "address",
+      "New Zahira Highway, Al Zahira, Damascus, Syria"
+     ],
+     [
+      "address",
+      "Marjeh, Damascus, Syria"
+     ],
+     [
+      "address",
+      "Daraa Highway, Town Center, Damascus, Syria"
+     ],
+     [
+      "address",
+      "Eastern Qalamoun, Rural Damascus, Syria"
+     ],
+     [
+      "address",
+      "Flowers Street, Tartous, Syria"
+     ],
+     [
+      "address",
+      "The Main Circle, Civilization Street, Homs, Syria"
+     ],
+     [
+      "address",
+      "Quwatli Street, Homs, Syria"
+     ],
+     [
+      "address",
+      "Murabit, Hama, Syria"
+     ],
+     [
+      "address",
+      "Al Jamelaiah, Aleppo, Syria"
+     ],
+     [
+      "address",
+      "Baghdad Street, Latakia, Syria"
+     ],
+     [
+      "address",
+      "Latakia, Syria"
+     ],
+     [
+      "address",
+      "March 8th Street, Latakia, Syria"
+     ],
+     [
+      "address",
+      "University Highway, Al-Zahira, Latakia, Syria"
+     ],
+     [
+      "address",
+      "Amara Street, Jeblah, Syria"
+     ],
+     [
+      "address",
+      "Daraa, Syria"
+     ],
+     [
+      "address",
+      "Al-Qamashil, Northeastern Region, Syria"
+     ],
+     [
+      "address",
+      "Al-Hasakah, Syria"
+     ],
+     [
+      "address",
+      "Deir Ezzor, Syria"
+     ],
+     [
+      "remark",
+      "(Linked To: BIN ALI, Khodr Taher)"
+     ]
+    ],
+    "papers": [
+     [
+      "Organization Type",
+      "Wholesale of electronic and telecommunications equipment and parts",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "29860",
+     "type": "Entity",
+     "names": [
+      "EMMA TEL PLUS LLC",
+      "IMATEL PLUS LLC"
+     ],
+     "programs": [
+      "PAARSSR-EO13894"
+     ],
+     "rows": [
+      [
+       "address",
+       "Damascus, Syria"
+      ],
+      [
+       "remark",
+       "(Linked To: BIN ALI, Khodr Taher)"
+      ]
+     ],
+     "papers": [
+      [
+       "Organization Established Date",
+       "17 Jan 2019",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Wholesale of electronic and telecommunications equipment and parts",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-10391-12055",
+   {
+    "12055": "OPEN"
+   },
+   {
+    "number": "10391",
+    "type": "Entity",
+    "names": [
+     "ISLAMIC REVOLUTIONARY GUARD CORPS",
+     "IRGC",
+     "THE IRANIAN REVOLUTIONARY GUARDS",
+     "IRG",
+     "THE ARMY OF THE GUARDIANS OF THE ISLAMIC REVOLUTION",
+     "AGIR",
+     "SEPAH-E PASDARAN-E ENQELAB-E ESLAMI",
+     "PASDARN-E ENGHELAB-E ISLAMI",
+     "PASDARAN-E INQILAB",
+     "REVOLUTIONARY GUARDS",
+     "REVOLUTIONARY GUARD",
+     "SEPAH",
+     "PASDARAN",
+     "SEPAH PASDARAN",
+     "ISLAMIC REVOLUTIONARY CORPS",
+     "ISLAMIC REVOLUTIONARY GUARDS CORPS",
+     "ISLAMIC REVOLUTION GUARDS CORPS",
+     "IRAN'S REVOLUTIONARY GUARD CORPS",
+     "ISLAMIC REVOLUTIONARY GUARDS",
+     "IRAN'S REVOLUTIONARY GUARDS",
+     "ARMY OF THE GUARDIANS OF THE ISLAMIC REVOLUTION",
+     "SEPAH-E PASDARAN-E ENGHELAB-E ESLAMI",
+     "SEPAH-E PASDARAN ENGHELAB ISLAMI"
+    ],
+    "programs": [
+     "NPWMD",
+     "IRGC",
+     "IRAN-HR",
+     "HRIT-IR",
+     "IFSR",
+     "SDGT",
+     "FTO",
+     "ELECTION-EO13848"
+    ],
+    "rows": [
+     [
+      "address",
+      "Tehran, Iran"
+     ],
+     [
+      "address",
+      "Syria"
+     ]
+    ],
+    "papers": [
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ],
+     [
+      "Secondary sanctions risk",
+      "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "12055",
+     "type": "Entity",
+     "names": [
+      "ISLAMIC REVOLUTIONARY GUARD CORPS AIR FORCE",
+      "SEPAH PASDARAN AIR FORCE",
+      "IRGC AIR FORCE",
+      "ISLAMIC REVOLUTION GUARDS CORPS AIR FORCE",
+      "ISLAMIC REVOLUTIONARY GUARDS CORPS AIR FORCE",
+      "IRGCAF",
+      "AIR FORCE, IRGC (PASDARAN)",
+      "ISLAMIC REVOLUTIONARY GUARDS CORPS AEROSPACE FORCE",
+      "AEROSPACE FORCE OF THE ARMY OF THE GUARDIANS OF THE ISLAMIC REVOLUTION",
+      "AFAGIR",
+      "AEROSPACE DIVISION OF IRGC",
+      "IRGC AEROSPACE FORCE",
+      "IRGCASF"
+     ],
+     "programs": [
+      "NPWMD",
+      "IRGC",
+      "IFSR",
+      "SDGT",
+      "FTO",
+      "RUSSIA-EO14024"
+     ],
+     "rows": [
+      [
+       "address",
+       "Tehran, Iran"
+      ],
+      [
+       "address",
+       "Syria"
+      ]
+     ],
+     "papers": [
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "See Section 11 of Executive Order 14024.",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-49367-49365",
+   {
+    "49365": "OPEN"
+   },
+   {
+    "number": "49367",
+    "type": "Entity",
+    "names": [
+     "TASNEEM TRADING COMPANY LIMITED"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "address",
+      "Hong Kong, China"
+     ],
+     [
+      "remark",
+      "(Linked To: GUANGZHOU TASNEEM TRADING COMPANY LIMITED)"
+     ]
+    ],
+    "papers": [
+     [
+      "Company Number",
+      "1976604",
+      "Hong Kong"
+     ],
+     [
+      "Organization Established Date",
+      "07 Oct 2013",
+      ""
+     ],
+     [
+      "Secondary sanctions risk",
+      "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "49365",
+     "type": "Entity",
+     "names": [
+      "GUANGZHOU TASNEEM TRADING COMPANY LIMITED",
+      "GUANGZHOU TAZNING TRADING CO., LTD.",
+      "GUANGZHOU TAZI NING COMMERCIAL TRADE CO., LTD."
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "address",
+       "Huan Shi Xi Lu 37 Hao, 719 Fang, Li Wan Qu, Guangzhou, Guangdong, 510000, China"
+      ],
+      [
+       "address",
+       "1020 No. 37, Huanshi West Road, Liwan District, Guangzhou, Guangdong, 510000, China"
+      ],
+      [
+       "remark",
+       "(Linked To: ANSARALLAH)"
+      ]
+     ],
+     "papers": [
+      [
+       "Unified Social Credit Code (USCC)",
+       "91440101085957441G",
+       "China"
+      ],
+      [
+       "Registration Number",
+       "440101400149579",
+       "China"
+      ],
+      [
+       "Organization Established Date",
+       "26 Feb 2014",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-11317-29792",
+   {
+    "29792": "OPEN"
+   },
+   {
+    "number": "11317",
+    "type": "Entity",
+    "names": [
+     "NATIONAL IRANIAN OIL COMPANY",
+     "NIOC"
+    ],
+    "programs": [
+     "IRAN",
+     "IFCA",
+     "IFSR",
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "address",
+      "Hafez Crossing, Taleghani Avenue, P.O. Box 1863 and 2501, Tehran, Iran"
+     ],
+     [
+      "address",
+      "National Iranian Oil Company Building, Taleghani Avenue, Hafez Street, Tehran, Iran"
+     ],
+     [
+      "remark",
+      "all offices worldwide; (Linked To: ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE; Linked To: MINISTRY OF PETROLEUM)"
+     ]
+    ],
+    "papers": [
+     [
+      "Website",
+      "www.nioc.ir",
+      ""
+     ],
+     [
+      "IFCA Determination",
+      "Involved in Energy Sector",
+      ""
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions",
+      ""
+     ],
+     [
+      "Secondary sanctions risk",
+      "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "29792",
+     "type": "Entity",
+     "names": [
+      "NATIONAL IRANIAN OIL REFINING AND DISTRIBUTION COMPANY",
+      "NIORDC"
+     ],
+     "programs": [
+      "SDGT",
+      "IFSR"
+     ],
+     "rows": [
+      [
+       "address",
+       "4 Varsho Street, Tehran, Iran"
+      ],
+      [
+       "address",
+       "P.O. Box 15815/3499, No. 4 Varsho Street, 1598666611, Iran"
+      ],
+      [
+       "remark",
+       "(Linked To: MINISTRY OF PETROLEUM)"
+      ]
+     ],
+     "papers": [
+      [
+       "National ID No.",
+       "89152",
+       "Iran"
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-23887-23888",
+   {
+    "23888": "OPEN"
+   },
+   {
+    "number": "23887",
+    "type": "Entity",
+    "names": [
+     "GRUPO CONTROL 2004, C.A."
+    ],
+    "programs": [
+     "SDNTK"
+    ],
+    "rows": [
+     [
+      "address",
+      "Av. Fco. Solano, con Calle Acueducto, Edif. Torre Banvenez, piso 9, Ofic. C y D, Sabana Grande, Caracas, Venezuela"
+     ]
+    ],
+    "papers": [
+     [
+      "RIF #",
+      "J-31153379-6",
+      "Venezuela"
+     ]
+    ]
+   },
+   [
+    {
+     "number": "23888",
+     "type": "Entity",
+     "names": [
+      "GRUPO CONTROL SYSTEM 2004, C.A."
+     ],
+     "programs": [
+      "SDNTK"
+     ],
+     "rows": [
+      [
+       "address",
+       "Av. Francisco de Miranda, Centro Lido, Torre A, piso 10, Of. 10-02, Urb. El Rosal, Caracas, Venezuela"
+      ]
+     ],
+     "papers": [
+      [
+       "RIF #",
+       "J-29469218-4",
+       "Venezuela"
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-16834-16833",
+   {
+    "16833": "OPEN"
+   },
+   {
+    "number": "16834",
+    "type": "Entity",
+    "names": [
+     "STROYTRANSGAZ LLC",
+     "OOO STROYTRANSGAZ"
+    ],
+    "programs": [
+     "UKRAINE-EO13661"
+    ],
+    "rows": [
+     [
+      "address",
+      "House 65, Novocheremushkinskaya, Moscow, 117418, Russia"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "16833",
+     "type": "Entity",
+     "names": [
+      "STROYTRANSGAZ-M LLC"
+     ],
+     "programs": [
+      "UKRAINE-EO13661"
+     ],
+     "rows": [
+      [
+       "address",
+       "26th Meeting of the Communist Party Street, House 2V, Novy Urengoy, Tyumenskaya Oblast, Yamalo-Nenetsky Autonomous Region, 629305, Russia"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-50482-50522",
+   {
+    "50522": "OPEN"
+   },
+   {
+    "number": "50482",
+    "type": "Entity",
+    "names": [
+     "HEAVY OIL DISTRIBUTION COMPANY HODICO S.A.L.",
+     "HEAVY OIL DISTRIBUTION COMPANY SAL",
+     "HEAVY OIL DISTRIBUTION CO SAL",
+     "HODICO",
+     "HEAVY OIL DISTRIBUTION CO. HODICO SARL",
+     "HEAVY OIL DISTRIBUTION COMPANY-HODECO",
+     "HODICO SAL"
+    ],
+    "programs": [
+     "SDGT"
+    ],
+    "rows": [
+     [
+      "address",
+      "Baabda, Lebanon"
+     ],
+     [
+      "address",
+      "Queen's Plaza Center, Block C, Jdeideh Boulevard Street, Sin El-Fil, Baouchriyeh, Lebanon"
+     ],
+     [
+      "address",
+      "PO Box 90326, Metn, Lebanon"
+     ],
+     [
+      "address",
+      "Grey Center, 2nd Floor, P.O. Box: 90326, Jdeidet, El Metn, Lebanon"
+     ],
+     [
+      "remark",
+      "(Linked To: HIZBALLAH)"
+     ]
+    ],
+    "papers": [
+     [
+      "Commercial Registry Number",
+      "68648",
+      "Lebanon"
+     ],
+     [
+      "Additional Sanctions Information",
+      "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+      ""
+     ],
+     [
+      "Organization Established Date",
+      "01 Apr 2001",
+      ""
+     ],
+     [
+      "Secondary sanctions risk",
+      "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+      ""
+     ],
+     [
+      "Website",
+      "www.hodico.com/",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "50522",
+     "type": "Entity",
+     "names": [
+      "HEAVY OIL DISTRIBUTION COMPANY HODICO SAL OFFSHORE",
+      "HEAVY OIL DISTRIBUTION CO. HODICO SAL OFF-SHORE",
+      "HODICO OFF SHORE",
+      "HEAVY OIL DISTRIBUTION COMPANY HODECO S.A.L. OFF SHORE"
+     ],
+     "programs": [
+      "SDGT"
+     ],
+     "rows": [
+      [
+       "address",
+       "Beirut, Lebanon"
+      ],
+      [
+       "remark",
+       "(Linked To: OBEID, Boutros Georges; Linked To: ZGHEIB, Ali Nayef)"
+      ]
+     ],
+     "papers": [
+      [
+       "Commercial Registry Number",
+       "1801752",
+       "Lebanon"
+      ],
+      [
+       "Secondary sanctions risk",
+       "section 1(b) of Executive Order 13224, as amended by Executive Order 13886",
+       ""
+      ],
+      [
+       "Additional Sanctions Information",
+       "Subject to Secondary Sanctions Pursuant to the Hizballah Financial Sanctions Regulations",
+       ""
+      ],
+      [
+       "Organization Established Date",
+       "01 Feb 2007",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Wholesale of solid, liquid and gaseous fuels and related products",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "companies-20572-23004",
+   {
+    "23004": "OPEN"
+   },
+   {
+    "number": "20572",
+    "type": "Entity",
+    "names": [
+     "KORYO BANK"
+    ],
+    "programs": [
+     "DPRK3"
+    ],
+    "rows": [
+     [
+      "address",
+      "Koryo Bank Building, Pulgun Street, Pyongyang, Korea, North"
+     ],
+     [
+      "remark",
+      "all offices worldwide"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ],
+     [
+      "SWIFT/BIC",
+      "KORBKPPY",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "23004",
+     "type": "Entity",
+     "names": [
+      "KORYO COMMERCIAL BANK LTD."
+     ],
+     "programs": [
+      "DPRK4"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ],
+      [
+       "address",
+       "Beijing, China"
+      ],
+      [
+       "address",
+       "Shenyang, China"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "SWIFT/BIC",
+       "KCBKKPP1",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "academy-and-its-bureau-1",
+   {
+    "12215": "OPEN"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "academy-and-its-bureau-2",
+   {
+    "12215": "OPEN"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "academy-and-its-bureau-3",
+   {
+    "12215": "OPEN"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "bureau-and-its-duplicate-1",
+   {
+    "11599": "SAME"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11599",
+     "type": "Entity",
+     "names": [
+      "KOREA TANGUN TRADING CORPORATION",
+      "RYUNGSENG TRADING CORPORATION",
+      "RYUNG SENG TRADING CORPORATION",
+      "RYUNGSONG TRADING CORPORATION",
+      "KOREA KURYONGGANG TRADING CORPORATION",
+      "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+      "KOREA KUWOLSAN TRADING CORPORATION",
+      "KOREA RYENHAP 2 TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD",
+      "DPRK2"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Target Type",
+       "Government Entity",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "bureau-and-its-duplicate-2",
+   {
+    "11599": "SAME"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11599",
+     "type": "Entity",
+     "names": [
+      "KOREA TANGUN TRADING CORPORATION",
+      "RYUNGSENG TRADING CORPORATION",
+      "RYUNG SENG TRADING CORPORATION",
+      "RYUNGSONG TRADING CORPORATION",
+      "KOREA KURYONGGANG TRADING CORPORATION",
+      "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+      "KOREA KUWOLSAN TRADING CORPORATION",
+      "KOREA RYENHAP 2 TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD",
+      "DPRK2"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Target Type",
+       "Government Entity",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "all-five-1",
+   {
+    "11599": "SAME"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11599",
+     "type": "Entity",
+     "names": [
+      "KOREA TANGUN TRADING CORPORATION",
+      "RYUNGSENG TRADING CORPORATION",
+      "RYUNG SENG TRADING CORPORATION",
+      "RYUNGSONG TRADING CORPORATION",
+      "KOREA KURYONGGANG TRADING CORPORATION",
+      "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+      "KOREA KUWOLSAN TRADING CORPORATION",
+      "KOREA RYENHAP 2 TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD",
+      "DPRK2"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Target Type",
+       "Government Entity",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "9525",
+     "type": "Entity",
+     "names": [
+      "KOREA RYONGWANG TRADING CORPORATION",
+      "KOREA RYENGWANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Rakwon-dong, Pothonggang District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "11532",
+     "type": "Entity",
+     "names": [
+      "NAMCHONGANG TRADING CORPORATION",
+      "NCG",
+      "NAMCHONGANG TRADING",
+      "NAM CHON GANG CORPORATION",
+      "NOMCHONGANG TRADING CO.",
+      "KOREA NAMHUNG TRADING CORPORATION",
+      "NAMHUNG",
+      "KOREA TAERYONGGANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ],
+      [
+       "address",
+       "Chilgol, Mangyongdae District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "30082",
+     "type": "Entity",
+     "names": [
+      "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "CHOLSAN TRADING COMPANY",
+      "CHOLSON LLC",
+      "CHKHOLSAN"
+     ],
+     "programs": [
+      "DPRK3"
+     ],
+     "rows": [
+      [
+       "address",
+       "Russia"
+      ],
+      [
+       "address",
+       "Tongdaewon District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Construction of other civil engineering projects",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "all-five-2",
+   {
+    "11599": "SAME"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11599",
+     "type": "Entity",
+     "names": [
+      "KOREA TANGUN TRADING CORPORATION",
+      "RYUNGSENG TRADING CORPORATION",
+      "RYUNG SENG TRADING CORPORATION",
+      "RYUNGSONG TRADING CORPORATION",
+      "KOREA KURYONGGANG TRADING CORPORATION",
+      "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+      "KOREA KUWOLSAN TRADING CORPORATION",
+      "KOREA RYENHAP 2 TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD",
+      "DPRK2"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Target Type",
+       "Government Entity",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "9525",
+     "type": "Entity",
+     "names": [
+      "KOREA RYONGWANG TRADING CORPORATION",
+      "KOREA RYENGWANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Rakwon-dong, Pothonggang District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "11532",
+     "type": "Entity",
+     "names": [
+      "NAMCHONGANG TRADING CORPORATION",
+      "NCG",
+      "NAMCHONGANG TRADING",
+      "NAM CHON GANG CORPORATION",
+      "NOMCHONGANG TRADING CO.",
+      "KOREA NAMHUNG TRADING CORPORATION",
+      "NAMHUNG",
+      "KOREA TAERYONGGANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ],
+      [
+       "address",
+       "Chilgol, Mangyongdae District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "30082",
+     "type": "Entity",
+     "names": [
+      "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "CHOLSAN TRADING COMPANY",
+      "CHOLSON LLC",
+      "CHKHOLSAN"
+     ],
+     "programs": [
+      "DPRK3"
+     ],
+     "rows": [
+      [
+       "address",
+       "Russia"
+      ],
+      [
+       "address",
+       "Tongdaewon District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Construction of other civil engineering projects",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ],
+  [
+   "all-five-3",
+   {
+    "11599": "SAME"
+   },
+   {
+    "number": "52293",
+    "type": "Entity",
+    "names": [
+     "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+     "KOREA KURYONGGANG TRADING CORPORATION",
+     "RYUNGSONG TRADING CORPORATION",
+     "RYUNGSENG TRADING CORPORATION",
+     "RYUNG SENG TRADING CORPORATION",
+     "KOREA TANGUN TRADING CORPORATION",
+     "KOREA KUWOLSAN TRADING CORPORATION",
+     "KOREA RYENHAP 2 TRADING CORPORATION"
+    ],
+    "programs": [
+     "NPWMD"
+    ],
+    "rows": [
+     [
+      "address",
+      "Pyongyang, Korea, North"
+     ]
+    ],
+    "papers": [
+     [
+      "Secondary sanctions risk",
+      "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+      ""
+     ],
+     [
+      "Target Type",
+      "Government Entity",
+      ""
+     ],
+     [
+      "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+      "North Korea Sanctions Regulations section 510.214",
+      ""
+     ]
+    ]
+   },
+   [
+    {
+     "number": "11599",
+     "type": "Entity",
+     "names": [
+      "KOREA TANGUN TRADING CORPORATION",
+      "RYUNGSENG TRADING CORPORATION",
+      "RYUNG SENG TRADING CORPORATION",
+      "RYUNGSONG TRADING CORPORATION",
+      "KOREA KURYONGGANG TRADING CORPORATION",
+      "SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU",
+      "KOREA KUWOLSAN TRADING CORPORATION",
+      "KOREA RYENHAP 2 TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD",
+      "DPRK2"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Target Type",
+       "Government Entity",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "9525",
+     "type": "Entity",
+     "names": [
+      "KOREA RYONGWANG TRADING CORPORATION",
+      "KOREA RYENGWANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Rakwon-dong, Pothonggang District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "11532",
+     "type": "Entity",
+     "names": [
+      "NAMCHONGANG TRADING CORPORATION",
+      "NCG",
+      "NAMCHONGANG TRADING",
+      "NAM CHON GANG CORPORATION",
+      "NOMCHONGANG TRADING CO.",
+      "KOREA NAMHUNG TRADING CORPORATION",
+      "NAMHUNG",
+      "KOREA TAERYONGGANG TRADING CORPORATION"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ],
+      [
+       "address",
+       "Chilgol, Mangyongdae District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "30082",
+     "type": "Entity",
+     "names": [
+      "KOREA CHOLSAN GENERAL TRADING CORPORATION",
+      "CHOLSAN TRADING COMPANY",
+      "CHOLSON LLC",
+      "CHKHOLSAN"
+     ],
+     "programs": [
+      "DPRK3"
+     ],
+     "rows": [
+      [
+       "address",
+       "Russia"
+      ],
+      [
+       "address",
+       "Tongdaewon District, Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ],
+      [
+       "Organization Type",
+       "Construction of other civil engineering projects",
+       ""
+      ],
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ]
+     ]
+    },
+    {
+     "number": "12215",
+     "type": "Entity",
+     "names": [
+      "SECOND ACADEMY OF NATURAL SCIENCES",
+      "2ND ACADEMY OF NATURAL SCIENCES",
+      "CHE 2 CHAYON KWAHAK-WON",
+      "ACADEMY OF NATURAL SCIENCES",
+      "CHAYON KWAHAK-WON",
+      "NATIONAL DEFENSE ACADEMY",
+      "KUKPANG KWAHAK-WON",
+      "SECOND ACADEMY OF NATURAL SCIENCES RESEARCH INSTITUTE",
+      "SANSRI"
+     ],
+     "programs": [
+      "NPWMD"
+     ],
+     "rows": [
+      [
+       "address",
+       "Pyongyang, Korea, North"
+      ]
+     ],
+     "papers": [
+      [
+       "Secondary sanctions risk",
+       "North Korea Sanctions Regulations, sections 510.201 and 510.210",
+       ""
+      ],
+      [
+       "Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions",
+       "North Korea Sanctions Regulations section 510.214",
+       ""
+      ]
+     ]
+    }
+   ]
+  ]
  ]
 }

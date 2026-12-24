@@ -1,5 +1,5 @@
 """Ask Studio's models about real and made-up pairs of records, each case once, with the question of the contract.
-usage: LIVE_KEY_DIR=<keys> python run.py <real, near, made_up, namesakes, first_names or first_names_2> <output.json> [words of the case names]"""
+usage: LIVE_KEY_DIR=<keys> python run.py <real, near, made_up, namesakes, companies, first_names or first_names_2> <output.json> [words of the case names]"""
 import json
 import os
 import sys
@@ -30,7 +30,7 @@ def lane(i):                                   # one probe contract for each sen
                 tx, r = studio.send(roles[i], where, "ask", [json.dumps(one), json.dumps(others)])
             except Exception as e:
                 tx, r = None, {"status": "SEND_ERROR", "result": str(e)[:200], "votes": {}}
-                if "eth_getTransactionCount" in str(e) and len(failed) < 3:                     # Studio did not answer before anything was sent: the only case that is sent again
+                if len(failed) < 3:                                                              # Studio did not give the answer of the models: the only case that is sent again
                     failed.append(str(e)[:120])
                     time.sleep(10)
                     continue
@@ -39,7 +39,7 @@ def lane(i):                                   # one probe contract for each sen
         want = {o["number"]: want.get(o["number"], "OPEN") for o in others}                  # '?': nobody can tell, the answer is only recorded
         bad = {k: [got.get(k), v] for k, v in want.items() if got.get(k) != v and v != "?"}
         with lock:
-            out.append({"case": name, "tx": tx, "want": want, **r, "answers": got, "bad": bad, **({"not_sent_at_first": failed} if failed else {})})
+            out.append({"case": name, "tx": tx, "want": want, **r, "answers": got, "bad": bad, **({"studio_failed_before": failed} if failed else {})})
             Path(sys.argv[2]).write_text(json.dumps(out, indent=1, default=str))
             print("BAD" if bad else "ok ", name, r["status"], sorted((r.get("votes") or {}).values()), bad or got, round(time.time() - t0), "s", flush=True)
 
