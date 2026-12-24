@@ -12,7 +12,7 @@ This is research on a test network. It is not legal advice and not a full sancti
 
 1. `check("31212")`. The whole list has this entry, so a fact is stored: `LISTED_CYBER`, SOUTHFRONT, with the fields of the entry. Note its `fact_id`.
 2. `open_hold(<fact_id>, "SOUTHFRONT", "invoice 1", "<address of another account>")`. The payment is now on hold: `payment("<your address>", "invoice 1")` answers `HOLD`.
-3. `read_removal("36397", "929")`. Change file 929 of 27 July 2026 removed this entry, so the fact says `REMOVED`. Its nearest neighbour is 24143 with `SAME_NAME_AND_DATE` in `blocks`: no payment can be released on this removal.
+3. `read_removal("36397", "929")`. Change file 929 of 27 July 2026 removed this entry, so the fact says `REMOVED`. Its nearest neighbour is 24143 with `SAME_NAME_AND_DATE` and `SAME_BIRTH_DATE` in `blocks`: no payment can be released on this removal.
 4. `read_removal("6863", "929")`. The same change file removed "HIGUERA GUERRERO, Ismael". The fact has five neighbours, and none has a block. Then `ask_model("6863", "")` asks about all five.
 5. `open_hold(<fact_id of step 4>, "HIGUERA GUERRERO, Ismael", "invoice 2", "<address of another account>")` and `hold_file(<hold_id>)`: it shows the five neighbours, and what is still missing. That is a second reading, 24 hours after the first one. After it the person can release the payment.
 
@@ -57,12 +57,13 @@ The fact stores the removed record in the same form, with its names in all alpha
 - every one with the **same name** (of two words or more) **and the same date** of birth or of founding, printed the same;
 - every one that the model once called `SAME` for this entry number, as long as it is on the list.
 
-Two of these forbid a release (`blocks`):
+Three things forbid a release (`blocks`):
 
 | Block | Meaning |
 |---|---|
 | `SAME_NUMBER` | The neighbour has a digital currency address of the removed entry. Or it has the number of one of its identity documents in any identification field, both are persons or both are companies, and the two fields do not print two different countries. When a number is printed more than once, one such pair of fields is enough. |
 | `SAME_NAME_AND_DATE` | Both are persons or both are companies. They have the same name, of two words or more, and a date of birth or of founding that is printed the same. |
+| `SAME_BIRTH_DATE` | Both are persons, and one date of birth with a day, a month and a year is printed the same for both. The names need not be the same: a neighbour with the same birthday is left to no model and no person. A year alone, a span of dates or a date with "circa" does not count here. |
 
 **What is a name?** Everywhere in this contract a name is the set of its words. The order of the words does not count, and a word that stands in it twice counts once: "MOHAMED, Mire Mohamed" and "MIRE, Mohamed" are the same name. Capitals and accents do not count, `Ł`, `Ø` and `Đ` are L, O and D, and an i without a dot is an i. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. `get_rules()` has the exact signs under `name`.
 
@@ -115,7 +116,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 
 - One country, and only its SDN List. Ships and aircraft are not compared.
 - **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 600 pairs of very alike spellings of one party, taken from the list itself, 6 were not among the five (`tools/spellings.py`). The list prints names in Latin letters only, so a name in another alphabet finds nothing, except by digits or Latin letters in it. A name that is one word in one record and two words in the other gets a lower score, and can be missed: for ALQAIDA the listed AL QAIDA was only the fifth nearest name, with a score of 32.
-- A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
+- A block or a `SAME` can be wrong, for example for twins or two other people with one birthday among the nearest names, for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that. On the list of 18 December 2026, 20 of 7,603 people have somebody with the same birthday among the five names nearest to theirs. In 625 real removals it happened only for parties that were still listed under another number.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.
 - Some removals cannot be stored, and then the payment stays on hold: when there are more than 40 neighbours (`TOO_MANY`), and when fewer than five persons and companies have a score above 0 (`TOO_FEW`), as with names in another alphabet only. None of 625 real removals of persons and companies was such a case. When the list no longer has the number, a change file is refused that is older than the newest one of a `REMOVED` fact for this number (or of the same day with a lower number), or older than the list of its last `LISTED` fact. A whole list is refused that is older than the list of any fact stored here (`NOT_THE_NEWEST_LIST`), or dated later than tomorrow (`FUTURE_LIST`).
@@ -129,4 +130,4 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 
 ## Tests
 
-`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about the near names of all 625 real removals of persons and companies from July 2025 to December 2026, and about 152 harder cases: namesakes, brothers, twins, other spellings and languages. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.
+`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about the near names of all 625 real removals of persons and companies from July 2025 to December 2026, and 233 harder cases: namesakes, brothers, twins, other spellings and languages, and companies with nearly the same name. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.

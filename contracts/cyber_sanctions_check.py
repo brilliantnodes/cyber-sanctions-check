@@ -301,6 +301,11 @@ def dates(record: dict) -> set:
     return ({t for k, t in record["rows"] if k == "born"} | {p[1] for p in record["papers"] if p[0] == FOUNDED}) - {""}
 
 
+def birthdays(record: dict) -> set:
+    """Dates of birth of a person that have a day, a month and a year. A span or a 'circa' is none."""
+    return {t for k, t in record["rows"] if k == "born" and re.fullmatch(r"[0-9]{2} [A-Z][a-z]{2} [0-9]{4}", t)}
+
+
 def shared_numbers(wanted: list, record: dict, kind: str) -> tuple:
     """(numbers of the removed entry that this entry has too, as text; does one of them forbid a release? A wallet address does. A paper does when both are
     persons or both are companies (kind: the type of the removed entry), and the Treasury does not print two different countries)"""
@@ -330,7 +335,10 @@ def neighbours(removed: dict, wanted: list, entries: dict, watched: list) -> lis
     for number in sorted(chosen, key=lambda n: (-scores.get(n, 0), int(n))):
         record = list_record(parties[number][2])
         shared, same = shared_numbers(wanted, record, removed["type"])
-        blocks = (["SAME_NUMBER"] if same else []) + (["SAME_NAME_AND_DATE"] if number in same_name and record["type"] == removed["type"] and dates(removed) & dates(record) else [])
+        alike = record["type"] == removed["type"]                       # both are persons, or both are companies
+        blocks = ["SAME_NUMBER"] if same else []
+        blocks += ["SAME_NAME_AND_DATE"] if alike and number in same_name and dates(removed) & dates(record) else []
+        blocks += ["SAME_BIRTH_DATE"] if alike and birthdays(removed) & birthdays(record) else []
         out.append({"number": number, "score": scores.get(number, 0), "shared": shared, "blocks": blocks, "record": record})
     return out
 
@@ -550,12 +558,14 @@ RULES = {
     "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it in any identification field, both are persons or both are "
                    "companies, and the two fields do not print two different countries. When a number is printed more than once, one such pair of fields is enough. This forbids a release.",
     "SAME_NAME_AND_DATE": "Both are persons or both are companies, and they have a name in common, of two words or more, and a date of birth or of founding that is printed the same. This forbids a release.",
+    "SAME_BIRTH_DATE": "Both are persons, and one date of birth with a day, a month and a year is printed the same for both. A span of dates, a year alone or a date with 'circa' is no such date. The names need not be the same: a neighbour is on this list because its "
+                       "name is near or for another reason under neighbours, and with one birthday this is not left to a model. It can also be two people, such as twins. This forbids a release.",
     "model": "Every validator asks its own model about the removed record and each neighbour for which ask_model is called. A neighbour with a block is not asked about, and neither is a person beside a removed company or a company beside a removed "
-             "person (OTHER_KIND): code counts these as two parties. The model gets both records without their entry numbers, their programs, and the identification rows whose type has the word SANCTIONS, PROHIBITED, INFORMATION or DIRECTIVE. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. SAME counts only when the reply also says what fits besides the name. A reply without any text is not counted, and with the third one nothing is stored. OPEN means only that the model "
+             "person (OTHER_KIND): code counts these as two parties. The model gets both records without their entry numbers, their programs, and the identification rows whose type has the word SANCTIONS, PROHIBITED, INFORMATION or DIRECTIVE. It is asked until two replies say SAME, or two do not. SAME counts only when the reply also says what fits besides the name. A reply without any text is not counted, and with the third one nothing is stored. OPEN means only that the model "
              "did not say SAME twice. "
              "SAME forbids a release as long as that neighbour is on the list. An answer is final for exactly these two records.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of these; the last reading was made after the "
-               "hold was opened and at most 24 hours ago; no neighbour in it is SAME_NUMBER or SAME_NAME_AND_DATE; the model has answered about every one of the same kind (person or company), and never SAME; and the person types the entry numbers of all of them.",
+               "hold was opened and at most 24 hours ago; no neighbour in it is SAME_NUMBER, SAME_NAME_AND_DATE or SAME_BIRTH_DATE; the model has answered about every one of the same kind (person or company), and never SAME; and the person types the entry numbers of all of them.",
     "payment": "RELEASED only while the release is valid: less than 24 hours after it, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have, or until the person "
                "keeps the payment on hold.",
     "limits": "One country's list, and only the SDN List. A party that comes back under a name that is not alike, with other numbers, is not found. The five nearest names are not a finding. The model can be wrong, and the "

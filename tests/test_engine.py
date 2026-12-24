@@ -172,12 +172,15 @@ def test_blocks(E):
     wallet, site = ("Digital Currency Address - XBT", "1BoatSLRHtKNngkdXEeobR76b53LETtpyT", ""), ("Website", "www.lantern.example", "")
     assert row(other(wallet, kind="Individual"), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"]                                                 # but a payment to this wallet goes to a listed party
     assert row(other(wallet), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"] and row(other(site), gone.but(rows=(site,))) == (["Website www.lantern.example"], [])
-    man = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",))
-    for last, first, born, blocked in (("LINDQVIST", "Per Olof", ("12 Mar 1961",), True), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), True), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), False), ("LINDQVIST", "Per Olof", (), False),
-                                       ("LINDQUIST", "Per Olof", ("12 Mar 1961",), False)):
-        assert row(Party("80001", last, first, "Individual", born=born), man)[1] == (["SAME_NAME_AND_DATE"] if blocked else []), (last, born)
+    man, name_too, date_only = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)), ["SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"], ["SAME_BIRTH_DATE"]
+    for last, first, born, blocks in (("LINDQVIST", "Per Olof", ("12 Mar 1961",), name_too), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), name_too), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), []), ("LINDQVIST", "Per Olof", (), []),
+                                      ("LINDQUIST", "Per Olof", ("12 Mar 1961",), date_only), ("LINDQVIST", "Nils Olof", ("1960", "12 Mar 1961"), date_only), ("LINDQVIST", "Nils Olof", ("1961", "12 Mar 1960"), [])):
+        assert row(Party("80001", last, first, "Individual", born=born), man)[1] == blocks, (last, first, born)
+    for born, same in (("1961", []), ("Mar 1961", []), ("circa 12 Mar 1961", []), ("circa 1961", []), ("12 Mar 1961 to 14 Mar 1961", []), ("1961 to 1962", []), ("01 Jan 1961", date_only)):        # only one day counts as a birthday
+        assert row(Party("80001", "LINDQVIST", "Nils Olof", "Individual", born=(born,)), Party("70001", "LINDQVIST", "Per Olof", "Individual", born=(born,)))[1] == same, born
+        assert row(Party("80001", "LINDQVIST", "Per Olof", "Individual", born=(born,)), Party("70001", "LINDQVIST", "Per Olof", "Individual", born=(born,)))[1] == ["SAME_NAME_AND_DATE"] + same, born
     for name, blocked in (("LINDQVIST", False), ("LINDQVIST PER", True)):                         # a name of one word proves too little
-        assert row(Party("80001", name, "", "Individual", born=("12 Mar 1961",)), Party("70001", name, "", "Individual", aka=("HASSAN ALI MOHAMMED",), born=("12 Mar 1961",)))[1] == (["SAME_NAME_AND_DATE"] if blocked else [])
+        assert row(Party("80001", name, "", "Individual", born=("12 Mar 1961",)), Party("70001", name, "", "Individual", aka=("HASSAN ALI MOHAMMED",), born=("12 Mar 1961",)))[1] == (name_too if blocked else date_only)
     assert row(Party("80001", "LINDQVIST PER", born=("12 Mar 1961",)), Party("70001", "LINDQVIST", "Per", "Individual", born=("12 Mar 1961",)))[1] == []
     founded = (("Organization Established Date", "01 Feb 1999", ""),)
     assert row(base.but(papers=(), rows=founded), gone.but(papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]

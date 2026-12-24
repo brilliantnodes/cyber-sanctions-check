@@ -66,8 +66,8 @@ def test_real_duplicates_can_not_be_released(desk):
         r = desk.removal(whole, change("929"), number, "929")
         assert r["neighbours"][0]["number"] == kept and r["neighbours"][0]["blocks"] and not any(n["blocks"] for n in r["neighbours"][1:])
         seen[number] = r["neighbours"][0]["blocks"]
-    assert seen["36397"] == ["SAME_NAME_AND_DATE"] and seen["49463"] == ["SAME_NUMBER"] and seen["36065"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE"]
-    assert desk.removal(whole, change("872"), "54707", "872")["neighbours"][0]["blocks"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE"]              # removed on 20 May 2026 and listed again
+    assert seen["36397"] == ["SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"] and seen["49463"] == ["SAME_NUMBER"] and seen["36065"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE"]
+    assert desk.removal(whole, change("872"), "54707", "872")["neighbours"][0]["blocks"] == ["SAME_NUMBER", "SAME_NAME_AND_DATE", "SAME_BIRTH_DATE"]              # removed on 20 May 2026 and listed again
     r = desk.removal(whole, change("929"), "52293", "929")["neighbours"]                                                                       # eight names, no paper and no date: left to the model
     assert (r[0]["number"], r[0]["score"] > 80, r[0]["blocks"]) == ("11599", True, [])
     r = desk.removal(whole, change("789"), "48640", "789")["neighbours"]                                                                       # another company of another country with the same tax number
@@ -250,6 +250,21 @@ def test_a_person_beside_a_company(desk):
     assert desk.payment() == ("RELEASED", "RELEASED")
     desk.removal(the_list(person.but(kind="Entity")), FILE)                                                                       # the Treasury corrects the kind: another record
     assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002"]
+
+
+def test_two_people_with_one_birthday(desk):
+    """Nobody is asked about another person who was born on the same day: the models did not agree about KUZNETSOV, Andrey and KUZNETSOV, Eduard (attack v16), and took one man in two spellings for two men."""
+    gone = Party("70001", "KASTSIANOK", "Siarhei Uladzimiravich", "Individual", born=("1984", "10 Dec 1984"))
+    here = lambda *born: the_list(Party("70002", "KOSTENOK", "Sergey Vladimirovich", "Individual", born=born))
+    desk.removal(here("10 Dec 1984"), change_file(gone), at=D24)
+    hold = desk.open(1, name="Siarhei Uladzimiravich KASTSIANOK")
+    fact = desk.removal(here("10 Dec 1984"), change_file(gone), at="2026-12-25T10:00:00Z")
+    assert (fact["neighbours"][0]["number"], fact["neighbours"][0]["blocks"]) == ("70002", ["SAME_BIRTH_DATE"])
+    refused(lambda: desk.ask(neighbours="70002"), "type entry numbers of neighbours of the same kind")
+    assert "70002" not in desk.ask()["answers"] and desk.missing(hold) == ["SAME_BIRTH_DATE:70002"]
+    refused(lambda: desk.release(hold), "SAME_BIRTH_DATE:70002")
+    fact = desk.removal(here("1984"), change_file(gone), at="2026-12-25T11:00:00Z")                                               # the Treasury prints the year alone now: the model is asked
+    assert fact["neighbours"][0]["blocks"] == [] and desk.missing(hold) == ["MODEL_NOT_ASKED:70002"]
 
 
 def test_open_hold(desk):
