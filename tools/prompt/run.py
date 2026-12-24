@@ -1,5 +1,5 @@
 """Ask Studio's models about real and made-up pairs of records, each case once, with the question of the contract.
-usage: LIVE_KEY_DIR=<keys> python run.py <real, near, made_up, first_names or first_names_2> <output.json> [words of the case names]"""
+usage: LIVE_KEY_DIR=<keys> python run.py <real, near, made_up, namesakes, first_names or first_names_2> <output.json> [words of the case names]"""
 import json
 import os
 import sys
@@ -12,7 +12,7 @@ os.environ.setdefault("LIVE_KEY_DIR", str(Path.home() / "keys"))
 sys.path.insert(0, str(HERE.parent))
 import studio  # noqa: E402
 
-LANES = 3
+LANES = int(os.environ.get("LANES", 3))
 engine = (HERE.parents[1] / "contracts" / "cyber_sanctions_check.py").read_text()
 code = (HERE / "probe_contract.py").read_text().replace("#ENGINE#", engine[engine.index("# ==== engine: begin"):engine.index("RULES = {")])
 cases = [c for c in json.loads((HERE / "cases.json").read_text())[sys.argv[1]] if len(sys.argv) < 4 or any(w in c[0] for w in sys.argv[3:])]

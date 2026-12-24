@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = str(ROOT / "contracts" / "cyber_sanctions_check.py")
 FILES = ROOT / "tests" / "files"
 REAL = (FILES / "sdn-excerpt.xml").read_text(encoding="utf-8")
-SAME = "They are the same.\nANSWER: SAME"
-DIFFERENT = "Two parties.\nANSWER: DIFFERENT"
+SAME = "They are the same.\nFITS: the address\nANSWER: SAME"
+DIFFERENT = "Two parties.\nFITS: NOTHING\nANSWER: DIFFERENT"
 
 
 def change(publication):

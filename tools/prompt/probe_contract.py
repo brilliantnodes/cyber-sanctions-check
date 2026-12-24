@@ -19,7 +19,7 @@ def reading(one, others) -> tuple:
         k = len(raw)
         a = pair_answer(ask, one, o)
         got[o["number"]] = a
-        raw[k:] = [o["number"] + " " + a + " " + " / ".join(parse_answer(x) for x in raw[k:]) + " | " + raw[-1][-350:]]
+        raw[k:] = [o["number"] + " " + a + " " + " / ".join(parse_answer(x) for x in raw[k:]) + " | " + raw[-1][-420:]]
     return got, raw
 
 

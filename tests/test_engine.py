@@ -238,9 +238,10 @@ def test_every_neighbour_has_its_own_score(E):
 def test_the_question(E):
     one, _w = E.change_record(ORBITAL.removed())
     assert E.record_text(one) == ("kind: company, group or organisation\nname: ORBITAL QUARTZ TRADING\nother name: ORBITAL QUARTZ LTD\nother name: KVARTS ORBITA\naddress: Oslo, Norway\n"
-                                  "Tax ID No.: 7712-345678 (Norway)\nWebsite: www.orbital-quartz.example\nprogram: CYBER2")
-    for raw, want in (("x\nANSWER: SAME", "SAME"), ("**ANSWER: SAME.**", "SAME"), ("answer:  different ", "DIFFERENT"), ("ANSWER: UNCLEAR", "UNCLEAR"), ("SAME", "UNCLEAR"), ("ANSWER: SAME\nANSWER: DIFFERENT", "UNCLEAR"), ("ANSWER: SAME\nbut", "UNCLEAR"),
-                      ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("I say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("ANSWER: SAME or DIFFERENT", "UNCLEAR")):
+                                  "Tax ID No.: 7712-345678 (Norway)\nWebsite: www.orbital-quartz.example")
+    for raw, want in (("x\nFITS: born 1970\nANSWER: SAME", "SAME"), ("**FITS: x**\n\n**ANSWER: SAME.**", "SAME"), ("fits: Not much, one address\nanswer: same", "SAME"), ("x\nANSWER: SAME", "UNCLEAR"), ("FITS: NOTHING\nANSWER: SAME", "UNCLEAR"),
+                      ("FITS: nothing else.\nANSWER: SAME", "UNCLEAR"), ("FITS:\nANSWER: SAME", "UNCLEAR"), ("FITS: x\nFITS: None\nANSWER: SAME", "UNCLEAR"), ("FITS: N/A\nANSWER: SAME", "UNCLEAR"), ("FITS: No.\nANSWER: SAME", "UNCLEAR"), ("FITS: No. 129, Akbari Street\nANSWER: SAME", "SAME"), ("answer:  different ", "DIFFERENT"), ("ANSWER: UNCLEAR", "UNCLEAR"), ("SAME", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nANSWER: DIFFERENT", "UNCLEAR"), ("FITS: x\nANSWER: SAME\nbut", "UNCLEAR"),
+                      ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("FITS: x\nI say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("FITS: x\nANSWER: SAME or DIFFERENT", "UNCLEAR")):
         assert E.parse_answer(raw) == want, raw
     say = {"S": SAME, "D": DIFFERENT, "U": "ANSWER: UNCLEAR", "-": " "}
     for replies, want, used in (("D", "OPEN", 1), ("SS", "SAME", 2), ("SDS", "SAME", 3), ("SDD", "OPEN", 3), ("UU", "OPEN", 2), ("UD", "OPEN", 2), ("USS", "SAME", 3), ("USU", "OPEN", 3), ("-S-S", "SAME", 4), ("-D", "OPEN", 2), ("SU-S", "SAME", 4)):
