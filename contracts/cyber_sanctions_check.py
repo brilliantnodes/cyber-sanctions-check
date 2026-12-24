@@ -47,7 +47,7 @@ WHY_NOT = {
     "NOT_SDN": "this change file removes the entry from another list, not from the SDN List",
     "OLD_LIST": "the whole list that was loaded is older than this change file",
     "TOO_FEW": "fewer than five entries on the list have a name with anything in common with this one, so there is nothing to compare",
-    "TOO_MANY": "more than 40 entries share a number or a name with a date with this one"}
+    "TOO_MANY": "there would be more than 40 neighbours: the nearest names, and all entries that share a number, or a name and a date, with this one"}
 
 
 # ---- text
@@ -525,7 +525,7 @@ RULES = {
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name of two words or more and the same date, or was once called "
                   "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the names, as with names in "
                   "another alphabet only.",
-    "words": "The names of the removed entry are compared with names on the list (which ones: see nearest), word by word and in any order. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out "
+    "words": "The names of the removed entry are compared with names on the list (which ones: see nearest), word by word and in any order. Capitals and accents do not count, and a crossed letter is the plain one. Apostrophes, and a point between two single letters, are left out "
              "(S.A. is SA). Every other sign divides words. A word that stands in a name twice counts once.",
     "likeness": "The same word: 100. Two other words of three letters or more: compare their pairs of neighbouring letters, with the start and the end of a word as a letter of its own, each different pair once. "
                 "200 x common pairs / (pairs of the one + pairs of the other), rounded down. Do the same with their sounds: the word without a, e, i, o, u, h, w, y, with q and c as k, x and z as s, b, p and v as f, d as t, "
@@ -777,7 +777,7 @@ class CyberSanctionsCheck(gl.Contract):
     @gl.public.write
     def release(self, hold_id: int, neighbours: str, note: str) -> dict:
         """The person releases one payment, for 24 hours. neighbours: the entry numbers of all neighbours of the last reading, which the person has
-        compared with the payee, separated by commas. A release that has ended can be given again: every condition is checked again."""
+        compared with the payee, separated by commas. A release can be given again, before or after its end: every condition is checked again."""
         h, now = self._mine(hold_id), self._now()
         state = self._state(h["entry_number"])
         near = self._compared(state)

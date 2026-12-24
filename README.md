@@ -39,7 +39,7 @@ Reads the whole SDN List (`SDN.XML`, about 30 million characters). If it has the
 | `LISTED_CYBER` | On the SDN List, and at least one of its programs begins with `CYBER`. |
 | `LISTED` | On the SDN List, and none of its programs does. |
 
-If the number is not on the list, nothing is stored. That says nothing about any party.
+If the number is not on the list, nothing is stored. That says nothing about any party. Nothing is stored either when the number belongs to a ship or an aircraft.
 
 ### `read_removal(entry_number, publication)`
 
@@ -66,11 +66,11 @@ Two of these forbid a release (`blocks`):
 
 **How near is a name?** Code takes each name of the removed entry and compares it, word by word and in any order, with the names of every entry that has a word like its rarest word, or a word like another one of it that is not very common (fewer than one in 40 entries have it). The best of these comparisons is the score of the entry. So a name is not compared with entries that share only common words with it, unless one of these is its rarest word, or fewer than five other entries are found. Capitals and accents do not count. Apostrophes, and a point between two single letters, are left out: `S.A.` is `SA`, and `So'ng` is `Song`. Every other sign divides words. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to nearly 100. Two names that are the very same have 48 (one common word) to 97 (a long name). It is no probability: 60 can be a stranger and 40 the same party. A neighbour that is there for another reason, and that no name led to, has the score 0. With equal scores the lower entry number comes first. The exact measure is in `get_rules()` under `words`, `likeness`, `score` and `nearest`.
 
-**What is compared of a number:** all its letters and digits together, when there are five or more. `searched` in the fact lists the numbers that code looked for.
+**What is compared of a number:** all its letters and digits together, when there are five or more. A paper counts here also when the Treasury marks it as not valid. `searched` in the fact lists the numbers that code looked for.
 
 ### `ask_model(entry_number, neighbours)`
 
-Asks about the neighbours of the last reading: the ones whose entry numbers you type, separated by commas, or all with `""`. A neighbour with a block is not asked about. The model gets the two stored records and says whether they are the very same party.
+Asks about the neighbours of the last reading: the ones whose entry numbers you type, separated by commas, or with `""` all that have no answer yet. A neighbour with a block is not asked about. The model gets the two stored records and says whether they are the very same party.
 
 | Answer | Meaning |
 |---|---|
@@ -107,7 +107,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 | `RELEASED` | The named person released this payment, and the release is not over. `valid_until` says when it ends. |
 | `NO_HOLD` | No hold was opened. This says nothing about the party. |
 
-`why` gives the reason. A hold that was never released has `OPEN`. After a release the answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a later fact shows the entry as listed (`LISTED_AGAIN`), when the model says `SAME` later (`SAME_SINCE`), when a later reading has a neighbour, or a record, that the reading before it did not have (`NEW_NEIGHBOUR`), or when the person takes the release back (`KEPT`). A `HOLD` never becomes `RELEASED` without a new act of the named person.
+`why` gives the reason. A hold that was never released has `OPEN`, or `KEPT` when the person ended it. After a release the answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a later fact shows the entry as listed (`LISTED_AGAIN`), when the model says `SAME` later (`SAME_SINCE`), when a later reading has a neighbour, or a record, that the reading before it did not have (`NEW_NEIGHBOUR`), or when the person takes the release back (`KEPT`). A `HOLD` never becomes `RELEASED` without a new act of the named person.
 
 ## Limits
 
@@ -116,7 +116,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 - A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.
-- Some removals cannot be stored, and then the payment stays on hold: when there are more than 40 neighbours (`TOO_MANY`), and when fewer than five entries have anything in common with its names, as with names in another alphabet only (`TOO_FEW`). None of 625 real removals was such a case. A change file is refused when it is older than the last one read here for the same entry (or of the same day with a lower number), or older than a whole list that still had the entry here. So is a whole list that is older than one already read here (`OLD_LIST`), or dated later than tomorrow (`FUTURE_LIST`).
+- Some removals cannot be stored, and then the payment stays on hold: when there are more than 40 neighbours (`TOO_MANY`), and when fewer than five entries have anything in common with its names, as with names in another alphabet only (`TOO_FEW`). None of 625 real removals of persons and companies was such a case. A change file is refused when it is older than the last one read here for the same entry (or of the same day with a lower number), or older than a whole list that still had the entry here. So is a whole list that is older than one already read here (`OLD_LIST`), or dated later than tomorrow (`FUTURE_LIST`).
 - The contract cannot know who is behind the person's address. The payer must choose someone independent.
 - The Treasury's site refuses readings when it gets too many in a short time. If it changes the form of its files, or if they become too large for the validators, readings fail and the payments stay on hold.
 - The stored time is the transaction's time, not the moment a file was read.
