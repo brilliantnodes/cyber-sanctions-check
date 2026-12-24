@@ -8,7 +8,8 @@ from .common import *  # noqa
 
 START = datetime(2026, 12, 23, 10, tzinfo=timezone.utc)
 SMALL = REAL[:REAL.index("<sdnEntry>")] + "<sdnEntry>".join([""] + REAL[REAL.index("<sdnEntry>"):].split("<sdnEntry>")[1:121]).rstrip() + "\n</sdnList>\n"        # 120 entries, to be quick
-TWINS = [ORBITAL.but(number="70002", papers=(), rows=()), ORBITAL.but(number="70002", papers=(), rows=(), city="Bergen"), ORBITAL.but(number="70003", name="ORBITAL KVARTS TRADING", rows=())]     # an equal name, the same with a changed record, and a shared number
+TWINS = [ORBITAL.but(number="70002", papers=(), rows=()), ORBITAL.but(number="70002", papers=(), rows=(), city="Bergen"), ORBITAL.but(number="70003", name="ORBITAL KVARTS TRADING", rows=()),
+         ORBITAL.but(number="70004", kind="Individual", papers=(), rows=())]     # an equal name, the same with a changed record, a shared number, and a person with the equal name
 
 
 class Book:
@@ -49,7 +50,7 @@ class Book:
             a = self.answer(near)
             if near[0] == "70003":
                 out.add("SAME_NUMBER:70003")
-            if a != "OPEN" and not (a == "" and near[0] == "70003"):
+            if a != "OPEN" and not (a == "" and near[0] in ("70003", "70004")):
                 out.add(("MODEL_SAYS_SAME:" if a else "MODEL_NOT_ASKED:") + near[0])
         return out
 
@@ -85,7 +86,7 @@ def test_history(desk, seed):
         if move == "list":
             on_list = not on_list
         elif move == "twins":
-            twins = rnd.choice(([], [], [TWINS[0]], [TWINS[1]], [TWINS[2]], [TWINS[0], TWINS[2]]))
+            twins = rnd.choice(([], [], [TWINS[0]], [TWINS[1]], [TWINS[2]], [TWINS[0], TWINS[2]], [TWINS[3]], [TWINS[1], TWINS[3]]))
         elif move == "check":
             if on_list:
                 book.add("listed", t, fact=desk.check(whole)["fact_id"])
@@ -101,7 +102,7 @@ def test_history(desk, seed):
                 assert {n["number"] for n in r["neighbours"]} >= {p.number for p in twins}
         elif move == "ask":
             says = SAME if rnd.random() < 0.15 else DIFFERENT
-            todo = {n for n in (book.since_listed() or [(0, (0, 0, {"near": set()}))])[-1][1][2]["near"] if not book.answer(n) and n[0] != "70003"}
+            todo = {n for n in (book.since_listed() or [(0, (0, 0, {"near": set()}))])[-1][1][2]["near"] if not book.answer(n) and n[0] not in ("70003", "70004")}
             if todo:
                 got = desk.ask({"name: ORBITAL QUARTZ TRADING.*": says, "": DIFFERENT})["answers"]
                 assert set(got) == {n for n, _r in todo} and all(a == "OPEN" or n == "70002" for n, a in got.items())

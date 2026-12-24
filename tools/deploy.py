@@ -114,6 +114,8 @@ def main():
             step("payer2", addr2, "read_removal", [n, p], "REMOVED")
             still = ["MODEL_SAYS_SAME:" + same] if same else []
             h = look(addr2, "hold_file", [holds[n]], still, lambda x: x["missing"])
+            if n == "12487":                                                               # a person with a company among the neighbours, which the model is not asked about
+                look(addr2, "hold_file", [holds[n]], {"LOS GUEROS": "OTHER_KIND"}, lambda x: {k["name"]: k["model"] for k in x["neighbours"] if k["model"] != "OPEN"})
             numbers = ", ".join(x["number"] for x in h["neighbours"])
             if n == GONE[0][0]:
                 step("person2", addr2, "release", [holds[n], numbers.rsplit(", ", 1)[0], "one is missing"], "refused: compare the payee with every neighbour")

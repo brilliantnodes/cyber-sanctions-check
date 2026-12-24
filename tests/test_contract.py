@@ -231,6 +231,27 @@ def test_ask_model(desk):
     refused(lambda: desk.ask(), "no neighbour left")                                    # code has blocked it already, so nobody is asked about it
 
 
+def test_a_person_beside_a_company(desk):
+    """The model is never asked whether a person and a company are the same party: it once said SAME of a man and his firm (attack v16)."""
+    person = ORBITAL.but(number="70002", kind="Individual", rows=(), born=("01 Jan 1970",))
+    whole = the_list(person)
+    desk.removal(whole, FILE, at=D24)
+    hold = desk.open(1)
+    desk.removal(whole, FILE, at="2026-12-25T10:00:00Z")
+    near = {n["number"]: n for n in desk.c.hold_file(hold)["neighbours"]}
+    assert near["70002"]["model"] == "OTHER_KIND" and near["70002"]["blocks"] == [] and near["70002"]["shared"] == ["Tax ID No. 7712-345678 (Norway)"]
+    assert "MODEL_NOT_ASKED:70002" not in desk.missing(hold) and len(desk.missing(hold)) == len(near) - 1 >= 5 - 1
+    refused(lambda: desk.ask(neighbours="70002"), "type entry numbers of neighbours of the same kind")
+    assert "70002" not in desk.ask()["answers"]
+    assert desk.missing(hold) == []
+    refused(lambda: desk.ask(), "no neighbour left")
+    refused(lambda: desk.release(hold, ", ".join(sorted(set(near) - {"70002"}))), "compare the payee with every neighbour")     # the person still compares it
+    desk.release(hold)
+    assert desk.payment() == ("RELEASED", "RELEASED")
+    desk.removal(the_list(person.but(kind="Entity")), FILE)                                                                       # the Treasury corrects the kind: another record
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002"]
+
+
 def test_open_hold(desk):
     fact = desk.check(LISTED)["fact_id"]
     for name in ("ORBITAL QUARTZ", "", "...", "ORBITAL QUARTZ TRADING LTD", None, 5, "ORBITALQUARTZ TRADING", "x" * 400):
