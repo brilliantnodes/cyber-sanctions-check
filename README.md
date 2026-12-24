@@ -21,7 +21,7 @@ These examples were true on 24 December 2026. The Treasury can change its list a
 ## Who decides what
 
 - **Code** reads every number, date, name and field from the Treasury's own fields, compares names and numbers, and checks every condition of a release.
-- **The model** compares the removed record with each neighbour, side by side. `SAME` forbids the release. The model can not release anything, and it can be wrong.
+- **The model** compares the removed record with each neighbour of the same kind (person or company), side by side. `SAME` forbids the release. The model can not release anything, and it can be wrong.
 - **A named person** compares the payee with every neighbour and decides. The payer names that person when the hold is opened. It cannot be the payer's own account, and it cannot be changed afterwards.
 
 Every validator loads the files itself, does the whole comparison itself, and asks the model itself. It agrees only if its result is the same as the leader's in every field. A fact is stored when the majority agrees. There is no owner and no administrator.
@@ -50,7 +50,7 @@ If the number is not on the list, nothing is stored. That says nothing about any
 
 If the whole list still has the number, or has it again, the fact is `LISTED` or `LISTED_CYBER` instead, as from `check`. Readings of a removal before such a fact no longer count.
 
-The fact stores the removed record in the same form, with its names in all alphabets, the parts of an address in the order of the change file, and its links to other parties. It also stores its **neighbours**, each with its record. Nothing else of the removed record is stored: for example not whether the Treasury calls a detail confirmed or a paper valid, who issued a paper and where, and comments. The neighbours are:
+The fact stores the removed record in the same form, with its names in all alphabets, the parts of an address in the order of the change file, and its links to other parties. It also stores its **neighbours**, each with its number, its record, its score, its `blocks`, and `shared`: the identification rows of the neighbour that have a number of the removed entry. Nothing else of the removed record is stored: for example not whether the Treasury calls a detail confirmed or a paper valid, who issued a paper and where, and comments. The neighbours are:
 
 - the **five nearest names** among the persons and companies on the list;
 - every one that has a **number** of the removed entry in any identification field: of an identity document, a digital currency address, an email address, a website or a phone number;
@@ -72,14 +72,14 @@ Two of these forbid a release (`blocks`):
 
 ### `ask_model(entry_number, neighbours)`
 
-Asks about the neighbours of the last reading: the ones whose entry numbers you type, separated by commas, or with `""` all that have no answer yet. A neighbour with a block is not asked about. The model gets the two stored records, without their entry numbers, and says whether they are the very same party.
+Asks about the neighbours of the last reading: the ones whose entry numbers you type, separated by commas, or with `""` all that can be asked about and have no answer yet. A neighbour with a block is not asked about. Neither is a neighbour of another kind, a person beside a removed company or a company beside a removed person: code counts these as two parties, and `hold_file` shows `OTHER_KIND` in place of an answer. The named person still has to compare it with the payee. The model gets the two stored records, without their entry numbers, their programs and the rows that are only about sanctions, and says whether they are the very same party.
 
 | Answer | Meaning |
 |---|---|
-| `SAME` | The model said twice that both records are the same party. This forbids a release for as long as that neighbour is on the list. |
-| `OPEN` | It did not. This is not a finding: the named person has to compare them. |
+| `SAME` | The model said twice that both records are the same party, and each time what fits besides the name. This forbids a release for as long as that neighbour is on the list. |
+| `OPEN` | It did not. This is not a finding: the named person has to compare them. It is also the answer for two equal names when nothing more fits than a nationality or a country, because two parties can have one name. |
 
-Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date, so code cannot block. In all our recorded runs on Studio (24 December 2026) the stored answer was `SAME`.
+Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date that is printed the same, so code cannot block. In all our recorded runs on Studio (24 December 2026) the stored answer was `SAME`.
 
 The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` when none is. An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again. One doubtful neighbour is enough for that, so it can help to ask about the neighbours one by one. It happened in one of our recorded runs, with five neighbours.
 
@@ -92,7 +92,7 @@ The fact is `MODEL_SAME` when one of the answers is `SAME`, and `MODEL_OPEN` whe
 1. The entry was read as removed twice, 24 hours or more apart, and no fact after the first of these readings says that it is listed.
 2. The last reading was made after the hold was opened, and at most 24 hours ago.
 3. No neighbour in the last reading has a block.
-4. The model has answered about every neighbour in it, and never `SAME`.
+4. The model has answered about every neighbour in it of the same kind (person or company), and never `SAME`.
 5. The person typed the entry numbers of all neighbours in it, separated by commas.
 
 The refusal names what is missing in conditions 1 to 4. `hold_file(hold_id)` shows the same list, and the neighbours, before you try.
@@ -114,7 +114,7 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 ## Limits
 
 - One country, and only its SDN List. Ships and aircraft are not compared.
-- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 600 pairs of very alike spellings of one party, taken from the list itself, 6 were not among the five (`tools/spellings.py`). The list prints names in Latin letters only, so a name in another alphabet finds nothing. A name that is one word in one record and two words in the other gets a lower score, and can be missed: for ALQAIDA the listed AL QAIDA was only the fifth nearest name, with a score of 32.
+- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. Also a name that is alike can be the sixth: in a test with 600 pairs of very alike spellings of one party, taken from the list itself, 6 were not among the five (`tools/spellings.py`). The list prints names in Latin letters only, so a name in another alphabet finds nothing, except by digits or Latin letters in it. A name that is one word in one record and two words in the other gets a lower score, and can be missed: for ALQAIDA the listed AL QAIDA was only the fifth nearest name, with a score of 32.
 - A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, for two companies with one tax number, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
 - The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
 - The Treasury must have a change file for the removal. It has none for the older removals.
@@ -122,10 +122,11 @@ Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `REL
 - The contract cannot know who is behind the person's address. The payer must choose someone independent.
 - The Treasury's site refuses readings when it gets too many in a short time. If it changes the form of its files, or if they become too large for the validators, readings fail and the payments stay on hold.
 - The stored time is the transaction's time, not the moment a file was read.
+- A person and a company never count as the same party, also when the Treasury has listed one party once as a person and once as a company. Such a neighbour is only blocked by a digital currency address that both have, or by a `SAME` from a time when the Treasury listed it as the other kind.
 - A `CYBER` program does not prove a cyber attack, and it does not say which attack or which country.
 
 `get_rules()` returns the contract's own statement of these rules. The other views are `entry`, `history`, `get_fact`, `get_hold` and `totals`.
 
 ## Tests
 
-`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about 96 real removals and 17 made-up cases. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.
+`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about the near names of all 625 real removals of persons and companies from July 2025 to December 2026, and about 152 harder cases: namesakes, brothers, twins, other spellings and languages. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.
