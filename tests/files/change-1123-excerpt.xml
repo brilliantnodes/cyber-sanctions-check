@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2026-12-16T00:00:00-05:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="40205" action="remove">
+      <generalInfo>
+        <identityId>31829</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="42662" refId="1550" datePublished="2022-12-09">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="43329" refId="91735">DPRK3</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="32743" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="29884" refId="91736">Executive Order 13722 (North Korea)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="62497">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="59234">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Myong Chol</formattedFirstName>
+              <formattedLastName>KIM</formattedLastName>
+              <formattedFullName>KIM, Myong Chol</formattedFullName>
+              <nameParts>
+                <namePart id="107871">
+                  <type refId="1521">First Name</type>
+                  <value>Myong Chol</value>
+                </namePart>
+                <namePart id="107870">
+                  <type refId="1520">Last Name</type>
+                  <value>Kim</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="62498">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="59235">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Myo'ng-Ch'o'l</formattedFirstName>
+              <formattedLastName>KIM</formattedLastName>
+              <formattedFullName>KIM, Myo'ng-Ch'o'l</formattedFullName>
+              <nameParts>
+                <namePart id="107874">
+                  <type refId="1521">First Name</type>
+                  <value>Myo'ng-Ch'o'l</value>
+                </namePart>
+                <namePart id="107873">
+                  <type refId="1520">Last Name</type>
+                  <value>Kim</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="59888">
+          <country refId="11090">France</country>
+          <translations>
+            <translation id="50515">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="78314">
+                  <type refId="1454">CITY</type>
+                  <value>Paris</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="57109">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>54788</versionId>
+          <value>12 May 1972</value>
+          <valueDate id="79485">
+            <fromDateBegin>1972-05-12</fromDateBegin>
+            <fromDateEnd>1972-05-12</fromDateEnd>
+            <toDateBegin>1972-05-12</toDateBegin>
+            <toDateEnd>1972-05-12</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="57110">
+          <type featureTypeId="224">Gender</type>
+          <versionId>54789</versionId>
+          <value>Male</value>
+          <valueRefId>91526</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="57125">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>54804</versionId>
+          <value>North Korea Sanctions Regulations, sections 510.201 and 510.210</value>
+          <valueRefId>91762</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="57126">
+          <type featureTypeId="626">Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions:</type>
+          <versionId>54805</versionId>
+          <value>North Korea Sanctions Regulations section 510.214</value>
+          <valueRefId>91905</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="29377">
+          <type refId="1571">Passport</type>
+          <name nameId="62497" nameTranslationId="59234">KIM, Myong Chol</name>
+          <documentNumber>836210080</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11120">Korea, North</issuingCountry>
+          <expirationDate id="79487">
+            <fromDateBegin>2021-05-14</fromDateBegin>
+            <fromDateEnd>2021-05-14</fromDateEnd>
+            <toDateBegin>2021-05-14</toDateBegin>
+            <toDateEnd>2021-05-14</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </expirationDate>
+        </identityDocument>
+      </identityDocuments>
+      <relationships>
+        <relationship id="14738">
+          <type refId="15002">Acting for or on behalf of</type>
+          <relatedEntity entityId="34022">SEK STUDIO</relatedEntity>
+        </relationship>
+      </relationships>
+    </entity>
+    <entity id="18939" action="remove">
+      <generalInfo>
+        <identityId>10663</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="17113" refId="1550" datePublished="2016-05-05">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="19853" refId="203">SDNTK</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="10937" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="6405" refId="1849">Foreign Narcotics Kingpin Designation Act</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="29846">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="23133">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>WAKED MONEY LAUNDERING ORGANIZATION</formattedLastName>
+              <formattedFullName>WAKED MONEY LAUNDERING ORGANIZATION</formattedFullName>
+              <nameParts>
+                <namePart id="43800">
+                  <type refId="1525">Entity Name</type>
+                  <value>Waked Money Laundering Organization</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="28808">
+          <country refId="11162">Panama</country>
+          <translations>
+            <translation id="28068">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+    </entity>
+  </entities>
+</sanctionsData>

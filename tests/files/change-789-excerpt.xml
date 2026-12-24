@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2025-12-18T00:00:00-05:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="48640" action="remove">
+      <generalInfo>
+        <identityId>40264</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="51179" refId="1550" datePublished="2024-05-01">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="52042" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="41225" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="38506" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="75640">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="74364">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI</formattedLastName>
+              <formattedFullName>ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI</formattedFullName>
+              <nameParts>
+                <namePart id="128575">
+                  <type refId="1525">Entity Name</type>
+                  <value>Etasis Elektronik Tarti Aletleri Ve Sistemleri Sanayi Ve Ticaret Anonim Sirketi</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="75641">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="74365">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>ETASIS A.S.</formattedLastName>
+              <formattedFullName>ETASIS A.S.</formattedFullName>
+              <nameParts>
+                <namePart id="128576">
+                  <type refId="1525">Entity Name</type>
+                  <value>Etasis A.S.</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="73047">
+          <country refId="11205">Turkey</country>
+          <translations>
+            <translation id="59302">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="97873">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>2001 Cadde No 36, 75</value>
+                </addressPart>
+                <addressPart id="97874">
+                  <type refId="1452">ADDRESS2</type>
+                  <value>Yil Mahallesi</value>
+                </addressPart>
+                <addressPart id="97875">
+                  <type refId="1454">CITY</type>
+                  <value>Odunpazari</value>
+                </addressPart>
+                <addressPart id="97876">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>26250</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="71656">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>69335</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="39619">
+          <type refId="91761">Registration Number</type>
+          <name nameId="75640" nameTranslationId="74364">ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI</name>
+          <documentNumber>26355</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11205">Turkey</issuingCountry>
+        </identityDocument>
+        <identityDocument id="39620">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="75640" nameTranslationId="74364">ETASIS ELEKTRONIK TARTI ALETLERI VE SISTEMLERI SANAYI VE TICARET ANONIM SIRKETI</name>
+          <documentNumber>7838098822</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11205">Turkey</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+  </entities>
+</sanctionsData>

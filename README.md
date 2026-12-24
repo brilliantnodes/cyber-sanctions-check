@@ -1,0 +1,126 @@
+# Cyber Sanctions Check
+
+An Intelligent Contract for GenLayer by Brilliant Nodes. It holds a payment to a party on the US Treasury's sanctions list, and after a removal from that list it lets a named person release the payment only when the removed entry has been compared with the whole list.
+
+**The problem.** The Treasury sometimes removes an entry although the same party stays on the list under another entry number. On 27 July 2026 it removed entry 36397, "USTINOV, Vladimir Vasilyevich". The same man is still listed as entry 24143. Someone who only sees the removal pays a sanctioned party.
+
+**The idea.** The contract never says "nobody else is there". It reads the Treasury's own data files, compares the removed entry with every person and company that is still listed, and stores the nearest ones, whoever they are. Code blocks the clear cases, a model can block more, and a named person must type the entry number of every one of them before the payment is released.
+
+This is research on a test network. It is not legal advice and not a full sanctions check.
+
+## Try it
+
+1. `check("31212")`. The whole list has this entry, so a fact is stored: `LISTED_CYBER`, SOUTHFRONT, with the fields of the entry. Note its `fact_id`.
+2. `open_hold(<fact_id>, "SOUTHFRONT", "invoice 1", "<address of another account>")`. The payment is now on hold: `payment("<your address>", "invoice 1")` answers `HOLD`.
+3. `read_removal("36397", "929")`. Change file 929 of 27 July 2026 removed this entry, so the fact says `REMOVED`. Its nearest neighbour is 24143 with `SAME_NAME_AND_DATE` in `blocks`: no payment can be released on this removal.
+4. `read_removal("6863", "929")`. The same change file removed "HIGUERA GUERRERO, Ismael". The fact has five neighbours, and none has a block. Then `ask_model("6863", "")` asks about all five.
+5. `open_hold(<fact_id of step 4>, "HIGUERA GUERRERO, Ismael", "invoice 2", "<address of another account>")` and `hold_file(<hold_id>)`: it shows the five neighbours, and what is still missing. That is a second reading, 24 hours after the first one. After it the person can release the payment.
+
+These examples were true on 24 December 2026. The Treasury can change its list at any time.
+
+## Who decides what
+
+- **Code** reads every number, date, name and field from the Treasury's own fields, compares names and numbers, and checks every condition of a release.
+- **The model** compares the removed record with each neighbour, side by side. `SAME` forbids the release. The model can not release anything, and it can be wrong.
+- **A named person** compares the payee with every neighbour and decides. The payer names that person when the hold is opened. It cannot be the payer's own account, and it cannot be changed afterwards.
+
+Every validator loads the files itself, does the whole comparison itself, and asks the model itself. It agrees only if its result is the same as the leader's in every field. A fact is stored when the majority agrees. There is no owner and no administrator.
+
+## The facts
+
+Anyone can add facts. Nobody can change or remove one, and no fact says that a party is free.
+
+### `check(entry_number)`
+
+Reads the whole SDN List (`SDN.XML`, about 30 million characters). If it has the entry, the fact stores the date of the list and the entry: its names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, remarks and identification rows. (Not stored: whether an alias is weak, and the dates of issue and expiry of papers.)
+
+| Fact | Meaning |
+|---|---|
+| `LISTED_CYBER` | On the SDN List, and at least one of its programs begins with `CYBER`. |
+| `LISTED` | On the SDN List, and none of its programs does. |
+
+If the number is not on the list, nothing is stored. That says nothing about any party.
+
+### `read_removal(entry_number, publication)`
+
+`publication` is the number of the Treasury's change file. The numbers are in `https://sanctionslistservice.ofac.treas.gov/changes/history/2026/7` (year and month). `REMOVED` is stored only when
+
+- the change file has this entry number once, with the action `remove`, from the SDN List, and
+- the whole list, dated on that day or later, no longer has the number.
+
+The fact stores the removed record in the same form, and its **neighbours**, each with its record:
+
+- the **five nearest names** among all persons and companies on the list;
+- every one that has a **number** of the removed entry: of an identity document, a digital currency address, an email address, a website or a phone number;
+- every one with the **same name and the same date** of birth or of founding;
+- every one that the model once called `SAME` for this entry number, as long as it is on the list.
+
+Two of these forbid a release (`blocks`):
+
+| Block | Meaning |
+|---|---|
+| `SAME_NUMBER` | The neighbour has the number of an identity document or a digital currency address of the removed entry, and the Treasury does not print two different countries for them. |
+| `SAME_NAME_AND_DATE` | The neighbour has a name with the same words (two words or more), and a date of birth or of founding that is printed the same. |
+
+**How near is a name?** Code compares every name of the removed entry with every name on the list, word by word and in any order. Capitals, accents and signs do not count. A rare word counts much and a common one, such as `LIMITED`, almost nothing: these weights come from the list itself. Words that are not equal are compared by their letters and their sound, so `TOUFEYL, Muhamad` is near `TUFAIL, Mohammed`. The score goes from 0 to 100. It is no probability: 60 can be a stranger and 40 the same party. The exact measure is in `get_rules()` under `nearest`.
+
+**What is compared of a number:** all its letters and digits together, when there are five or more. `searched` in the fact lists the numbers that code looked for.
+
+### `ask_model(entry_number, neighbours)`
+
+Asks about the neighbours of the last reading: the ones whose entry numbers you type, separated by commas, or all with `""`. A neighbour with a block is not asked about. The model gets the two stored records and says whether they are the very same party.
+
+| Answer | Meaning |
+|---|---|
+| `SAME` | The model said twice that both records are the same party. This forbids a release for as long as that neighbour is on the list. |
+| `OPEN` | It did not. This is not a finding: the named person has to compare them. |
+
+Example: change file 1046 removed entry 8378, "JASIM, Latif Nusayyif". Entry 7860, "AL-DULAYMI, Latif Nusayyif Jasim", is still listed. The two records share no number and no date, so code cannot block. In our test on Studio (24 December 2026) every validator that voted said `SAME`.
+
+An answer is final for exactly these two records. When one of them changes, an `OPEN` no longer counts and the question must be asked again. When the validators do not agree, nothing is stored and it can be asked again.
+
+## Holding and releasing a payment
+
+`open_hold(fact_id, name, payment_ref, person)` needs a `LISTED`, `LISTED_CYBER` or `REMOVED` fact about the payee, and one of the names in it, so that a mistyped number is noticed. Capitals, accents and signs do not matter there. An account can use each `payment_ref` once.
+
+`release(hold_id, neighbours, note)` works only for the person named in the hold, and only if all of this is true:
+
+1. The entry was read as removed twice, 24 hours or more apart, and was not read as listed after the first of these readings.
+2. The last reading was made after the hold was opened, and at most 24 hours ago.
+3. No neighbour in the last reading has a block.
+4. The model has answered about every neighbour in it, and never `SAME`.
+5. The person typed the entry numbers of all neighbours in it, separated by commas.
+
+The refusal names what is missing in conditions 1 to 4. `hold_file(hold_id)` shows the same list, and the neighbours, before you try.
+
+A release lasts 24 hours. After that the same person can release the payment again, and every condition is checked again. `keep(hold_id, note)` ends the hold without a release, or takes a release back. It is final.
+
+## For a payment contract
+
+Ask `payment(opener, payment_ref)` at the moment of paying, and pay only on `RELEASED`.
+
+| Answer | What to do |
+|---|---|
+| `HOLD` | Do not pay. |
+| `RELEASED` | The named person released this payment, and the release is not over. `valid_until` says when it ends. |
+| `NO_HOLD` | No hold was opened. This says nothing about the party. |
+
+The answer goes back to `HOLD` when the 24 hours are over (`EXPIRED`), when a later fact shows the entry as listed (`LISTED_AGAIN`), when the model says `SAME` later (`SAME_SINCE`), when a later reading has a neighbour that is new or whose record has changed (`NEW_NEIGHBOUR`), or when the person takes the release back (`KEPT`). A `HOLD` never becomes `RELEASED` without a new act of the named person.
+
+## Limits
+
+- One country, and only its SDN List. Ships and aircraft are not compared.
+- **A party that stays on the list, or comes back, under a name that is not alike and with other numbers is not found.** The five nearest names are then five strangers. The list prints names in Latin letters only, so a name in another alphabet finds nothing.
+- A block or a `SAME` can be wrong, for example for two parties with the same name and the same year of birth, or when the Treasury prints a wrong number. Then the payment stays on hold for as long as that neighbour is on the list, and nobody can change that.
+- The contract knows only what someone has read here. If the party is listed again after the last reading, a release stays valid until someone reads the entry again or the 24 hours are over.
+- The Treasury must have a change file for the removal. It has none for the older removals.
+- The contract cannot know who is behind the person's address. The payer must choose someone independent.
+- The Treasury's site refuses readings when it gets too many in a short time. If it changes the form of its files, or if they become too large for the validators, readings fail and the payments stay on hold.
+- The stored time is the transaction's time, not the moment a file was read.
+- A `CYBER` program does not prove a cyber attack, and it does not say which attack or which country.
+
+`get_rules()` returns the contract's own statement of these rules. The other views are `entry`, `history`, `get_fact`, `get_hold` and `totals`.
+
+## Tests
+
+`python -m pytest tests` runs the local tests with real entries from the Treasury's files (`tests/files`) and a mocked model. `tools/deploy.py` deploys to Studio and runs the easy cases with the real files and real models. `tools/rehearsal.py` builds a second copy in which the 24 hours between the two readings are 60 seconds. Everything else in it is the same code. Never use that copy for real payments. `tools/prompt/` asks the models of Studio the contract's question about 56 real removals and 17 made-up pairs. Recorded runs are in `runs/`, and [runs/README.md](runs/README.md) says what each one is.

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2026-12-07T00:00:00-05:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="12487" action="remove">
+      <generalInfo>
+        <identityId>5827</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="5827" refId="1550" datePublished="2011-02-01">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="9349" refId="203">SDNTK</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="7877" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="21026">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="5827">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Miguel</formattedFirstName>
+              <formattedLastName>RODRIGUEZ OLIVERA</formattedLastName>
+              <formattedFullName>RODRIGUEZ OLIVERA, Miguel</formattedFullName>
+              <nameParts>
+                <namePart id="8866">
+                  <type refId="1521">First Name</type>
+                  <value>Miguel</value>
+                </namePart>
+                <namePart id="8865">
+                  <type refId="1520">Last Name</type>
+                  <value>RODRIGUEZ OLIVERA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="13404">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="6792">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Miguel</formattedFirstName>
+              <formattedLastName>MORFIN RODRIGUEZ</formattedLastName>
+              <formattedFullName>MORFIN RODRIGUEZ, Miguel</formattedFullName>
+              <nameParts>
+                <namePart id="10246">
+                  <type refId="1521">First Name</type>
+                  <value>Miguel</value>
+                </namePart>
+                <namePart id="10245">
+                  <type refId="1520">Last Name</type>
+                  <value>MORFIN RODRIGUEZ</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="19524">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4490">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16264">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>C Simon Blvd. No. 47</value>
+                </addressPart>
+                <addressPart id="16265">
+                  <type refId="1452">ADDRESS2</type>
+                  <value>Col Aviacio</value>
+                </addressPart>
+                <addressPart id="16266">
+                  <type refId="1454">CITY</type>
+                  <value>Tijuana</value>
+                </addressPart>
+                <addressPart id="16267">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Baja California</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="19525">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4491">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16268">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Vereda del Canario 1</value>
+                </addressPart>
+                <addressPart id="16269">
+                  <type refId="1454">CITY</type>
+                  <value>Guadalajara</value>
+                </addressPart>
+                <addressPart id="16270">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Jalisco</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="19526">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4492">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16271">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Sendero Las Acacias 92</value>
+                </addressPart>
+                <addressPart id="16272">
+                  <type refId="1454">CITY</type>
+                  <value>Guadalajara</value>
+                </addressPart>
+                <addressPart id="16273">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Jalisco</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="19527">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4489">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16261">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Puerto de Hierro</value>
+                </addressPart>
+                <addressPart id="16262">
+                  <type refId="1454">CITY</type>
+                  <value>Zapopan</value>
+                </addressPart>
+                <addressPart id="16263">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Jalisco</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="19528">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4493">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16274">
+                  <type refId="1454">CITY</type>
+                  <value>Puerto Vallarta</value>
+                </addressPart>
+                <addressPart id="16275">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Jalisco</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="19529">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="4494">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="16276">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Fraccionamiento Santa Isabel</value>
+                </addressPart>
+                <addressPart id="16277">
+                  <type refId="1452">ADDRESS2</type>
+                  <value>Paseo San Eliseo 1695</value>
+                </addressPart>
+                <addressPart id="16278">
+                  <type refId="1454">CITY</type>
+                  <value>Zapopan</value>
+                </addressPart>
+                <addressPart id="16279">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Jalisco</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="8188">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>5246</versionId>
+          <value>11 Aug 1976</value>
+          <valueDate id="2516">
+            <fromDateBegin>1976-08-11</fromDateBegin>
+            <fromDateEnd>1976-08-11</fromDateEnd>
+            <toDateBegin>1976-08-11</toDateBegin>
+            <toDateEnd>1976-08-11</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="8189">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>5247</versionId>
+          <value>02 Sep 1977</value>
+          <valueDate id="2517">
+            <fromDateBegin>1977-09-02</fromDateBegin>
+            <fromDateEnd>1977-09-02</fromDateEnd>
+            <toDateBegin>1977-09-02</toDateBegin>
+            <toDateEnd>1977-09-02</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>false</isPrimary>
+        </feature>
+        <feature id="8191">
+          <type featureTypeId="11">Citizenship Country</type>
+          <versionId>5249</versionId>
+          <value>Mexico</value>
+          <valueRefId>11143</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="8192">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>5250</versionId>
+          <value>Mexico</value>
+          <valueRefId>11143</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="8190">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>5248</versionId>
+          <value>Jalisco, Mexico</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="6948">
+          <type refId="1600">C.U.R.P.</type>
+          <name nameId="21026" nameTranslationId="5827">RODRIGUEZ OLIVERA, Miguel</name>
+          <documentNumber>ROOM760811HJCDLG00</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11143">Mexico</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+  </entities>
+</sanctionsData>

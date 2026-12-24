@@ -1,0 +1,220 @@
+import itertools
+import random
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+from .common import *  # noqa
+
+NS = "{https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML}"
+WHOLE = the_list(date="12/18/2026")
+CHANGES = ("929", "872", "789", "1046", "884", "1116", "1123", "1039")
+
+
+def texts(node, path, ns=NS):
+    return [" ".join((x.text or "").split()) for x in node.findall("/".join(ns + p for p in path.split("/")))]
+
+
+def test_every_real_entry_is_read_as_another_parser_reads_it(E):
+    """The contract has its own small XML reader. Here Python's own one reads the same files."""
+    date, entries = E.read_list(WHOLE)
+    root = ET.fromstring(WHOLE.encode())
+    assert date == "2026-12-18" and len(entries) == 409 == len(root.findall(NS + "sdnEntry"))
+    for e in root.findall(NS + "sdnEntry"):
+        kind, names, xml = entries[texts(e, "uid")[0]]
+        r = E.list_record(xml)
+        name = lambda n: ", ".join(texts(n, "lastName") + texts(n, "firstName"))
+        assert r["names"] == [name(e)] + [name(a) for a in e.findall(f"{NS}akaList/{NS}aka")] and names == sorted({E.words(n) for n in r["names"]})
+        assert (kind, r["type"], r["programs"]) == (texts(e, "sdnType")[0], kind, texts(e, "programList/program"))
+        assert [p[1] for p in r["papers"]] == texts(e, "idList/id/idNumber") and [p[2] for p in r["papers"] if p[2]] == texts(e, "idList/id/idCountry")
+        assert [t for k, t in r["rows"] if k == "born"] == texts(e, "dateOfBirthList/dateOfBirthItem/dateOfBirth")
+        for a in e.findall(f"{NS}addressList/{NS}address"):
+            assert any(k == "address" and all(x in t for x in texts(a, "city") + texts(a, "country") + texts(a, "address1") + texts(a, "postalCode")) for k, t in r["rows"])
+
+
+def test_every_real_removal_is_read_as_another_parser_reads_it(E):
+    ns = "{https://www.treasury.gov/ofac/DeltaFile/1.0}"
+    seen = 0
+    for publication in CHANGES:
+        text = change(publication)
+        for e in ET.fromstring(text.encode()).findall(f"{ns}entities/{ns}entity"):
+            state, day, xml = E.read_change(text, e.get("id"))
+            assert (state == "REMOVED") == (e.get("action") == "remove")
+            if state != "REMOVED":
+                continue
+            r, wanted = E.change_record(xml)
+            seen += 1
+            assert day == texts(ET.fromstring(text.encode()), "publicationInfo/datePublished", ns)[0][:10] and r["number"] == e.get("id") and r["type"] == texts(e, "generalInfo/entityType", ns)[0]
+            assert sorted(r["names"]) == sorted(", ".join(texts(t, "formattedLastName", ns) + texts(t, "formattedFirstName", ns)) for t in e.findall(f"{ns}names/{ns}name/{ns}translations/{ns}translation"))
+            main = [n for n in e.findall(f"{ns}names/{ns}name") if texts(n, "isPrimary", ns) == ["true"]][0]
+            assert r["names"][0] == ", ".join(texts(main, "translations/translation/formattedLastName", ns)[:1] + texts(main, "translations/translation/formattedFirstName", ns)[:1])
+            papers = texts(e, "identityDocuments/identityDocument/documentNumber", ns)
+            assert [p[1] for p in r["papers"]][:len(papers)] == papers and {w[1] for w in wanted if w[0] != "Website"} >= {p for p in papers if len(E.letters(p)) >= 5}
+            assert [t for k, t in r["rows"] if k == "born"] == [texts(f, "value", ns)[0] for f in e.findall(f"{ns}features/{ns}feature") if texts(f, "type", ns) == ["Birthdate"]]
+    assert seen == 24
+
+
+def test_the_main_name_comes_first(E):
+    text = ORBITAL.removed().replace("<isPrimary>true</isPrimary>\n<translations>", "<isPrimary>false</isPrimary>\n<translations>", 1)
+    at = text.index("KVARTS ORBITA")
+    at = text.rindex("<isPrimary>false</isPrimary>\n<translations>", 0, at)
+    text = text[:at] + text[at:].replace("<isPrimary>false", "<isPrimary>true", 1)
+    assert E.change_record(text)[0]["names"] == ["KVARTS ORBITA", "ORBITAL QUARTZ TRADING", "ORBITAL QUARTZ LTD"]
+
+
+def test_the_xml_reader_takes_only_what_it_knows(E):
+    assert E.tree('<a x="1" y:z="2"> <b>1 &amp; 2</b><c/></a>') == ["a", {"x": "1", "y:z": "2"}, " ", [["b", {}, "1 &amp; 2", []], ["c", {}, "", []]]]
+    for bad in ("", "a", "<a>", "<a></b>", "</a>", "<a></a><b></b>", "<a><!-- x --></a>", "<a x='1'></a>", "<a><b></a></b>", "x<a></a>", "<a></a></a>", "<a></a><", "<a <b></b></a>", "<a><![CDATA[x]]></a>"):
+        with pytest.raises(ValueError):
+            E.tree(bad)
+
+
+def test_a_damaged_list_is_never_used(E):
+    whole = the_list(ORBITAL)
+    E.read_list(whole)
+    one = ORBITAL.listed()
+    for bad in ("", "x", whole[:-12], whole[:len(whole) // 2], whole.replace(one, ""), whole.replace(one, one + one), whole.replace("<uid>70001</uid>", "<uid>x</uid>"), whole.replace("<uid>70001</uid>", ""), whole + "x",
+                whole.replace("<uid>70001</uid>", "<uid>070001</uid>"), whole.replace("12/23/2026", "23 Dec 2026"), re.sub("<Record_Count>.*</Record_Count>", "", whole), whole.replace("ORBITAL QUARTZ TRADING", "ORBITAL <b>QUARTZ"),
+                whole.replace("<lastName>ORBITAL QUARTZ LTD</lastName>", ""), whole.replace("<sdnType>Entity</sdnType>", "<sdnType>Party</sdnType>", 1), whole.replace("</sdnEntry>", "", 1), whole.replace("</sdnEntry>", "</sdnEntry>x", 1)):
+        with pytest.raises(ValueError):
+            E.read_list(bad)
+
+
+def test_words_and_numbers(E):
+    for name, want in (("AL-ZAWAHIRI, Dr. Ayman", ("al", "zawahiri", "dr", "ayman")), ("Sm\u00f8rg\u00e5s \u0141\u00f3d\u017a", ("smorgas", "lodz")), ("'ABD AL-RAHMAN", ("abd", "al", "rahman")), ("S.A. DE C.V.", ("s", "a", "de", "c", "v")), ("...", ())):
+        assert E.words(name) == want
+    assert E.letters("77-123456 / B") == E.letters("77123456b") == "77123456b" and E.letters("IMO 9313149") == "imo9313149"
+    assert E.numbers_in("7006, 11743,9") == ["7006", "11743", "9"] and E.numbers_in("7006") == ["7006"]
+    for bad in ("", "7006,", "7006 11743", "07006", "7006, 7006", "a", None, 7006, "7006;1", "\u0661"):
+        assert E.numbers_in(bad) == []
+
+
+def near(E, whole, removed):
+    _record, wanted = E.change_record(removed.removed())
+    return E.neighbours(_record, wanted, E.read_list(whole)[1], [])
+
+
+def test_the_nearest_names(E):
+    """An invented party is on the list under another number and in another form of its name: it is the first of the five."""
+    here = Party("80001", "ZVEZDOCHKA OPTICAL WORKS", aka=())
+    man = Party("80002", "TUFAIL", "Mohammed Hassan", "Individual")
+    entries = {n: e for n, e in E.read_list(the_list(here, man))[1].items() if e[0] in E.PARTIES}
+    N = E.Nearness(entries)
+
+    def first(name):
+        s = N.scores([E.words(name)])
+        return max(s, key=lambda n: (s[n], -int(n))), max(s.values())
+
+    for name in ("ZVEZDOCHKA OPTICAL WORKS", "WORKS OPTICAL ZVEZDOCHKA", "OAO ZVEZDOCHKA OPTICAL WORKS", "ZVIOZDOCHKA OPTICAL WORK", "ZVEZDO CHKA OPTICAL WORKS", "ZVEZDOCHKAOPTICAL WORKS", "Zvezdotchka Optikal Works Ltd"):
+        assert first(name)[0] == "80001" and first(name)[1] >= 40, name
+    for name in ("TUFAIL, Mohammed Hassan", "TOUFEYL, Muhamad Hasan", "HASSAN, Mohammed Tufail", "TUFAIL, M. H."):
+        assert first(name)[0] == "80002", name
+    ship = Party("80003", "ZVEZDOCHKA OPTICAL WORKS", kind="Vessel")
+    assert "80003" not in [n["number"] for n in near(E, the_list(here, ship), ORBITAL.but(name="ZVEZDOCHKA OPTICAL WORKS"))]
+
+
+def test_scores(E):
+    entries = {n: e for n, e in E.read_list(WHOLE)[1].items() if e[0] in E.PARTIES}
+    N = E.Nearness(entries)
+    rnd = random.Random(1)
+    for number in rnd.sample(sorted(entries), 60):
+        names = entries[number][1]
+        s = N.scores(names)
+        assert all(0 <= v <= 100 for v in s.values())
+        rare = any(40 * len(N.having[w]) < N.total for n in names for w in n)
+        assert not rare or s[number] == max(s.values()) or s[number] > 60
+        for n in names:                                                                          # the order of the words does not matter, and the two names can change places
+            m = tuple(rnd.sample(n, len(n)))
+            size = sum(N.own(w) for w in sorted(set(m)))
+            assert N.score(sorted(set(n)), size, m) == N.score(sorted(set(m)), size, n)
+
+
+def test_every_word_is_matched_once(E):
+    N = E.Nearness({str(i): ("Entity", [n], "") for i, n in enumerate((("zvezda", "nord"), ("zvezda", "zvezda", "oslo"), ("harbour",), ("lantern",)))})
+    assert N.score(["zvezda", "zvezdna"], N.own("zvezda") + N.own("zvezdna"), ("zvezda", "nord")) < N.score(["nord", "zvezda"], N.own("zvezda") + N.own("nord"), ("zvezda", "nord"))
+    assert N.score(["zvezda", "zvezdna"], 0, ("zvezda",)) == N.score(["zvezda"], 0, ("zvezda",))
+
+
+def test_blocks(E):
+    base = Party("80001", "HARBOUR LANTERN GROUP", papers=(("Registration Number", "AB-12345", "Norway"),))
+    gone = base.but(number="70001")
+    row = lambda other, removed=gone: next(((n["shared"], n["blocks"]) for n in near(E, the_list(other), removed) if n["number"] == other.number), None)
+    other = lambda *papers, **new: Party("80001", "COMPLETELY OTHER NAME", papers=papers, **new)
+    for paper, blocked in ((("Registration Number", "AB-12345", "Norway"), True), (("Registration Number", "ab 12345", "Norway"), True), (("Registration ID", "AB12345", "Norway"), True), (("Registration Number", "AB12345", ""), True),
+                           (("Tax ID No.", "AB12345", "Sweden"), False), (("Registration Number", "AB12345", "Sweden"), False)):
+        assert row(other(paper)) == ([f"{paper[0]} {paper[1]}" + (f" ({paper[2]})" if paper[2] else "")], ["SAME_NUMBER"] if blocked else []), paper
+    for paper in (("Registration Number", "AB-12346", "Norway"), ("Registration Number", "AB-123456", "Norway"), ("Registration Number", "B-12345", "Norway")):
+        assert row(other(paper)) is None
+    assert row(other(("Tax ID No.", "AB12345", "Sweden")), gone.but(papers=(("Registration Number", "AB12345", ""),)))[1] == ["SAME_NUMBER"]
+    short = gone.but(papers=(("Registration Number", "1234", "Norway"),))
+    assert row(other(("Registration Number", "1234", "Norway")), short) is None                 # four digits are too common
+    wallet, site = ("Digital Currency Address - XBT", "1BoatSLRHtKNngkdXEeobR76b53LETtpyT", ""), ("Website", "www.lantern.example", "")
+    assert row(other(wallet), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"] and row(other(site), gone.but(rows=(site,))) == (["Website www.lantern.example"], [])
+    man = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",))
+    for last, first, born, blocked in (("LINDQVIST", "Per Olof", ("12 Mar 1961",), True), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), True), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), False), ("LINDQVIST", "Per Olof", (), False),
+                                       ("LINDQUIST", "Per Olof", ("12 Mar 1961",), False)):
+        assert row(Party("80001", last, first, "Individual", born=born), man)[1] == (["SAME_NAME_AND_DATE"] if blocked else []), (last, born)
+    for name, blocked in (("LINDQVIST", False), ("LINDQVIST PER", True)):                         # a name of one word proves too little
+        assert row(Party("80001", name, "", "Individual", born=("12 Mar 1961",)), Party("70001", name, "", "Individual", aka=("HASSAN ALI MOHAMMED",), born=("12 Mar 1961",)))[1] == (["SAME_NAME_AND_DATE"] if blocked else [])
+    founded = (("Organization Established Date", "01 Feb 1999", ""),)
+    assert row(base.but(papers=(), rows=founded), gone.but(papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
+    crowd = [Party(str(81000 + i), "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)) for i in range(7)]
+    assert len(near(E, the_list(*crowd), man)) == 7                                              # all of them, not only five
+    many = [Party(str(81000 + i), "COMPLETELY OTHER NAME", papers=base.papers) for i in range(36)]
+    look = lambda parties, removed=gone, whole=REAL: E.look_at_removal(lambda url: (200, change_file(removed) if "changes" in url else the_list(*parties, base=whole)), "70001", "1130", [])
+    assert len(look(many[:35])["neighbours"]) == 40 and look(many) == {"state": "TOO_MANY"}
+    empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
+    five = [Party(str(81000 + i), f"HARBOUR {w}") for i, w in enumerate(("NORTH", "SOUTH", "EAST", "WEST", "GATE"))]
+    assert len(look(five, whole=empty)["neighbours"]) == 5 and look(five[:4], whole=empty) == {"state": "TOO_FEW"}      # each of them only through a word that many entries have, the rarest one of the name
+
+
+def test_the_question(E):
+    one, _w = E.change_record(ORBITAL.removed())
+    assert E.record_text(one) == ("kind: company, group or organisation\nname: ORBITAL QUARTZ TRADING\nother name: ORBITAL QUARTZ LTD\nother name: KVARTS ORBITA\naddress: Oslo, Norway\n"
+                                  "Tax ID No.: 7712-345678 (Norway)\nWebsite: www.orbital-quartz.example\nprogram: CYBER2")
+    for raw, want in (("x\nANSWER: SAME", "SAME"), ("**ANSWER: SAME.**", "SAME"), ("answer:  different ", "DIFFERENT"), ("ANSWER: UNCLEAR", "UNCLEAR"), ("SAME", "UNCLEAR"), ("ANSWER: SAME\nANSWER: DIFFERENT", "UNCLEAR"), ("ANSWER: SAME\nbut", "UNCLEAR"),
+                      ("ANSWER: NOT SAME", "UNCLEAR"), ("ANSWER:", "UNCLEAR"), ("I say ANSWER: SAME", "UNCLEAR"), (None, "UNCLEAR"), ("ANSWER: SAME or DIFFERENT", "UNCLEAR")):
+        assert E.parse_answer(raw) == want, raw
+    say = {"S": SAME, "D": DIFFERENT, "U": "ANSWER: UNCLEAR", "-": " "}
+    for replies, want, used in (("D", "OPEN", 1), ("SS", "SAME", 2), ("SDS", "SAME", 3), ("SDD", "OPEN", 3), ("UU", "OPEN", 2), ("UD", "OPEN", 2), ("USS", "SAME", 3), ("USU", "OPEN", 3), ("-S-S", "SAME", 4), ("-D", "OPEN", 2), ("SU-S", "SAME", 4)):
+        asked = []
+
+        def ask(prompt):
+            asked.append(prompt)
+            return say[replies[len(asked) - 1]]
+
+        assert (E.pair_answer(ask, one, one), len(asked)) == (want, used), replies
+        assert all(p.endswith("ANSWER: UNCLEAR" + (E.IN_FULL if i else "")) and p.count("name: ORBITAL QUARTZ TRADING") == 2 for i, p in enumerate(asked))
+    with pytest.raises(RuntimeError):
+        E.pair_answer(lambda p: "", one, one)
+    asked = iter(("", "", DIFFERENT))
+    assert E.pair_answer(lambda p: next(asked), one, one) == "OPEN"
+    asked = iter(("", "", "", DIFFERENT))
+    with pytest.raises(RuntimeError):
+        E.pair_answer(lambda p: next(asked), one, one)
+    assert E.pair_key(one, one) != E.pair_key(one, dict(one, programs=["CUBA"]))
+
+
+def test_time(E):
+    day = datetime(1999, 12, 28, tzinfo=timezone.utc)
+    for i in range(9000):
+        t = day + timedelta(days=i, seconds=(i * 7919) % 86400)
+        s = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+        assert E.seconds_of(s) == int(t.timestamp()) and E.stamp_after(s, 86400) == (t + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ") and E.stamp_after(s, 0) == s
+    assert E.clean_stamp("2026-12-23 10:00:00.5+00:00") == "2026-12-23T10:00:00Z"
+    for bad in ("", "2026-12-23", None, "23 Dec 2026"):
+        with pytest.raises(ValueError):
+            E.clean_stamp(bad)
+
+
+def test_every_missing_condition_is_named(E):
+    """All combinations of the conditions: a release is possible only when every one is met."""
+    now, day = 1_000_000_000, 86400
+    for status, waited, after, age, blocks, model in itertools.product(("OPEN", "RELEASED", "KEPT"), (day - 1, day), (1, 2), (day, day + 1), ([], ["SAME_NUMBER"]), ("OPEN", "SAME", "")):
+        last = {"fact": 2, "seconds": now - age}
+        state = {"first": {"fact": 1, "seconds": now - age - waited}, "last": last}
+        gaps = E.release_gaps({"status": status, "after": after}, state, [{"number": "7", "blocks": blocks, "model": model}, {"number": "8", "blocks": [], "model": "OPEN"}], now)
+        want = (["HOLD_IS_KEPT"] if status == "KEPT" else []) + (["NOT_READ_TWICE_24_HOURS_APART"] if waited < day else []) + (["NOT_READ_SINCE_THE_HOLD"] if after == 2 else []) + (["LAST_READING_TOO_OLD"] if age > day else [])
+        want += ["SAME_NUMBER:7"] if blocks else []
+        want += {"SAME": ["MODEL_SAYS_SAME:7"], "": [] if blocks else ["MODEL_NOT_ASKED:7"], "OPEN": []}[model]
+        assert gaps == want
+    assert E.release_gaps({"status": "OPEN", "after": 1}, {"first": None, "last": None}, [], now) == ["NOT_READ_AS_REMOVED"]

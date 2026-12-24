@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2026-09-30T00:00:00-04:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="10640" action="remove">
+      <generalInfo>
+        <identityId>620</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="620" refId="1550" datePublished="2007-12-12">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="7199" refId="203">SDNTK</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="8721" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="15819">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="620">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>PATRACA, S.A. DE C.V.</formattedLastName>
+              <formattedFullName>PATRACA, S.A. DE C.V.</formattedFullName>
+              <nameParts>
+                <namePart id="855">
+                  <type refId="1525">Entity Name</type>
+                  <value>PATRACA, S.A. DE C.V.</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="10594">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="11650">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>BOUTIQUE PATRACA</formattedLastName>
+              <formattedFullName>BOUTIQUE PATRACA</formattedFullName>
+              <nameParts>
+                <namePart id="17253">
+                  <type refId="1525">Entity Name</type>
+                  <value>BOUTIQUE PATRACA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="14905">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12346">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18449">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Calle Miguel Hgo No. 302, Col. Centro</value>
+                </addressPart>
+                <addressPart id="18450">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18451">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14906">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12347">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18452">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Ave. Alvaro Obregon No. 1800, 74M, Col. Colinas de San Miguel</value>
+                </addressPart>
+                <addressPart id="18453">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18455">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80228</value>
+                </addressPart>
+                <addressPart id="18454">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14907">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12348">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18456">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Col. Proyecto Urbano Tres Rios</value>
+                </addressPart>
+                <addressPart id="18457">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18458">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14908">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12345">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18446">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Calle Benito Juarez, No. 302, Col. Centro</value>
+                </addressPart>
+                <addressPart id="18447">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18448">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14909">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12349">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18459">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Calle Benito Juarez 302 A altos S/N, Col. Centro</value>
+                </addressPart>
+                <addressPart id="18460">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18461">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14988">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12350">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18462">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Alvaro Obregon y Cerro de Montelargo Local 74M, 75M, 76M, 7 Colinas de San Miguel</value>
+                </addressPart>
+                <addressPart id="18463">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18464">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80228</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14989">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12351">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18465">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Ave Alvaro Obregon No. 1800, 74M, Col. Colinas de San Miguel</value>
+                </addressPart>
+                <addressPart id="18466">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18468">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80228</value>
+                </addressPart>
+                <addressPart id="18467">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14990">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12352">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18469">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Cll Jose Diego Valadez Rios 16, Plaza Patraca PB-24, Proyecto Urbano Tres Rios, Culiacan Rosales</value>
+                </addressPart>
+                <addressPart id="18470">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18471">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14991">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12353">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18472">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Cll Jose Diego Valadez Rios 16, Plaza Patraca PB-16, Proyecto Urbano Tres Rios, Culiacan Rosales</value>
+                </addressPart>
+                <addressPart id="18473">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18474">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14992">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12354">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18475">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Cll Jose Diego Valadez Rios 16, Plaza Patraca PB-39, Proyecto Urbano Tres Rios, Culiacan Rosales</value>
+                </addressPart>
+                <addressPart id="18476">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18477">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14993">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12355">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18478">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Cll Jose Diego Valadez Rios No. 1676, Col. Proyecto Urbano Tres Rios</value>
+                </addressPart>
+                <addressPart id="18479">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18481">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+                <addressPart id="18480">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14994">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12356">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18482">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Cll Jose Diego Valadez Rios No. 1676, 16, Col. Proyecto Urbano Tres Rios</value>
+                </addressPart>
+                <addressPart id="18483">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18485">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+                <addressPart id="18484">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="14995">
+          <country refId="11143">Mexico</country>
+          <translations>
+            <translation id="12357">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="18486">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Avenida Jose Maria Morelos 302 Pte, Local 3, Col. Sector Culiacan Centro</value>
+                </addressPart>
+                <addressPart id="18487">
+                  <type refId="1454">CITY</type>
+                  <value>Culiacan</value>
+                </addressPart>
+                <addressPart id="18489">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>80000</value>
+                </addressPart>
+                <addressPart id="18488">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Sinaloa</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <identityDocuments>
+        <identityDocument id="5199">
+          <type refId="1573">R.F.C.</type>
+          <name nameId="15819" nameTranslationId="620">PATRACA, S.A. DE C.V.</name>
+          <documentNumber>PAT040318GF7</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11143">Mexico</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+  </entities>
+</sanctionsData>

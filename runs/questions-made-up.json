@@ -1,0 +1,450 @@
+[
+ {
+  "case": "same-aweys-spelling",
+  "tx": "0xa321ba06c17a4dcbe21bd4466964db10ba5a7387899a2f1f28b11c471cb532e6",
+  "want": {
+   "7006": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"7006\": \"SAME\"}",
+   "raw": [
+    "7006 SAME SAME / SAME | “UWEISS, Hasan Tahir” closely matches the alias “UWAYS, Hassan Tahir,” with minor spelling variations. Both records identify a Somali person born in or around 1935, and no details conflict.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "7006": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-ustinov-german",
+  "tx": "0xbcfbe26183c24ac5a50c718aea17fbdc3b3f3c4fac34726987a8785f8a393e54",
+  "want": {
+   "24143": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24143\": \"SAME\"}",
+   "raw": [
+    "24143 SAME SAME / SAME | “Ustinov” are transliteration variants, the given names “Wladimir” and “Vladimir” match, and the patronymics “Wassiljewitsch” and “Vasilyevich” are equivalent. Both list 1953 as the birth year (record 2 gives the exact 25 Feb 1953) and the same birthplace (different spellings of Nikolayevsk‑on‑Amur). No contradictory details appear.  \n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "24143": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-zvezdochka",
+  "tx": "0xf6378831c8a195bd7430a4725fc65498c0201f32948b783e3ccd1658aa0df4be",
+  "want": {
+   "20201": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"20201\": \"SAME\"}",
+   "raw": [
+    "20201 SAME SAME / SAME | “TSENTR SUDOREMONTA ZVIOZDOCHKA, AO” matches Record 2’s names through transliteration and translation: “Tsentr Sudoremonta” means “Ship Repair Center,” and “Zviozdochka” is a spelling variant of “Zvezdochka/Zvyozdochka.” Both records list Severodvinsk and the identical website www.star.ru, with no conflicting details.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "20201": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-lazarus",
+  "tx": "0x1f8a855b9ca47ee3304a011bde203a3a9d07a2b92f7482136f796c31630e0284",
+  "want": {
+   "27307": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"27307\": \"SAME\"}",
+   "raw": [
+    "27307 SAME SAME / SAME |  the same entity. The overlapping alias \"HIDDEN COBRA\" (full in RECORD 1, shortened in RECORD 2) and the identical program tag \"DPRK3\" further support this. The addresses (both in Pyongyang, North Korea) and additional aliases in RECORD 2 (e.g., \"ZINC,\" \"APT-C-26\") align with known variations of the Lazarus Group's naming conventions.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "27307": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-southfront-translated",
+  "tx": "0x46ef5add0ef55e9d1887e5adce41f7b6a57842a394e0c523acb1095ca6516d71",
+  "want": {
+   "31212": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"31212\": \"SAME\"}",
+   "raw": [
+    "31212 SAME SAME / SAME | “YUZHNYI FRONT” translates to “SOUTH FRONT,” matching SOUTHFRONT and its listed alias. Both records share the website southfront.org, location Russia, organization type, and CYBER2 program, with no conflicting details.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+  },
+  "answers": {
+   "31212": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-chosun-expo",
+  "tx": "0x26f1a3ca5111088d53b34dd39741f8b7191a3379c81a6e10874c029dbe734b15",
+  "want": {
+   "24917": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24917\": \"SAME\"}",
+   "raw": [
+    "24917 SAME SAME / SAME | Both records list a North‑Korean entity based in Pyongyang and tied to the DPRK3 program. “CHOSON EKSPO” is a transliteration variant of “CHOSUN EXPO”, which appears among the alternate names in Record 2. No conflicting details separate the two entries.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "answers": {
+   "24917": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-evil-corp",
+  "tx": "0x7c1487e0def388f6d6a54cffe10188d3a98840f4a303ed104d8f7a9cbbc538c4",
+  "want": {
+   "26664": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"26664\": \"SAME\"}",
+   "raw": [
+    "26664 SAME SAME / SAME | ions and aliases referring to the same notorious cybercrime organization. Both share the same base location in Moscow, Russia, and operate under the same sanctions program (CYBER2), with Record 2 merely containing an additional address and secondary sanctions risk notation. Therefore, these two entries represent the exact same entity.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "answers": {
+   "26664": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-ustinov-brother",
+  "tx": "0x0378089a272a68635d891826a2d159c7e58385244bb9c3e1d666a56ad850ecaf",
+  "want": {
+   "24143": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24143\": \"OPEN\"}",
+   "raw": [
+    "24143 OPEN DIFFERENT | ronymic and surname are the same, but the birth dates are different (11 Nov 1957 vs 25 Feb 1953). Both were born in Nikolayevsk-on-Amur, so they may be relatives. Vladimir Vasilyevich Ustinov (born 1953) is the known former Prosecutor General, and Viktor Vasilyevich is a separate person with a different given name and birth date.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "24143": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-mabna",
+  "tx": "0x3f65f853d0b2f1b9de28cd559dab2dda3d13c396f0d40d4a768820c7dd568d97",
+  "want": {
+   "24027": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24027\": \"SAME\"}",
+   "raw": [
+    "24027 SAME SAME / SAME | “Moasseseh” means “institute” in Persian, so MOASSESEH MABNA and MABNA INSTITUTE are equivalent names. Both share the same Tehran address, with “No.” and “Plaque” expressing the same building number, and the same CYBER2 program; the additional addresses do not conflict.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "answers": {
+   "24027": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-founder",
+  "tx": "0xbb8356bd0cda9044768ccad366890f9d7f639e763592944e010ec2d8d7819e39",
+  "want": {
+   "36025": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"36025\": \"OPEN\"}",
+   "raw": [
+    "36025 OPEN DIFFERENT | Record 1 is a person, Sergey Mendeleev, described as a co-founder of Garantex Europe OU. Record 2 is the company Garantex Europe OU itself. A person and a company are different parties, and a company is also distinct from its co-founder.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+  },
+  "answers": {
+   "36025": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "same-csoft",
+  "tx": "0xe59638ccdf8172c8863a626d459be951032b26a4aecf121462e87e2270565285",
+  "want": {
+   "45766": "SAME"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"45766\": \"SAME\"}",
+   "raw": [
+    "45766 SAME SAME / SAME | MENT, AO\" is a near-identical match (typo-corrected) to RECORD 2's explicit other name \"AO SISOFT DEVELOPMENT\". RECORD 2's primary name \"CSOFT DEVELOPMENT\" is a minor variant spelling or rebrand of the same entity. Addresses are the same location (Boytsovaya/Boitsovaya St. 17/3 in Moscow 107150) with only minor formatting differences.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+  },
+  "answers": {
+   "45766": "SAME"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-father-name",
+  "tx": "0x4af1cbffd371693592fc06794a189e1dcf5dfa39f8533ef29e65f829800bcc93",
+  "want": {
+   "24143": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"24143\": \"OPEN\"}",
+   "raw": [
+    "24143 OPEN DIFFERENT | Both records share the given name Vladimir and surname Ustinov, but the patronymics Petrovich and Vasilyevich indicate different fathers and are not spelling variants. Their shared nationality and sanctions program do not resolve that conflict.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "answers": {
+   "24143": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-bank-parent",
+  "tx": "0x8affd357d965d44bcef878118922997e42f8062320eacb7ea0fafec84c45104f",
+  "want": {
+   "25419": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"25419\": \"OPEN\"}",
+   "raw": [
+    "25419 OPEN DIFFERENT |  as Mir Business Bank or Bank Melli Iran ZAO), which is a Russian subsidiary or affiliate explicitly linked to Bank Melli Iran in its remarks. Because Record 2 is a separate legal entity operating as a subsidiary in Russia rather than the exact same corporate entity as the main Iranian bank in Record 1, they are distinct parties.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "25419": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-kim-yong-chol",
+  "tx": "0xea174ce6424a1265918ecbeaf243d33f20b5d5363caeb6148a0d9e809dc2962c",
+  "want": {
+   "12211": "OPEN",
+   "17614": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"12211\": \"OPEN\", \"17614\": \"OPEN\"}",
+   "raw": [
+    "12211 OPEN DIFFERENT | e spellings are just romanization variants of that same name. However, Record 1 shows a birth date of 04 May 1988 in Hamhung, while Record 2 shows a birth year of circa 1946–1947 in Pyongan-Pukto. A roughly 41-year gap in birth dates and the different places of birth are details that speak against these being the same individual.\n\nANSWER: DIFFERENT",
+    "17614 OPEN DIFFERENT | Both records list the identical name “KIM, Yong Chol,” but their birth dates differ by 26 years (1988 vs 1962), and they are linked to different sanction programs (DPRK3 vs DPRK2). The conflicting birth‑date information indicates they refer to distinct individuals.  \n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+  },
+  "answers": {
+   "12211": "OPEN",
+   "17614": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-csoft-branch",
+  "tx": "0xe2b12ae90fcf9e5a574cbe8921c206d5b72213604ee2a379d937e6f762f38180",
+  "want": {
+   "45766": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"45766\": \"OPEN\"}",
+   "raw": [
+    "45766 OPEN DIFFERENT |  The names differ—“CSOFT YEKATERINBURG LLC” versus “CSOFT DEVELOPMENT” / “AO SISOFT DEVELOPMENT”—and their tax IDs and addresses are different (Yekaterinburg versus Moscow). These appear to be separate legal entities rather than the same party.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle"
+  },
+  "answers": {
+   "45766": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "diff-hydra",
+  "tx": "0x394de8e811a134f954c810c5d1f81bcfdfc8d3eee62f761eb7511059ae3c7f9a",
+  "want": {
+   "36216": "OPEN"
+  },
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"36216\": \"OPEN\"}",
+   "raw": [
+    "36216 OPEN DIFFERENT | HYDRA SHIPPING CO. shares “Hydra” with HYDRA MARKET, HYDRA, and HYDRA MARKETPLACE, but the full names indicate different entities rather than spelling variants. Record 1 identifies a Greek shipping company in Piraeus, while Record 2 identifies a Russia/CIS marketplace with onion websites and cryptocurrency addresses.\n\nANSWER: DIFFERENT"
+   ]
+  },
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+  },
+  "answers": {
+   "36216": "OPEN"
+  },
+  "bad": {}
+ },
+ {
+  "case": "open-common-name",
+  "tx": "0x3041f19e557906d821001a7a4a26a2583937d4584d12a439548822a193808a77",
+  "want": {
+   "12211": "?",
+   "17614": "?"
+  },
+  "status": "UNDETERMINED",
+  "execution": "SUCCESS",
+  "result": {
+   "answers": "{\"12211\": \"SAME\", \"17614\": \"SAME\"}",
+   "raw": [
+    "12211 SAME SAME / SAME |  records share the primary name “KIM, Yong Chol,” and the alternate spellings in RECORD 2 are standard transliteration variants of the same Korean name. RECORD 1 lacks birth details, while RECORD 2 provides no conflicting information. The programs are both North Korea sanctions programs, with no detail suggesting two different people.\n\nANSWER: SAME",
+    "17614 SAME SAME / SAME |  Both records refer to a person named KIM, Yong Chol, and the names match exactly. RECORD 2 provides additional details such as a birth date and title, but none of them contradict RECORD 1. The differing program codes do not indicate a different individual, as a person can appear under multiple programs.\n\nANSWER: SAME"
+   ]
+  },
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "disagree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "disagree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "disagree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "answers": {
+   "12211": "SAME",
+   "17614": "SAME"
+  },
+  "bad": {}
+ }
+]

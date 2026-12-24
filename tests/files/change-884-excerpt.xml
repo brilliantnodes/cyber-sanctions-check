@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2026-05-28T00:00:00-04:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="34558" action="remove">
+      <generalInfo>
+        <identityId>26182</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="36595" refId="1550" datePublished="2022-02-24">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="37362" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="26796" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="23937" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="54114">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="49085">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ivan Igorevich</formattedFirstName>
+              <formattedLastName>SECHIN</formattedLastName>
+              <formattedFullName>SECHIN, Ivan Igorevich</formattedFullName>
+              <nameParts>
+                <namePart id="90981">
+                  <type refId="1521">First Name</type>
+                  <value>Ivan</value>
+                </namePart>
+                <namePart id="90980">
+                  <type refId="1520">Last Name</type>
+                  <value>Sechin</value>
+                </namePart>
+                <namePart id="90982">
+                  <type refId="1522">Middle Name</type>
+                  <value>Igorevich</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="54115">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="49086">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ivan</formattedFirstName>
+              <formattedLastName>SECHIN</formattedLastName>
+              <formattedFullName>SECHIN, Ivan</formattedFullName>
+              <nameParts>
+                <namePart id="90984">
+                  <type refId="1521">First Name</type>
+                  <value>Ivan</value>
+                </namePart>
+                <namePart id="90983">
+                  <type refId="1520">Last Name</type>
+                  <value>Sechin</value>
+                </namePart>
+              </nameParts>
+            </translation>
+            <translation id="49095">
+              <isPrimary>false</isPrimary>
+              <script refId="20107">Cyrillic</script>
+              <formattedFirstName>Иван</formattedFirstName>
+              <formattedLastName>СЕЧИН</formattedLastName>
+              <formattedFullName>СЕЧИН, Иван</formattedFullName>
+              <nameParts>
+                <namePart id="90989">
+                  <type refId="1521">First Name</type>
+                  <value>Иван</value>
+                </namePart>
+                <namePart id="90988">
+                  <type refId="1520">Last Name</type>
+                  <value>Сечин</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="51789">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="44724">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="69431">
+                  <type refId="1454">CITY</type>
+                  <value>Moscow</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+        <address id="51790">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="44725">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="69432">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Shvedskiy Typik 3 KV38</value>
+                </addressPart>
+                <addressPart id="69433">
+                  <type refId="1454">CITY</type>
+                  <value>Moscow</value>
+                </addressPart>
+                <addressPart id="69434">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>125009</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="45987">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>43706</versionId>
+          <value>03 Jan 1989</value>
+          <valueDate id="63489">
+            <fromDateBegin>1989-01-03</fromDateBegin>
+            <fromDateEnd>1989-01-03</fromDateEnd>
+            <toDateBegin>1989-01-03</toDateBegin>
+            <toDateEnd>1989-01-03</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="45988">
+          <type featureTypeId="224">Gender</type>
+          <versionId>43707</versionId>
+          <value>Male</value>
+          <valueRefId>91526</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="45991">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>43710</versionId>
+          <value>Russia</value>
+          <valueRefId>11171</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="45989">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>43708</versionId>
+          <value>St. Petersburg, Russia</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="75143">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>72802</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="24199">
+          <type refId="1571">Passport</type>
+          <name nameId="54114" nameTranslationId="49085">SECHIN, Ivan Igorevich</name>
+          <documentNumber>722759197</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+          <issueDate id="63498">
+            <fromDateBegin>2013-01-24</fromDateBegin>
+            <fromDateEnd>2013-01-24</fromDateEnd>
+            <toDateBegin>2013-01-24</toDateBegin>
+            <toDateEnd>2013-01-24</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </issueDate>
+          <expirationDate id="63497">
+            <fromDateBegin>2023-01-24</fromDateBegin>
+            <fromDateEnd>2023-01-24</fromDateEnd>
+            <toDateBegin>2023-01-24</toDateBegin>
+            <toDateEnd>2023-01-24</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </expirationDate>
+        </identityDocument>
+      </identityDocuments>
+      <relationships>
+        <relationship id="12355">
+          <type refId="15004">Family member of</type>
+          <relatedEntity entityId="16692">SECHIN, Igor Ivanovich</relatedEntity>
+        </relationship>
+      </relationships>
+    </entity>
+  </entities>
+</sanctionsData>

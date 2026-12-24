@@ -1,0 +1,2305 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sanctionsData xmlns="https://www.treasury.gov/ofac/DeltaFile/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.treasury.gov/ofac/DeltaFile/1.0 https://www.treasury.gov/ofac/downloads/sanctions/1.0/DeltaFile.xsd">
+  <publicationInfo>
+    <datePublished>2026-07-27T00:00:00-04:00</datePublished>
+    <publicationType>Standard Action</publicationType>
+  </publicationInfo>
+  <referenceValues>
+    <referenceValue refId="1857" action="add">
+      <type>LEGAL AUTHORITY</type>
+      <value>Executive Order 13350 (Iraq)</value>
+      <code>Executive Order 13350 (Iraq)</code>
+    </referenceValue>
+  </referenceValues>
+  <featureTypes />
+  <entities>
+    <entity id="36397" action="remove">
+      <generalInfo>
+        <identityId>28021</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="38734" refId="1550" datePublished="2022-04-06">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="39361" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="28838" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="25896" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="57329">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="53080">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Vladimir Vasilyevich</formattedFirstName>
+              <formattedLastName>USTINOV</formattedLastName>
+              <formattedFullName>USTINOV, Vladimir Vasilyevich</formattedFullName>
+              <nameParts>
+                <namePart id="98161">
+                  <type refId="1521">First Name</type>
+                  <value>Vladimir</value>
+                </namePart>
+                <namePart id="98160">
+                  <type refId="1520">Last Name</type>
+                  <value>USTINOV</value>
+                </namePart>
+                <namePart id="98162">
+                  <type refId="1522">Middle Name</type>
+                  <value>Vasilyevich</value>
+                </namePart>
+              </nameParts>
+            </translation>
+            <translation id="53081">
+              <isPrimary>false</isPrimary>
+              <script refId="20107">Cyrillic</script>
+              <formattedFirstName>Владимир Васильевич</formattedFirstName>
+              <formattedLastName>УСТИНОВ</formattedLastName>
+              <formattedFullName>УСТИНОВ, Владимир Васильевич</formattedFullName>
+              <nameParts>
+                <namePart id="98164">
+                  <type refId="1521">First Name</type>
+                  <value>Владимир</value>
+                </namePart>
+                <namePart id="98163">
+                  <type refId="1520">Last Name</type>
+                  <value>Устинов</value>
+                </namePart>
+                <namePart id="98165">
+                  <type refId="1522">Middle Name</type>
+                  <value>Васильевич</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="54668">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="46682">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="50038">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>47737</versionId>
+          <value>25 Feb 1953</value>
+          <valueDate id="69876">
+            <fromDateBegin>1953-02-25</fromDateBegin>
+            <fromDateEnd>1953-02-25</fromDateEnd>
+            <toDateBegin>1953-02-25</toDateBegin>
+            <toDateEnd>1953-02-25</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="50040">
+          <type featureTypeId="224">Gender</type>
+          <versionId>47739</versionId>
+          <value>Male</value>
+          <valueRefId>91526</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="50041">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>47740</versionId>
+          <value>Russia</value>
+          <valueRefId>11171</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="50039">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>47738</versionId>
+          <value>Nikolayevsk-on-Amur, Russia</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="74186">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>71845</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="11744" action="remove">
+      <generalInfo>
+        <identityId>5120</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="5120" refId="1550" datePublished="2010-04-13">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="8450" refId="91154">SOMALIA</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="6281" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="20319">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="5120">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan Dahir</formattedFirstName>
+              <formattedLastName>AWEYS</formattedLastName>
+              <formattedFullName>AWEYS, Hassan Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="7802">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan Dahir</value>
+                </namePart>
+                <namePart id="7801">
+                  <type refId="1520">Last Name</type>
+                  <value>AWEYS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12476">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13992">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Sheikh Hassan Dahir Aweys</formattedFirstName>
+              <formattedLastName>ALI</formattedLastName>
+              <formattedFullName>ALI, Sheikh Hassan Dahir Aweys</formattedFullName>
+              <nameParts>
+                <namePart id="20578">
+                  <type refId="1521">First Name</type>
+                  <value>Sheikh Hassan Dahir Aweys</value>
+                </namePart>
+                <namePart id="20577">
+                  <type refId="1520">Last Name</type>
+                  <value>ALI</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12477">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13993">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Shaykh Hassan Dahir</formattedFirstName>
+              <formattedLastName>AWES</formattedLastName>
+              <formattedFullName>AWES, Shaykh Hassan Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="20580">
+                  <type refId="1521">First Name</type>
+                  <value>Shaykh Hassan Dahir</value>
+                </namePart>
+                <namePart id="20579">
+                  <type refId="1520">Last Name</type>
+                  <value>AWES</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12478">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13994">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassen Dahir</formattedFirstName>
+              <formattedLastName>AWEYES</formattedLastName>
+              <formattedFullName>AWEYES, Hassen Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="20582">
+                  <type refId="1521">First Name</type>
+                  <value>Hassen Dahir</value>
+                </namePart>
+                <namePart id="20581">
+                  <type refId="1520">Last Name</type>
+                  <value>AWEYES</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12479">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13995">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ahmed Dahir</formattedFirstName>
+              <formattedLastName>AWEYS</formattedLastName>
+              <formattedFullName>AWEYS, Ahmed Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="20584">
+                  <type refId="1521">First Name</type>
+                  <value>Ahmed Dahir</value>
+                </namePart>
+                <namePart id="20583">
+                  <type refId="1520">Last Name</type>
+                  <value>AWEYS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12480">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13996">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Mohammed Hassan</formattedFirstName>
+              <formattedLastName>IBRAHIM</formattedLastName>
+              <formattedFullName>IBRAHIM, Mohammed Hassan</formattedFullName>
+              <nameParts>
+                <namePart id="20586">
+                  <type refId="1521">First Name</type>
+                  <value>Mohammed Hassan</value>
+                </namePart>
+                <namePart id="20585">
+                  <type refId="1520">Last Name</type>
+                  <value>IBRAHIM</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12481">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13997">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Aweys Hassan</formattedFirstName>
+              <formattedLastName>DAHIR</formattedLastName>
+              <formattedFullName>DAHIR, Aweys Hassan</formattedFullName>
+              <nameParts>
+                <namePart id="20588">
+                  <type refId="1521">First Name</type>
+                  <value>Aweys Hassan</value>
+                </namePart>
+                <namePart id="20587">
+                  <type refId="1520">Last Name</type>
+                  <value>DAHIR</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12482">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13998">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Sheikh Hassan Dahir</formattedFirstName>
+              <formattedLastName>AWEYS</formattedLastName>
+              <formattedFullName>AWEYS, Sheikh Hassan Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="20590">
+                  <type refId="1521">First Name</type>
+                  <value>Sheikh Hassan Dahir</value>
+                </namePart>
+                <namePart id="20589">
+                  <type refId="1520">Last Name</type>
+                  <value>AWEYS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12483">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>true</isLowQuality>
+          <translations>
+            <translation id="13999">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Sheikh</formattedFirstName>
+              <formattedLastName>HASSAN</formattedLastName>
+              <formattedFullName>HASSAN, Sheikh</formattedFullName>
+              <nameParts>
+                <namePart id="20592">
+                  <type refId="1521">First Name</type>
+                  <value>Sheikh</value>
+                </namePart>
+                <namePart id="20591">
+                  <type refId="1520">Last Name</type>
+                  <value>HASSAN</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12484">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14000">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Sheikh</formattedFirstName>
+              <formattedLastName>AWEYS</formattedLastName>
+              <formattedFullName>AWEYS, Sheikh</formattedFullName>
+              <nameParts>
+                <namePart id="20594">
+                  <type refId="1521">First Name</type>
+                  <value>Sheikh</value>
+                </namePart>
+                <namePart id="20593">
+                  <type refId="1520">Last Name</type>
+                  <value>AWEYS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12485">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14001">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan Dahir</formattedFirstName>
+              <formattedLastName>AWES</formattedLastName>
+              <formattedFullName>AWES, Hassan Dahir</formattedFullName>
+              <nameParts>
+                <namePart id="20596">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan Dahir</value>
+                </namePart>
+                <namePart id="20595">
+                  <type refId="1520">Last Name</type>
+                  <value>AWES</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12486">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14002">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan Tahir</formattedFirstName>
+              <formattedLastName>UWAYS</formattedLastName>
+              <formattedFullName>UWAYS, Hassan Tahir</formattedFullName>
+              <nameParts>
+                <namePart id="20598">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan Tahir</value>
+                </namePart>
+                <namePart id="20597">
+                  <type refId="1520">Last Name</type>
+                  <value>UWAYS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12487">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14003">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan Tahir</formattedFirstName>
+              <formattedLastName>OAIS</formattedLastName>
+              <formattedFullName>OAIS, Hassan Tahir</formattedFullName>
+              <nameParts>
+                <namePart id="20600">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan Tahir</value>
+                </namePart>
+                <namePart id="20599">
+                  <type refId="1520">Last Name</type>
+                  <value>OAIS</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="17748">
+          <country refId="11188">Somalia</country>
+          <translations>
+            <translation id="6474">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+        <address id="17749">
+          <country refId="11085">Eritrea</country>
+          <translations>
+            <translation id="6475">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="7249">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>4256</versionId>
+          <value>1935</value>
+          <valueDate id="2135">
+            <fromDateBegin>1935-01-01</fromDateBegin>
+            <fromDateEnd>1935-01-01</fromDateEnd>
+            <toDateBegin>1935-12-31</toDateBegin>
+            <toDateEnd>1935-12-31</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="7250">
+          <type featureTypeId="11">Citizenship Country</type>
+          <versionId>4257</versionId>
+          <value>Somalia</value>
+          <valueRefId>11188</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="7251">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>4258</versionId>
+          <value>Somalia</value>
+          <valueRefId>11188</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="11746" action="remove">
+      <generalInfo>
+        <identityId>5172</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="35372" refId="1550" datePublished="2010-04-13">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="8452" refId="91154">SOMALIA</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="4649" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="20371">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="5172">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ahmed Abdi</formattedFirstName>
+              <formattedLastName>AW-MOHAMED</formattedLastName>
+              <formattedFullName>AW-MOHAMED, Ahmed Abdi</formattedFullName>
+              <nameParts>
+                <namePart id="7887">
+                  <type refId="1521">First Name</type>
+                  <value>Ahmed Abdi</value>
+                </namePart>
+                <namePart id="7886">
+                  <type refId="1520">Last Name</type>
+                  <value>AW-MOHAMED</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12500">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14100">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Muktar Abdulrahim</formattedFirstName>
+              <formattedLastName>ABUZUBAIR</formattedLastName>
+              <formattedFullName>ABUZUBAIR, Muktar Abdulrahim</formattedFullName>
+              <nameParts>
+                <namePart id="20765">
+                  <type refId="1521">First Name</type>
+                  <value>Muktar Abdulrahim</value>
+                </namePart>
+                <namePart id="20764">
+                  <type refId="1520">Last Name</type>
+                  <value>ABUZUBAIR</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12501">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14101">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ahmed Abdi</formattedFirstName>
+              <formattedLastName>AW MOHAMMED</formattedLastName>
+              <formattedFullName>AW MOHAMMED, Ahmed Abdi</formattedFullName>
+              <nameParts>
+                <namePart id="20767">
+                  <type refId="1521">First Name</type>
+                  <value>Ahmed Abdi</value>
+                </namePart>
+                <namePart id="20766">
+                  <type refId="1520">Last Name</type>
+                  <value>AW MOHAMMED</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12502">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14102">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ahmed Abdi</formattedFirstName>
+              <formattedLastName>AW-MOHAMUD</formattedLastName>
+              <formattedFullName>AW-MOHAMUD, Ahmed Abdi</formattedFullName>
+              <nameParts>
+                <namePart id="20769">
+                  <type refId="1521">First Name</type>
+                  <value>Ahmed Abdi</value>
+                </namePart>
+                <namePart id="20768">
+                  <type refId="1520">Last Name</type>
+                  <value>AW-MOHAMUD</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12503">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14095">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Muktar Abdirahman</formattedFirstName>
+              <formattedLastName>ABU ZUBEYR</formattedLastName>
+              <formattedFullName>ABU ZUBEYR, Muktar Abdirahman</formattedFullName>
+              <nameParts>
+                <namePart id="20757">
+                  <type refId="1521">First Name</type>
+                  <value>Muktar Abdirahman</value>
+                </namePart>
+                <namePart id="20756">
+                  <type refId="1520">Last Name</type>
+                  <value>ABU ZUBEYR</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12504">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>true</isLowQuality>
+          <translations>
+            <translation id="14096">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Abu</formattedFirstName>
+              <formattedLastName>ZUBEYR</formattedLastName>
+              <formattedFullName>ZUBEYR, Abu</formattedFullName>
+              <nameParts>
+                <namePart id="20759">
+                  <type refId="1521">First Name</type>
+                  <value>Abu</value>
+                </namePart>
+                <namePart id="20758">
+                  <type refId="1520">Last Name</type>
+                  <value>ZUBEYR</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12505">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>true</isLowQuality>
+          <translations>
+            <translation id="14097">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>GODANE</formattedLastName>
+              <formattedFullName>GODANE</formattedFullName>
+              <nameParts>
+                <namePart id="20760">
+                  <type refId="1520">Last Name</type>
+                  <value>GODANE</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12506">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>true</isLowQuality>
+          <translations>
+            <translation id="14098">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>GODANI</formattedLastName>
+              <formattedFullName>GODANI</formattedFullName>
+              <nameParts>
+                <namePart id="20761">
+                  <type refId="1520">Last Name</type>
+                  <value>GODANI</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="12507">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>true</isLowQuality>
+          <translations>
+            <translation id="14099">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Shaykh</formattedFirstName>
+              <formattedLastName>MUKHTAR</formattedLastName>
+              <formattedFullName>MUKHTAR, Shaykh</formattedFullName>
+              <nameParts>
+                <namePart id="20763">
+                  <type refId="1521">First Name</type>
+                  <value>Shaykh</value>
+                </namePart>
+                <namePart id="20762">
+                  <type refId="1520">Last Name</type>
+                  <value>MUKHTAR</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="17753">
+          <translations>
+            <translation id="17473">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="7254">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>4374</versionId>
+          <value>10 Jul 1977</value>
+          <valueDate id="2170">
+            <fromDateBegin>1977-07-10</fromDateBegin>
+            <fromDateEnd>1977-07-10</fromDateEnd>
+            <toDateBegin>1977-07-10</toDateBegin>
+            <toDateEnd>1977-07-10</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="7256">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>4376</versionId>
+          <value>Somalia</value>
+          <valueRefId>11188</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="7255">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>4375</versionId>
+          <value>Hargeysa, Somalia</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="37526" action="remove">
+      <generalInfo>
+        <identityId>29150</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="39984" refId="1550" datePublished="2022-06-28">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="40511" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="30045" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="27046" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="58820">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="54990">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY ZAVOD IMENI PLANDINA</formattedLastName>
+              <formattedFullName>JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY ZAVOD IMENI PLANDINA</formattedFullName>
+              <nameParts>
+                <namePart id="101725">
+                  <type refId="1525">Entity Name</type>
+                  <value>Joint Stock Company Arzamassky Priborostroitelny Zavod Imeni Plandina</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="58821">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="54991">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JSC ARZAMASSKY PRIBOROSTROITELNY ZAVOD NAMED AFTER PLANDIN</formattedLastName>
+              <formattedFullName>JSC ARZAMASSKY PRIBOROSTROITELNY ZAVOD NAMED AFTER PLANDIN</formattedFullName>
+              <nameParts>
+                <namePart id="101726">
+                  <type refId="1525">Entity Name</type>
+                  <value>JSC Arzamassky Priborostroitelny Zavod Named After Plandin</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="58822">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="54992">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY FACTORY NAMED AFTER P. I. PLANDINA</formattedLastName>
+              <formattedFullName>JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY FACTORY NAMED AFTER P. I. PLANDINA</formattedFullName>
+              <nameParts>
+                <namePart id="101727">
+                  <type refId="1525">Entity Name</type>
+                  <value>Joint Stock Company Arzamassky Priborostroitelny Factory Named After P. I. Plandina</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="56263">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="47780">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="73983">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>50 Years of the Komsomola St., 8A</value>
+                </addressPart>
+                <addressPart id="73984">
+                  <type refId="1454">CITY</type>
+                  <value>Arzamas</value>
+                </addressPart>
+                <addressPart id="73986">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>607220</value>
+                </addressPart>
+                <addressPart id="73985">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Nizhny Novgorod Region</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="52428">
+          <type featureTypeId="646">Organization Established Date</type>
+          <versionId>50107</versionId>
+          <value>06 Sep 1993</value>
+          <valueDate id="72633">
+            <fromDateBegin>1993-09-06</fromDateBegin>
+            <fromDateEnd>1993-09-06</fromDateEnd>
+            <toDateBegin>1993-09-06</toDateBegin>
+            <toDateEnd>1993-09-06</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="73434">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>71093</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="26736">
+          <type refId="91761">Registration Number</type>
+          <name nameId="58820" nameTranslationId="54990">JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY ZAVOD IMENI PLANDINA</name>
+          <documentNumber>1025201334850</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+        <identityDocument id="26737">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="58820" nameTranslationId="54990">JOINT STOCK COMPANY ARZAMASSKY PRIBOROSTROITELNY ZAVOD IMENI PLANDINA</name>
+          <documentNumber>5243001742</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+    <entity id="49463" action="remove">
+      <generalInfo>
+        <identityId>41079</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="51994" refId="1550" datePublished="2024-06-12">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="52954" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="42028" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="39329" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="77153">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="76069">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT STOCK COMPANY POLEMA</formattedLastName>
+              <formattedFullName>JOINT STOCK COMPANY POLEMA</formattedFullName>
+              <nameParts>
+                <namePart id="130682">
+                  <type refId="1525">Entity Name</type>
+                  <value>JOINT STOCK COMPANY POLEMA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+            <translation id="76070">
+              <isPrimary>false</isPrimary>
+              <script refId="20107">Cyrillic</script>
+              <formattedLastName>АКЦИОНЕРНОЕ ОБЩЕСТВО ПОЛЕМА</formattedLastName>
+              <formattedFullName>АКЦИОНЕРНОЕ ОБЩЕСТВО ПОЛЕМА</formattedFullName>
+              <nameParts>
+                <namePart id="130683">
+                  <type refId="1525">Entity Name</type>
+                  <value>Акционерное Общество Полема</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="74597">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="60188">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="100372">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Building 3</value>
+                </addressPart>
+                <addressPart id="100373">
+                  <type refId="1452">ADDRESS2</type>
+                  <value>Przhevalskovo Street</value>
+                </addressPart>
+                <addressPart id="100374">
+                  <type refId="1454">CITY</type>
+                  <value>Tula</value>
+                </addressPart>
+                <addressPart id="100375">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>300016</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="72547">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>70226</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="40791">
+          <type refId="91761">Registration Number</type>
+          <name nameId="77153" nameTranslationId="76069">JOINT STOCK COMPANY POLEMA</name>
+          <documentNumber>1027100684050</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+        <identityDocument id="40792">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="77153" nameTranslationId="76069">JOINT STOCK COMPANY POLEMA</name>
+          <documentNumber>7105008070</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+    <entity id="51149" action="remove">
+      <generalInfo>
+        <identityId>42735</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="53691" refId="1550" datePublished="2024-10-30">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="54740" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="43722" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="41076" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="80194">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="79532">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>SPECIAL SYSTEMS PHOTONICS LLC</formattedLastName>
+              <formattedFullName>SPECIAL SYSTEMS PHOTONICS LLC</formattedFullName>
+              <nameParts>
+                <namePart id="135454">
+                  <type refId="1525">Entity Name</type>
+                  <value>SPECIAL SYSTEMS PHOTONICS LLC</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="77748">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="61987">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="105884">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>D. 64, lit. e, pomeshch 2-n, pr-kt Bolshoi Sampsonievskii, office 706</value>
+                </addressPart>
+                <addressPart id="105885">
+                  <type refId="1454">CITY</type>
+                  <value>Saint Petersburg</value>
+                </addressPart>
+                <addressPart id="105886">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>194044</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="80217">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>77856</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="43288">
+          <type refId="91761">Registration Number</type>
+          <name nameId="80194" nameTranslationId="79532">SPECIAL SYSTEMS PHOTONICS LLC</name>
+          <documentNumber>1167847155068</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+        <identityDocument id="43290">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="80194" nameTranslationId="79532">SPECIAL SYSTEMS PHOTONICS LLC</name>
+          <documentNumber>7802570752</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+    <entity id="8264" action="remove">
+      <generalInfo>
+        <identityId>4522</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="35373" refId="1550" datePublished="2004-06-04">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="3417" refId="211">SDGT</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="4901" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="19721">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="4522">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan Abdullah Hersi</formattedFirstName>
+              <formattedLastName>AL-TURKI</formattedLastName>
+              <formattedFullName>AL-TURKI, Hassan Abdullah Hersi</formattedFullName>
+              <nameParts>
+                <namePart id="6935">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan Abdullah Hersi</value>
+                </namePart>
+                <namePart id="6934">
+                  <type refId="1520">Last Name</type>
+                  <value>AL-TURKI</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="6472">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="13312">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hassan</formattedFirstName>
+              <formattedLastName>AL-TURKI</formattedLastName>
+              <formattedFullName>AL-TURKI, Hassan</formattedFullName>
+              <nameParts>
+                <namePart id="19593">
+                  <type refId="1521">First Name</type>
+                  <value>Hassan</value>
+                </namePart>
+                <namePart id="19592">
+                  <type refId="1520">Last Name</type>
+                  <value>AL-TURKI</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="7759">
+          <translations>
+            <translation id="15547">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="2650">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>3620</versionId>
+          <value>circa 1944</value>
+          <valueDate id="1864">
+            <fromDateBegin>1944-01-01</fromDateBegin>
+            <fromDateEnd>1944-01-01</fromDateEnd>
+            <toDateBegin>1944-12-31</toDateBegin>
+            <toDateEnd>1944-12-31</toDateEnd>
+            <isApproximate>true</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="2651">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>3621</versionId>
+          <value>Ogaden Region, Ethiopia</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="86216">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>83835</versionId>
+          <value>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</value>
+          <valueRefId>92084</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="36065" action="remove">
+      <generalInfo>
+        <identityId>27689</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="38406" refId="1550" datePublished="2022-04-07">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="39021" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="28483" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="25565" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="56865">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="52578">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT STOCK COMPANY SHIPREPAIRING CENTER ZVYOZDOCHKA</formattedLastName>
+              <formattedFullName>JOINT STOCK COMPANY SHIPREPAIRING CENTER ZVYOZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="97389">
+                  <type refId="1525">Entity Name</type>
+                  <value>Joint Stock Company Shiprepairing Center Zvyozdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="56868">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="52581">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>SHIPREPAIRING CENTER ZVYOZDOCHKA</formattedLastName>
+              <formattedFullName>SHIPREPAIRING CENTER ZVYOZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="97392">
+                  <type refId="1525">Entity Name</type>
+                  <value>Shiprepairing Center Zvyozdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="56869">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="52582">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT-STOCK COMPANY TSS ZVEZDOCHKA</formattedLastName>
+              <formattedFullName>JOINT-STOCK COMPANY TSS ZVEZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="97393">
+                  <type refId="1525">Entity Name</type>
+                  <value>Joint-Stock Company TSS Zvezdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="56870">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="52583">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>SC ZVYOZDOCHKA</formattedLastName>
+              <formattedFullName>SC ZVYOZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="97394">
+                  <type refId="1525">Entity Name</type>
+                  <value>SC Zvyozdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="56871">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="52584">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JSC CENTER SUDOREMONTA ZVEZDOCHKA</formattedLastName>
+              <formattedFullName>JSC CENTER SUDOREMONTA ZVEZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="97395">
+                  <type refId="1525">Entity Name</type>
+                  <value>JSC Center Sudoremonta Zvezdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+            <translation id="52585">
+              <isPrimary>false</isPrimary>
+              <script refId="20107">Cyrillic</script>
+              <formattedLastName>АО ЦЕНТР СУДОРЕМОНТА ЗВЕЗДОЧКА</formattedLastName>
+              <formattedFullName>АО ЦЕНТР СУДОРЕМОНТА ЗВЕЗДОЧКА</formattedFullName>
+              <nameParts>
+                <namePart id="97396">
+                  <type refId="1525">Entity Name</type>
+                  <value>АО Центр Судоремонта Звездочка</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="57467">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="53256">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>JOINT-STOCK COMPANY SHIP REPAIR CENTER ZVEZDOCHKA</formattedLastName>
+              <formattedFullName>JOINT-STOCK COMPANY SHIP REPAIR CENTER ZVEZDOCHKA</formattedFullName>
+              <nameParts>
+                <namePart id="98389">
+                  <type refId="1525">Entity Name</type>
+                  <value>Joint-Stock Company Ship Repair Center Zvezdochka</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="54234">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="46400">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="72119">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>12 Mashinostroiteley Passage</value>
+                </addressPart>
+                <addressPart id="72120">
+                  <type refId="1454">CITY</type>
+                  <value>Severodvinsk</value>
+                </addressPart>
+                <addressPart id="72122">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>164500</value>
+                </addressPart>
+                <addressPart id="72121">
+                  <type refId="1455">STATE/PROVINCE</type>
+                  <value>Arkhangelsk Region</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="49458">
+          <type featureTypeId="646">Organization Established Date</type>
+          <versionId>47157</versionId>
+          <value>12 Nov 2008</value>
+          <valueDate id="68987">
+            <fromDateBegin>2008-11-12</fromDateBegin>
+            <fromDateEnd>2008-11-12</fromDateEnd>
+            <toDateBegin>2008-11-12</toDateBegin>
+            <toDateEnd>2008-11-12</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="73971">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>71630</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="25451">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="56865" nameTranslationId="52578">JOINT STOCK COMPANY SHIPREPAIRING CENTER ZVYOZDOCHKA</name>
+          <documentNumber>2902060361</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+      <relationships>
+        <relationship id="12962">
+          <type refId="91725">Leader or official of</type>
+          <relatedEntity entityId="16886">JOINT STOCK COMPANY UNITED SHIPBUILDING CORPORATION</relatedEntity>
+        </relationship>
+      </relationships>
+    </entity>
+    <entity id="48745" action="remove">
+      <generalInfo>
+        <identityId>40369</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="51284" refId="1550" datePublished="2024-05-01">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="52228" refId="92042">RUSSIA-EO14024</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="41330" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="38618" refId="92049">Executive Order 14024 (Russia)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="75871">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="74622">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>CSOFT DEVELOPMENT</formattedLastName>
+              <formattedFullName>CSOFT DEVELOPMENT</formattedFullName>
+              <nameParts>
+                <namePart id="128944">
+                  <type refId="1525">Entity Name</type>
+                  <value>CSOFT DEVELOPMENT</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="73270">
+          <country refId="11171">Russia</country>
+          <translations>
+            <translation id="59424">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="98239">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Ul. Boitsovaya D. 17, K. 3, Pomeshch. 12 Komnatad 3B</value>
+                </addressPart>
+                <addressPart id="98240">
+                  <type refId="1454">CITY</type>
+                  <value>Moscow</value>
+                </addressPart>
+                <addressPart id="98241">
+                  <type refId="1456">POSTAL CODE</type>
+                  <value>107150</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="71262">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>68941</versionId>
+          <value>See Section 11 of Executive Order 14024.</value>
+          <valueRefId>92764</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="39782">
+          <type refId="91761">Registration Number</type>
+          <name nameId="75871" nameTranslationId="74622">CSOFT DEVELOPMENT</name>
+          <documentNumber>1067746335711</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+        <identityDocument id="39783">
+          <type refId="1596">Tax ID No.</type>
+          <name nameId="75871" nameTranslationId="74622">CSOFT DEVELOPMENT</name>
+          <documentNumber>7722570620</documentNumber>
+          <isValid>true</isValid>
+          <issuingCountry refId="11171">Russia</issuingCountry>
+        </identityDocument>
+      </identityDocuments>
+    </entity>
+    <entity id="52293" action="remove">
+      <generalInfo>
+        <identityId>43880</identityId>
+        <entityType refId="601">Entity</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="54856" refId="1550" datePublished="2024-12-16">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="56319" refId="91031">NPWMD</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="44886" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="42648" refId="1811">Executive Order 13382 (Non-proliferation)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="81903">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81497">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU</formattedLastName>
+              <formattedFullName>SECOND ACADEMY OF NATURAL SCIENCES FOREIGN AFFAIRS BUREAU</formattedFullName>
+              <nameParts>
+                <namePart id="137969">
+                  <type refId="1525">Entity Name</type>
+                  <value>Second Academy of Natural Sciences Foreign Affairs Bureau</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81904">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81498">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>KOREA KURYONGGANG TRADING CORPORATION</formattedLastName>
+              <formattedFullName>KOREA KURYONGGANG TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137970">
+                  <type refId="1525">Entity Name</type>
+                  <value>Korea Kuryonggang Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81905">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81499">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>RYUNGSONG TRADING CORPORATION</formattedLastName>
+              <formattedFullName>RYUNGSONG TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137971">
+                  <type refId="1525">Entity Name</type>
+                  <value>Ryungsong Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81906">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81500">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>RYUNGSENG TRADING CORPORATION</formattedLastName>
+              <formattedFullName>RYUNGSENG TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137972">
+                  <type refId="1525">Entity Name</type>
+                  <value>Ryungseng Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81907">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81501">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>RYUNG SENG TRADING CORPORATION</formattedLastName>
+              <formattedFullName>RYUNG SENG TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137973">
+                  <type refId="1525">Entity Name</type>
+                  <value>Ryung Seng Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81908">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81502">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>KOREA TANGUN TRADING CORPORATION</formattedLastName>
+              <formattedFullName>KOREA TANGUN TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137974">
+                  <type refId="1525">Entity Name</type>
+                  <value>Korea Tangun Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81909">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81503">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>KOREA KUWOLSAN TRADING CORPORATION</formattedLastName>
+              <formattedFullName>KOREA KUWOLSAN TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137975">
+                  <type refId="1525">Entity Name</type>
+                  <value>Korea Kuwolsan Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="81910">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81504">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>KOREA RYENHAP 2 TRADING CORPORATION</formattedLastName>
+              <formattedFullName>KOREA RYENHAP 2 TRADING CORPORATION</formattedFullName>
+              <nameParts>
+                <namePart id="137976">
+                  <type refId="1525">Entity Name</type>
+                  <value>Korea Ryenhap 2 Trading Corporation</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="79875">
+          <country refId="11120">Korea, North</country>
+          <translations>
+            <translation id="63010">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="109190">
+                  <type refId="1454">CITY</type>
+                  <value>Pyongyang</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="83670">
+          <type featureTypeId="504">Secondary sanctions risk:</type>
+          <versionId>81309</versionId>
+          <value>North Korea Sanctions Regulations, sections 510.201 and 510.210</value>
+          <valueRefId>91762</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="83850">
+          <type featureTypeId="826">Target Type</type>
+          <versionId>81489</versionId>
+          <value>Government Entity</value>
+          <valueRefId>92062</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="83671">
+          <type featureTypeId="626">Transactions Prohibited For Persons Owned or Controlled By U.S. Financial Institutions:</type>
+          <versionId>81310</versionId>
+          <value>North Korea Sanctions Regulations section 510.214</value>
+          <valueRefId>91905</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="6863" action="remove">
+      <generalInfo>
+        <identityId>2995</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="2995" refId="1550" datePublished="2001-06-01">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="2167" refId="203">SDNTK</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="6274" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="18194">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="2995">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ismael</formattedFirstName>
+              <formattedLastName>HIGUERA GUERRERO</formattedLastName>
+              <formattedFullName>HIGUERA GUERRERO, Ismael</formattedFullName>
+              <nameParts>
+                <namePart id="4711">
+                  <type refId="1521">First Name</type>
+                  <value>Ismael</value>
+                </namePart>
+                <namePart id="4710">
+                  <type refId="1520">Last Name</type>
+                  <value>HIGUERA GUERRERO</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="4890">
+          <translations>
+            <translation id="1288">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="1200">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>2673</versionId>
+          <value>17 Mar 1961</value>
+          <valueDate id="1343">
+            <fromDateBegin>1961-03-17</fromDateBegin>
+            <fromDateEnd>1961-03-17</fromDateEnd>
+            <toDateBegin>1961-03-17</toDateBegin>
+            <toDateEnd>1961-03-17</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="1201">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>2674</versionId>
+          <value>Mexico</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="6706" action="remove">
+      <generalInfo>
+        <identityId>3042</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="3042" refId="1550" datePublished="2000-06-01">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="2091" refId="203">SDNTK</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="7448" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="18241">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="3042">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ramon Eduardo</formattedFirstName>
+              <formattedLastName>ARELLANO FELIX</formattedLastName>
+              <formattedFullName>ARELLANO FELIX, Ramon Eduardo</formattedFullName>
+              <nameParts>
+                <namePart id="4778">
+                  <type refId="1521">First Name</type>
+                  <value>Ramon Eduardo</value>
+                </namePart>
+                <namePart id="4777">
+                  <type refId="1520">Last Name</type>
+                  <value>ARELLANO FELIX</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="4412">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14317">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Gilberto</formattedFirstName>
+              <formattedLastName>COMACHO RODRIGUES</formattedLastName>
+              <formattedFullName>COMACHO RODRIGUES, Gilberto</formattedFullName>
+              <nameParts>
+                <namePart id="21130">
+                  <type refId="1521">First Name</type>
+                  <value>Gilberto</value>
+                </namePart>
+                <namePart id="21129">
+                  <type refId="1520">Last Name</type>
+                  <value>COMACHO RODRIGUES</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="4413">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="14318">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ramon</formattedFirstName>
+              <formattedLastName>TORRES MENDEZ</formattedLastName>
+              <formattedFullName>TORRES MENDEZ, Ramon</formattedFullName>
+              <nameParts>
+                <namePart id="21132">
+                  <type refId="1521">First Name</type>
+                  <value>Ramon</value>
+                </namePart>
+                <namePart id="21131">
+                  <type refId="1520">Last Name</type>
+                  <value>TORRES MENDEZ</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="4634">
+          <translations>
+            <translation id="1437">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="1150">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>2697</versionId>
+          <value>31 Aug 1964</value>
+          <valueDate id="1361">
+            <fromDateBegin>1964-08-31</fromDateBegin>
+            <fromDateEnd>1964-08-31</fromDateEnd>
+            <toDateBegin>1964-08-31</toDateBegin>
+            <toDateEnd>1964-08-31</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="1151">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>2698</versionId>
+          <value>Mexico</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="9639" action="remove">
+      <generalInfo>
+        <identityId>1978</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="14464" refId="91512" datePublished="2014-10-10">Consolidated List</sanctionsList>
+        <sanctionsList id="14296" refId="91243" datePublished="2006-04-12">Non-SDN Palestinian Legislative Council List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="6243" refId="91055">NS-PLC</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="3401" refId="1706">Reject</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="3770" refId="91262">General License 4 Under EO 13224 (Terrorism)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="17177">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="1978">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ismail Abdul Salah</formattedFirstName>
+              <formattedLastName>HANIYA</formattedLastName>
+              <formattedFullName>HANIYA, Ismail Abdul Salah</formattedFullName>
+              <nameParts>
+                <namePart id="38252">
+                  <type refId="1521">First Name</type>
+                  <value>Ismail Abdul Salah</value>
+                </namePart>
+                <namePart id="38251">
+                  <type refId="1520">Last Name</type>
+                  <value>HANIYA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="9150">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="10142">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ismail</formattedFirstName>
+              <formattedLastName>HANIYA</formattedLastName>
+              <formattedFullName>HANIYA, Ismail</formattedFullName>
+              <nameParts>
+                <namePart id="15033">
+                  <type refId="1521">First Name</type>
+                  <value>Ismail</value>
+                </namePart>
+                <namePart id="15032">
+                  <type refId="1520">Last Name</type>
+                  <value>HANIYA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+        <name id="9151">
+          <isPrimary>false</isPrimary>
+          <aliasType refId="1400">A.K.A.</aliasType>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="10143">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Ismaeel</formattedFirstName>
+              <formattedLastName>HANIYYA</formattedLastName>
+              <formattedFullName>HANIYYA, Ismaeel</formattedFullName>
+              <nameParts>
+                <namePart id="15035">
+                  <type refId="1521">First Name</type>
+                  <value>Ismaeel</value>
+                </namePart>
+                <namePart id="15034">
+                  <type refId="1520">Last Name</type>
+                  <value>HANIYYA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="12812">
+          <translations>
+            <translation id="8253">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="4696">
+          <type featureTypeId="8">Birthdate</type>
+          <versionId>1610</versionId>
+          <value>1962</value>
+          <valueDate id="756">
+            <fromDateBegin>1962-01-01</fromDateBegin>
+            <fromDateEnd>1962-01-01</fromDateEnd>
+            <toDateBegin>1962-12-31</toDateBegin>
+            <toDateEnd>1962-12-31</toDateEnd>
+            <isApproximate>false</isApproximate>
+            <isDateRange>false</isDateRange>
+          </valueDate>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="4697">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>1611</versionId>
+          <value>Shati</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+    <entity id="52327" action="remove">
+      <generalInfo>
+        <identityId>43914</identityId>
+        <entityType refId="602">Vessel</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="54890" refId="1550" datePublished="2024-12-19">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="56362" refId="91869">IRAN-EO13846</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="44920" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <legalAuthorities>
+        <legalAuthority id="42691" refId="91784">Executive Order 13846 (Iran)</legalAuthority>
+      </legalAuthorities>
+      <names>
+        <name id="81970">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="81568">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedLastName>TASCA</formattedLastName>
+              <formattedFullName>TASCA</formattedFullName>
+              <nameParts>
+                <namePart id="138078">
+                  <type refId="1526">Vessel Name</type>
+                  <value>TASCA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="79941" />
+      </addresses>
+      <features>
+        <feature id="83782">
+          <type featureTypeId="1">Vessel Call Sign</type>
+          <versionId>81421</versionId>
+          <value>3E2647</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="83783">
+          <type featureTypeId="3">Vessel Flag</type>
+          <versionId>81422</versionId>
+          <value>Panama</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="83784">
+          <type featureTypeId="2">VESSEL TYPE</type>
+          <versionId>81423</versionId>
+          <value>Crude Oil Tanker</value>
+          <valueRefId>91274</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+      <identityDocuments>
+        <identityDocument id="45297">
+          <type refId="91264">MMSI</type>
+          <name nameId="81970" nameTranslationId="81568">TASCA</name>
+          <documentNumber>352002494</documentNumber>
+          <isValid>true</isValid>
+        </identityDocument>
+        <identityDocument id="45296">
+          <type refId="1626">Vessel Registration Identification</type>
+          <name nameId="81970" nameTranslationId="81568">TASCA</name>
+          <documentNumber>IMO 9313149</documentNumber>
+          <isValid>true</isValid>
+        </identityDocument>
+      </identityDocuments>
+      <relationships>
+        <relationship id="21264">
+          <type refId="92122">Property in the interest of</type>
+          <relatedEntity entityId="52325">BRECALIN HONG KONG CO LTD</relatedEntity>
+        </relationship>
+      </relationships>
+    </entity>
+    <entity id="8349" action="remove">
+      <generalInfo>
+        <identityId>4516</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="4516" refId="1550" datePublished="2004-07-30">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="3500" refId="1001">IRAQ2</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="6541" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="19715">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="4516">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hachim K.</formattedFirstName>
+              <formattedLastName>ATIA</formattedLastName>
+              <formattedFullName>ATIA, Hachim K.</formattedFullName>
+              <nameParts>
+                <namePart id="6926">
+                  <type refId="1521">First Name</type>
+                  <value>Hachim K.</value>
+                </namePart>
+                <namePart id="6925">
+                  <type refId="1520">Last Name</type>
+                  <value>ATIA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="8218">
+          <country refId="11110">Iraq</country>
+          <translations>
+            <translation id="5341">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="10649">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Hay Al-Adil Mahala-645, Zukak-8, No.-39</value>
+                </addressPart>
+                <addressPart id="10650">
+                  <type refId="1454">CITY</type>
+                  <value>Baghdad</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+    </entity>
+    <entity id="8350" action="remove">
+      <generalInfo>
+        <identityId>4517</identityId>
+        <entityType refId="600">Individual</entityType>
+      </generalInfo>
+      <sanctionsLists>
+        <sanctionsList id="4517" refId="1550" datePublished="2004-07-30">SDN List</sanctionsList>
+      </sanctionsLists>
+      <sanctionsPrograms>
+        <sanctionsProgram id="3501" refId="1001">IRAQ2</sanctionsProgram>
+      </sanctionsPrograms>
+      <sanctionsTypes>
+        <sanctionsType id="5581" refId="1705">Block</sanctionsType>
+      </sanctionsTypes>
+      <names>
+        <name id="19716">
+          <isPrimary>true</isPrimary>
+          <isLowQuality>false</isLowQuality>
+          <translations>
+            <translation id="4517">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <formattedFirstName>Hachim K.</formattedFirstName>
+              <formattedLastName>ATIA</formattedLastName>
+              <formattedFullName>ATIA, Hachim K.</formattedFullName>
+              <nameParts>
+                <namePart id="6928">
+                  <type refId="1521">First Name</type>
+                  <value>Hachim K.</value>
+                </namePart>
+                <namePart id="6927">
+                  <type refId="1520">Last Name</type>
+                  <value>ATIA</value>
+                </namePart>
+              </nameParts>
+            </translation>
+          </translations>
+        </name>
+      </names>
+      <addresses>
+        <address id="8219">
+          <country refId="11110">Iraq</country>
+          <translations>
+            <translation id="5342">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="10651">
+                  <type refId="1451">ADDRESS1</type>
+                  <value>Lane 15, Area 902, Hai Al-Wahda</value>
+                </addressPart>
+                <addressPart id="10652">
+                  <type refId="1454">CITY</type>
+                  <value>Baghdad</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+    </entity>
+    <entity id="2678">
+      <addresses>
+        <address id="1836" action="remove">
+          <translations>
+            <translation id="5228">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+            </translation>
+          </translations>
+        </address>
+        <address id="89222" action="add">
+          <translations>
+            <translation id="68292">
+              <isPrimary>true</isPrimary>
+              <script refId="20122">Latin</script>
+              <addressParts>
+                <addressPart id="123152">
+                  <type refId="1450">REGION</type>
+                  <value>Gaza</value>
+                </addressPart>
+              </addressParts>
+            </translation>
+          </translations>
+        </address>
+      </addresses>
+      <features>
+        <feature id="1006">
+          <value action="update" oldValue="1946">20 Dec 1950</value>
+          <valueDate id="1816">
+            <fromDateBegin action="update" oldValue="1946-01-01">1950-12-20</fromDateBegin>
+            <fromDateEnd action="update" oldValue="1946-01-01">1950-12-20</fromDateEnd>
+            <toDateBegin action="update" oldValue="1946-12-31">1950-12-20</toDateBegin>
+            <toDateEnd action="update" oldValue="1946-12-31">1950-12-20</toDateEnd>
+          </valueDate>
+        </feature>
+        <feature id="99144" action="add">
+          <type featureTypeId="224">Gender</type>
+          <versionId>96699</versionId>
+          <value>Male</value>
+          <valueRefId>91526</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="99146" action="add">
+          <type featureTypeId="10">Nationality Country</type>
+          <versionId>96701</versionId>
+          <value>Palestinian</value>
+          <valueRefId>91021</valueRefId>
+          <isPrimary>true</isPrimary>
+        </feature>
+        <feature id="99145" action="add">
+          <type featureTypeId="9">Place of Birth</type>
+          <versionId>96700</versionId>
+          <value>Jabaliyah, Gaza Strip</value>
+          <isPrimary>true</isPrimary>
+        </feature>
+      </features>
+    </entity>
+  </entities>
+</sanctionsData>
