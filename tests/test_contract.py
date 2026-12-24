@@ -47,7 +47,7 @@ def test_a_removal_is_stored_with_its_neighbours(desk):
         desk.web(whole, changes)
         assert desk.vm.run_validator() is False
     changed, added = ORBITAL.removed(action=""), ORBITAL.removed(action=' action="add"')
-    for whole, changes, why in ((the_list(ORBITAL), FILE, "STILL_LISTED"), (GONE, change_file(changed), "NOT_IN_FILE"), (GONE, change_file(added), "NOT_IN_FILE"), (GONE, change_file(ORBITAL.but(number="7000")), "NOT_IN_FILE"),
+    for whole, changes, why in ((the_list(ORBITAL.but(kind="Vessel")), FILE, "OTHER_TYPE"), (GONE, change_file(changed), "NOT_IN_FILE"), (GONE, change_file(added), "NOT_IN_FILE"), (GONE, change_file(ORBITAL.but(number="7000")), "NOT_IN_FILE"),
                                 (GONE, change_file(ORBITAL, changed), "NOT_IN_FILE"), (GONE, change_file(ORBITAL.removed(lists=("Consolidated List",))), "NOT_SDN"), (GONE, change_file(ORBITAL.but(kind="Vessel")), "OTHER_TYPE"),
                                 (GONE, change_file(ORBITAL, date="2026-12-24"), "OLD_LIST"), (the_list(date="12/22/2026"), FILE, "OLD_LIST"), (GONE, "blocked", "LAYOUT"), (GONE, FILE[:-1], "LAYOUT"), (GONE, None, "FETCH"), (None, FILE, "FETCH"),
                                 (GONE.replace("<sdnEntry>", "<sdnentry>", 1), FILE, "LAYOUT"), (GONE, change_file(ORBITAL.but(name="\u041e\u0420\u0411\u0418\u0422\u0410", aka=())), "TOO_FEW")):
@@ -140,10 +140,49 @@ def test_what_ends_a_release(desk):
     desk.check(the_list(ORBITAL))
     assert desk.payment() == ("HOLD", "LISTED_AGAIN") and desk.missing(hold) == ["NOT_READ_AS_REMOVED"]
     refused(lambda: desk.removal(GONE, change_file(ORBITAL, date="2026-12-20")), "look for a later change file")
+    assert desk.payment() == ("HOLD", "LISTED_AGAIN")
     desk.removal(GONE, FILE.replace("2026-12-22", "2026-12-23"))
     assert desk.missing(hold) == ["NOT_READ_TWICE_24_HOURS_APART"]                      # the 24 hours start again
     desk.removal(the_list(twin), FILE.replace("2026-12-22", "2026-12-23"))
     assert "MODEL_SAYS_SAME:70002" in desk.missing(hold)                                # and the model's SAME was not forgotten
+
+
+def test_a_hold_does_not_become_released_by_itself(desk):
+    """A new neighbour ends the release for good, also when the next reading does not have it any more."""
+    hold = ready(desk)
+    desk.release(hold)
+    desk.removal(the_list(ORBITAL.but(number="70002", rows=())), FILE)
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == ["SAME_NUMBER:70002"]
+    desk.removal(GONE, FILE)
+    assert desk.payment() == ("HOLD", "NEW_NEIGHBOUR") and desk.missing(hold) == []
+    desk.release(hold)
+    assert desk.payment() == ("RELEASED", "RELEASED")
+    desk.removal(GONE, FILE)
+    assert desk.payment() == ("RELEASED", "RELEASED")
+
+
+def test_a_reading_that_finds_the_entry_on_the_list(desk):
+    hold = ready(desk)
+    desk.release(hold)
+    r = desk.removal(the_list(ORBITAL), FILE)                                           # back on the list: stored as check() does
+    assert r["outcome"] == "LISTED_CYBER" and desk.vm.run_validator() is True and desk.c.get_fact(r["fact_id"])["record"]["number"] == "70001"
+    assert desk.payment() == ("HOLD", "LISTED_AGAIN") and desk.missing(hold) == ["NOT_READ_AS_REMOVED"]
+    desk.web(GONE, FILE)
+    assert desk.vm.run_validator() is False
+
+
+def test_change_files_and_lists_in_the_wrong_order(desk):
+    """An older change file about the same entry, a list from before the last one, and a list with a wrong date in the future."""
+    day = lambda d: FILE.replace("2026-12-22", d)
+    desk.removal(GONE, day("2026-12-21"), publication="1129")
+    desk.removal(GONE, day("2026-12-22"), publication="1131")
+    for d, publication in (("2026-12-21", "1129"), ("2026-12-22", "1130"), ("2026-12-22", "999"), ("2026-12-21", "1132")):
+        refused(lambda: desk.removal(GONE, day(d), publication=publication), "change file 1131 removed this entry later")
+    assert desk.removal(GONE, day("2026-12-22"), publication="1131")["fact_id"] == 3 and desk.removal(GONE, day("2026-12-23"), publication="1132")["fact_id"] == 4
+    refused(lambda: desk.removal(the_list(date="12/25/2026"), FILE, publication="1132", at=D23), "FUTURE_LIST")
+    refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2027")), "FUTURE_LIST")
+    assert desk.c.totals()["newest_list"] == "2026-12-23" and desk.check(the_list(ORBITAL, date="12/24/2026"))["list_date"] == "2026-12-24"
+    refused(lambda: desk.check(the_list(ORBITAL, date="12/23/2026")), "OLD_LIST")
 
 
 def test_a_neighbour_that_was_called_the_same_is_always_shown(desk):
@@ -178,7 +217,7 @@ def test_ask_model(desk):
 
 def test_open_hold(desk):
     fact = desk.check(LISTED)["fact_id"]
-    for name in ("ORBITAL QUARTZ", "", "ORBITAL QUARTZ TRADING LTD", None, 5, "QUARTZ ORBITAL TRADING", "x" * 400):
+    for name in ("ORBITAL QUARTZ", "", "...", "ORBITAL QUARTZ TRADING LTD", None, 5, "QUARTZ ORBITAL TRADING", "x" * 400):
         refused(lambda: desk.open(fact, name=name), "not one of the names")
     refused(lambda: desk.open(fact, person=desk.payer), "another account")
     for bad in ("0x0", "0x" + "0" * 40, "", "0x" + "g" * 40):
@@ -187,16 +226,20 @@ def test_open_hold(desk):
         refused(lambda: desk.open(fact, ref), "payment_ref is")
     for bad in (0, 2, -1, True, "1"):
         refused(lambda: desk.open(bad), "no fact with this number")
+    company = desk.check(the_list(ORBITAL.but(number="70005", name="UNIVISA S.A.", aka=("AL-TURKI O'NEIL",)), date="12/21/2026"), "70005")["fact_id"]
+    for i, name in enumerate(("UNIVISA SA", "univisa s.a.", "Univisa, S. A.", "ALTURKI ONEIL", "AL TURKI O NEIL")):
+        desk.open(company, f"other {i}", name=name)
+    refused(lambda: desk.open(company, name="UNIVISA"), "not one of the names")
     hold = desk.open(fact, name="  orbital quartz ltd. ")
     assert desk.c.get_hold(hold)["name"] == "ORBITAL QUARTZ LTD" and desk.payment() == ("HOLD", "OPEN") and desk.payment("invoice 2") == ("NO_HOLD", "NO_HOLD")
     refused(lambda: desk.open(fact), "used this payment_ref before")
     gone = desk.removal(GONE, FILE)["fact_id"]
-    assert desk.open(gone, "invoice 2") == 2                                            # a hold can also begin with a removal
+    assert desk.open(gone, "invoice 2") == 7                                            # a hold can also begin with a removal
     asked = desk.ask()["fact_id"]
     refused(lambda: desk.open(asked, "invoice 3"), "a hold needs")
     for who in (desk.payer, desk.other):
         refused(lambda: desk.keep(hold, who), "only the person named")
-    for bad in (0, 3, True, "1"):
+    for bad in (0, 8, True, "1"):
         refused(lambda: desk.c.get_hold(bad), "no hold with this number")
     refused(lambda: desk.c.payment("0x12", "invoice 1"), "0x address")
 
@@ -229,6 +272,6 @@ def test_views(desk):
     assert [(x["id"], x["outcome"]) for x in h] == [(1, "LISTED_CYBER"), (2, "REMOVED"), (3, "MODEL_OPEN")] and h[1]["publication"] == "1130"
     assert [x["id"] for x in desk.c.history("70001", 1, 1)] == [2] and desk.c.history("5", 0, 50) == [] and desk.c.history("70001", -5, 2)[0]["id"] == 1
     e = desk.c.entry("70001")
-    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "same": {}}
+    assert (e["listed"]["fact"], e["first"]["fact"], e["last"]["fact"], e["same"]) == (1, 2, 2, {}) and desk.c.entry("5") == {"listed": None, "first": None, "last": None, "changed": 0, "same": {}}
     r = desk.c.get_rules()
     assert "SAME_NUMBER" in r and "limits" in r

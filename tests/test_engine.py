@@ -80,7 +80,8 @@ def test_a_damaged_list_is_never_used(E):
 
 
 def test_words_and_numbers(E):
-    for name, want in (("AL-ZAWAHIRI, Dr. Ayman", ("al", "zawahiri", "dr", "ayman")), ("Sm\u00f8rg\u00e5s \u0141\u00f3d\u017a", ("smorgas", "lodz")), ("'ABD AL-RAHMAN", ("abd", "al", "rahman")), ("S.A. DE C.V.", ("s", "a", "de", "c", "v")), ("...", ())):
+    for name, want in (("AL-ZAWAHIRI, Dr. Ayman", ("al", "zawahiri", "dr", "ayman")), ("KIM, Myo'ng-Ch\u2019o'l", ("kim", "myong", "chol")), ("O'NEIL", ("oneil",)), ("J.P. Morgan & Co.,Ltd", ("jp", "morgan", "co", "ltd")),
+                       ("K.Kim", ("k", "kim")), ("S. A.", ("s", "a")), ("CO.LTD", ("co", "ltd")), ("UNIVISA S.A", ("univisa", "sa")), ("NO. 3.5", ("no", "3", "5")), ("P.J.S.C.", ("pjsc",)), ("Sm\u00f8rg\u00e5s \u0141\u00f3d\u017a", ("smorgas", "lodz")), ("'ABD AL-RAHMAN", ("abd", "al", "rahman")), ("S.A. DE C.V.", ("sa", "de", "cv")), ("...", ())):
         assert E.words(name) == want
     assert E.letters("77-123456 / B") == E.letters("77123456b") == "77123456b" and E.letters("IMO 9313149") == "imo9313149"
     assert E.numbers_in("7006, 11743,9") == ["7006", "11743", "9"] and E.numbers_in("7006") == ["7006"]
@@ -124,14 +125,32 @@ def test_scores(E):
         assert not rare or s[number] == max(s.values()) or s[number] > 60
         for n in names:                                                                          # the order of the words does not matter, and the two names can change places
             m = tuple(rnd.sample(n, len(n)))
-            size = sum(N.own(w) for w in sorted(set(m)))
-            assert N.score(sorted(set(n)), size, m) == N.score(sorted(set(m)), size, n)
+            weights = {w: N.own(w) for w in m}
+            assert N.score({w: weights[w] for w in n}, m) == N.score(weights, n)
 
 
 def test_every_word_is_matched_once(E):
     N = E.Nearness({str(i): ("Entity", [n], "") for i, n in enumerate((("zvezda", "nord"), ("zvezda", "zvezda", "oslo"), ("harbour",), ("lantern",)))})
-    assert N.score(["zvezda", "zvezdna"], N.own("zvezda") + N.own("zvezdna"), ("zvezda", "nord")) < N.score(["nord", "zvezda"], N.own("zvezda") + N.own("nord"), ("zvezda", "nord"))
-    assert N.score(["zvezda", "zvezdna"], 0, ("zvezda",)) == N.score(["zvezda"], 0, ("zvezda",))
+    mine = lambda *name: {w: N.own(w) for w in name}
+    assert N.score(mine("zvezda", "zvezdna"), ("zvezda", "nord")) < N.score(mine("nord", "zvezda"), ("zvezda", "nord")) and N.score(mine("zvezda", "zvezdna"), ("zvezda",)) < N.score(mine("zvezda"), ("zvezda",))
+    assert N.score(mine("nord", "zvezda"), ("nord", "zvezda")) == 200 * (N.weight("nord") + N.weight("zvezda")) // (2 * N.weight("nord") + 2 * N.weight("zvezda") + N.rarest)
+
+
+def test_the_pair_that_counts_most_comes_first(E):
+    """GUERRERO is a little like HIGUERA, and must not take it away from the word that is equal."""
+    r = E.look_at_removal(lambda url: (200, change("929") if "changes" in url else WHOLE), "6863", "929", [])
+    assert r["removed"]["names"] == ["HIGUERA GUERRERO, Ismael"]
+    entries = {n: e for n, e in E.read_list(the_list(Party("80001", "GONZALEZ HIGUERA", "Jaime", "Individual"), Party("80002", "SMILE WALLET LIMITED")))[1].items() if e[0] in E.PARTIES}
+    N = E.Nearness(entries)
+    for name, number in ((("guerrero", "higuera", "ismael"), "80001"), (("ltd", "smile", "wallet"), "80002")):
+        listed, equal = entries[number][1][0], sum(200 * N.weight(w) for w in set(name) & set(entries[number][1][0]))
+        weights = {w: N.own(w) for w in name}
+        assert N.score(weights, listed) >= equal // (sum(weights.values()) + sum(N.weight(w) for w in listed) + N.rarest) > 0
+
+
+def test_equal_scores(E):
+    five = [Party(str(81000 + i), "HARBOUR LANTERN") for i in range(7)]
+    assert [n["number"] for n in near(E, the_list(*five), ORBITAL.but(name="HARBOUR LANTERN", aka=()))] == ["81000", "81001", "81002", "81003", "81004"]
 
 
 def test_blocks(E):
@@ -145,9 +164,11 @@ def test_blocks(E):
     for paper in (("Registration Number", "AB-12346", "Norway"), ("Registration Number", "AB-123456", "Norway"), ("Registration Number", "B-12345", "Norway")):
         assert row(other(paper)) is None
     assert row(other(("Tax ID No.", "AB12345", "Sweden")), gone.but(papers=(("Registration Number", "AB12345", ""),)))[1] == ["SAME_NUMBER"]
+    assert row(other(("Registration Number", "AB-12345", "Norway"), kind="Individual")) == (["Registration Number AB-12345 (Norway)"], [])        # a person with the tax number of his company is another party
     short = gone.but(papers=(("Registration Number", "1234", "Norway"),))
     assert row(other(("Registration Number", "1234", "Norway")), short) is None                 # four digits are too common
     wallet, site = ("Digital Currency Address - XBT", "1BoatSLRHtKNngkdXEeobR76b53LETtpyT", ""), ("Website", "www.lantern.example", "")
+    assert row(other(wallet, kind="Individual"), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"]                                                 # but a payment to this wallet goes to a listed party
     assert row(other(wallet), gone.but(rows=(wallet,)))[1] == ["SAME_NUMBER"] and row(other(site), gone.but(rows=(site,))) == (["Website www.lantern.example"], [])
     man = Party("70001", "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",))
     for last, first, born, blocked in (("LINDQVIST", "Per Olof", ("12 Mar 1961",), True), ("OLOF", "Lindqvist Per", ("1960", "12 Mar 1961"), True), ("LINDQVIST", "Per Olof", ("13 Mar 1961",), False), ("LINDQVIST", "Per Olof", (), False),
@@ -155,8 +176,10 @@ def test_blocks(E):
         assert row(Party("80001", last, first, "Individual", born=born), man)[1] == (["SAME_NAME_AND_DATE"] if blocked else []), (last, born)
     for name, blocked in (("LINDQVIST", False), ("LINDQVIST PER", True)):                         # a name of one word proves too little
         assert row(Party("80001", name, "", "Individual", born=("12 Mar 1961",)), Party("70001", name, "", "Individual", aka=("HASSAN ALI MOHAMMED",), born=("12 Mar 1961",)))[1] == (["SAME_NAME_AND_DATE"] if blocked else [])
+    assert row(Party("80001", "LINDQVIST PER", born=("12 Mar 1961",)), Party("70001", "LINDQVIST", "Per", "Individual", born=("12 Mar 1961",)))[1] == []
     founded = (("Organization Established Date", "01 Feb 1999", ""),)
     assert row(base.but(papers=(), rows=founded), gone.but(papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
+    assert row(base.but(name="HARBOUR S.A.", papers=(), rows=founded), gone.but(name="HARBOUR SA", papers=(), rows=founded))[1] == ["SAME_NAME_AND_DATE"]
     crowd = [Party(str(81000 + i), "LINDQVIST", "Per Olof", "Individual", born=("12 Mar 1961",)) for i in range(7)]
     assert len(near(E, the_list(*crowd), man)) == 7                                              # all of them, not only five
     many = [Party(str(81000 + i), "COMPLETELY OTHER NAME", papers=base.papers) for i in range(36)]
@@ -165,6 +188,15 @@ def test_blocks(E):
     empty = re.sub(r"(?s)<sdnEntry>.*</sdnEntry>", "", REAL)
     five = [Party(str(81000 + i), f"HARBOUR {w}") for i, w in enumerate(("NORTH", "SOUTH", "EAST", "WEST", "GATE"))]
     assert len(look(five, whole=empty)["neighbours"]) == 5 and look(five[:4], whole=empty) == {"state": "TOO_FEW"}      # each of them only through a word that many entries have, the rarest one of the name
+
+
+def test_there_are_always_five(E):
+    """Also for a name without any word that is like one on the list. The real removal of NUTRISHOP, S.A. in change file 1123 is one with fewer than five others."""
+    for name in ("NUTRISHOP, S.A.", "TDPMOLDS", "QXZW", "BELVNESHPROMSERVICE S.A."):
+        r = near(E, WHOLE, ORBITAL.but(name=name, aka=()))
+        assert len(r) == 5 and all(n["score"] <= 60 for n in r), name
+    here = Party("80001", "TDPMOULDINGS")
+    assert near(E, the_list(here), ORBITAL.but(name="TDPMOLDS", aka=()))[0]["number"] == "80001"
 
 
 def test_the_question(E):

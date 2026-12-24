@@ -46,8 +46,7 @@ WHY_NOT = {
     "NOT_IN_FILE": "this change file does not remove this entry number",
     "NOT_SDN": "this change file removes the entry from another list, not from the SDN List",
     "OLD_LIST": "the whole list that was loaded is older than this change file",
-    "STILL_LISTED": "the SDN List still has this entry number",
-    "TOO_FEW": "code found fewer than five entries with a name that is at all alike, so there is nothing to compare",
+    "TOO_FEW": "fewer than five entries on the list have a name with anything in common with this one, so there is nothing to compare",
     "TOO_MANY": "more than 40 entries share a number or a name with a date with this one"}
 
 
@@ -63,13 +62,14 @@ def letters(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKC", text).casefold() if c.isalnum())
 
 
-STROKES = str.maketrans("\u0141\u0142\u00d8\u00f8\u0110\u0111\u0131", "LlOoDdi")
+STROKES = str.maketrans("\u0141\u0142\u00d8\u00f8\u0110\u0111\u0131", "LlOoDdi", "'`\u00b4\u02b9\u02bb\u02bc\u02be\u02bf\u2018\u2019\u2032")          # crossed letters, and every kind of apostrophe
+INITIALS = re.compile(r"\b([^\W\d_])\.(?=[^\W\d_]\b)")
 
 
 def words(name: str) -> tuple:
-    """The words of a name, in order, without capitals, accents and signs."""
-    text = "".join(c for c in unicodedata.normalize("NFKD", name.translate(STROKES)) if unicodedata.category(c) != "Mn")
-    return tuple("".join(c if c.isalnum() else " " for c in text.casefold()).split())
+    """The words of a name, in order, without capitals and accents. Apostrophes, and a point between two single letters, are left out: S.A. is SA. Every other sign divides words."""
+    text = "".join(c for c in unicodedata.normalize("NFKD", name.translate(STROKES)) if unicodedata.category(c) != "Mn").casefold()
+    return tuple("".join(c if c.isalnum() else " " for c in INITIALS.sub(r"\1", text)).split())
 
 
 def number_ok(text, most: int) -> bool:
@@ -134,7 +134,7 @@ def label(text: str) -> str:
 
 
 def list_record(xml: str) -> dict:
-    """One entry of the whole list. Left out are only the inner numbers of its fields, whether an alias is weak, and the dates of issue and expiry."""
+    """One entry of the whole list. Left out are the inner numbers of its fields, the kind of an alias, the marks of a main entry, and the dates of issue and expiry."""
     e = tree(xml)
     name = lambda n: full_name(value(n, "lastName"), value(n, "firstName"))
     rows = [[kind, value(x, field)] for kind, path, field in (
@@ -149,7 +149,7 @@ def list_record(xml: str) -> dict:
 
 
 def change_record(xml: str) -> tuple:
-    """(one entry of a change file, in the same form, with what it is linked to; the numbers that code looks for as [type, number, country, is it a paper or a wallet])"""
+    """(one entry of a change file, in the same form, with what it is linked to; the numbers that code looks for as [type, number, country, is it a paper?])"""
     e = tree(xml)
     names = []
     for n in inner(e, "names", "name"):
@@ -167,7 +167,7 @@ def change_record(xml: str) -> tuple:
     rows += [["linked to", value(r, "relatedEntity") + " (" + value(r, "type") + ")"] for r in inner(e, "relationships", "relationship")]
     record = {"number": e[1].get("id", ""), "type": value(e, "generalInfo", "entityType"), "names": [x for _other, x in sorted(names, key=lambda n: n[0])],
               "programs": [tidy(p[2]) for p in inner(e, "sanctionsPrograms", "sanctionsProgram")], "rows": [r for r in rows if r[1]], "papers": papers + features}
-    wanted = [p + [True] for p in papers] + [f + [f[0].startswith(WALLET)] for f in features if f[0].startswith(WALLET) or f[0] in CONTACTS]
+    wanted = [p + [True] for p in papers] + [f + [False] for f in features if f[0].startswith(WALLET) or f[0] in CONTACTS]
     return record, [w for w in wanted if len(letters(w[1])) >= MIN_NUMBER]
 
 
@@ -238,7 +238,7 @@ class Nearness:
         for number, names in self.names.items():
             for w in {w for name in names for w in name}:
                 self.having.setdefault(w, []).append(number)
-        self.total, self.known = len(self.names), {}
+        self.total, self.known, self.least = len(self.names), {}, 50
         self.rarest = self.total.bit_length()
         self.shapes = {w: (pairs(w), pairs(sound(w)), len(sound(w))) for w in self.having if len(w) >= 3}
 
@@ -246,14 +246,14 @@ class Nearness:
         return (self.total // len(self.having[word])).bit_length() if word in self.having else self.rarest
 
     def alike(self, word: str) -> dict:
-        """{word of the list: likeness from 50 to 100}. The same word is 100; words of 3 letters or more are compared by their letter pairs and by their sound."""
+        """{word of the list: likeness from 50 (or from 1, see neighbours) to 100}. The same word is 100; words of 3 letters or more are compared by their letter pairs and by their sound."""
         if word not in self.known:
             found = {}
             if len(word) >= 3:
                 a, b, n = pairs(word), pairs(sound(word)), len(sound(word))
                 for other, (c, d, m) in self.shapes.items():
                     x = (common(a, c) + common(b, d)) // 2 if min(n, m) >= 2 else common(a, c)
-                    if x >= 50:
+                    if x >= self.least:
                         found[other] = x
             if word in self.having:
                 found[word] = 100
@@ -270,16 +270,15 @@ class Nearness:
                 out |= {name[:i] + (w[:k], w[k:]) + name[i + 1:] for k in range(3, len(w) - 2) if w[:k] in self.having and w[k:] in self.having}
         return out
 
-    def score(self, mine: list, size: int, other: tuple) -> int:
-        """0 to 100. mine: the different words of one name; size: their weights together. Every word is matched once."""
-        left, both = set(other), 0
-        whole = size + sum(self.weight(w) for w in left) + self.rarest       # so that one word in common proves less than a whole name
-        for w in mine:
-            alike = self.alike(w)
-            best = max(left, key=lambda v: (alike.get(v, 0), v), default="")
-            if alike.get(best, 0):
-                both += 2 * alike[best] * min(self.own(w), self.weight(best))
-                left.discard(best)
+    def score(self, mine: dict, other: tuple) -> int:
+        """0 to 100. mine: the different words of one name, each with its weight. Every word is matched once, the pair that counts most first."""
+        left, todo, both = set(other), set(mine), 0
+        whole = sum(mine.values()) + sum(self.weight(w) for w in left) + self.rarest       # so that one word in common proves less than a whole name
+        for gain, w, v in sorted(((self.alike(w)[v] * min(mine[w], self.weight(v)), w, v) for w in mine for v in left if v in self.alike(w)), reverse=True):
+            if w in todo and v in left:
+                both += 2 * gain
+                todo.discard(w)
+                left.discard(v)
         return both // whole
 
     def own(self, word: str) -> int:
@@ -290,10 +289,10 @@ class Nearness:
         """{entry number: its best score} for the entries that have a word like the rarest word of a name (of those words that are like any on the list), or a like word that fewer than one in 40 entries have."""
         out = {}
         for name in {form for n in names for form in self.forms(n)}:
-            mine = sorted(set(name))
-            size, rarest = sum(self.own(w) for w in mine), max((w for w in mine if self.alike(w)), key=self.own, default="")
-            for number in {u for w in mine for v in self.alike(w) if w == rarest or 40 * len(self.having[v]) < self.total for u in self.having[v]}:
-                out[number] = max([out.get(number, 0)] + [self.score(mine, size, other) for other in self.names[number]])
+            mine = {w: self.own(w) for w in sorted(set(name))}
+            rarest = max((w for w in mine if self.alike(w)), key=mine.get, default="")
+            for number in {u for w in mine for v in self.alike(w) if w == rarest or self.least == 1 or 40 * len(self.having[v]) < self.total for u in self.having[v]}:
+                out[number] = max([out.get(number, 0)] + [self.score(mine, other) for other in self.names[number]])
         return out
 
 
@@ -305,14 +304,15 @@ def dates(record: dict) -> set:
     return {t for k, t in record["rows"] if k == "born"} | {p[1] for p in record["papers"] if p[0] == FOUNDED}
 
 
-def shared_numbers(wanted: list, record: dict) -> tuple:
-    """(numbers of the removed entry that this entry has too, as text; is one of them a paper or a wallet address, and not one of two different countries?)"""
+def shared_numbers(wanted: list, record: dict, kind: str) -> tuple:
+    """(numbers of the removed entry that this entry has too, as text; does one of them forbid a release? A wallet address does. A paper does when both are
+    persons or both are companies (kind: the type of the removed entry), and the Treasury does not print two different countries)"""
     found, same = [], False
-    for _kind, number, country, paper in wanted:
+    for k1, number, country, paper in wanted:
         for k, n, c in record["papers"]:
             if letters(n) == letters(number):
                 found.append(f"{k} {n}" + (f" ({c})" if c else ""))
-                same = same or (paper and (c == country or not c or not country))
+                same = same or k1.startswith(WALLET) or (paper and record["type"] == kind and (c == country or not c or not country))
     return sorted(set(found)), same
 
 
@@ -321,8 +321,15 @@ def neighbours(removed: dict, wanted: list, entries: dict, watched: list) -> lis
     entry with the same name and the same date, and the watched ones. The nearest first."""
     parties = {number: e for number, e in entries.items() if e[0] in PARTIES}
     names = [words(n) for n in removed["names"]]
-    scores = Nearness(parties).scores([n for n in names if n])
-    chosen = set(sorted(scores, key=lambda n: (-scores[n], int(n)))[:NEAREST])
+    nearness = Nearness(parties)
+    scores = nearness.scores([n for n in names if n])
+    ranked = sorted(scores, key=lambda n: (-scores[n], int(n)))
+    if len(ranked) < NEAREST:                                       # a name with hardly any word like one on the list: fill up with the nearest of all words
+        nearness.least, nearness.known = 1, {}
+        more = nearness.scores([n for n in names if n])
+        ranked += sorted((n for n in more if n not in scores), key=lambda n: (-more[n], int(n)))
+        scores = {**more, **scores}
+    chosen = set(ranked[:NEAREST])
     if len(chosen) < NEAREST:
         return []
     keys, whole = {letters(w[1]) for w in wanted}, {tuple(sorted(n)) for n in names if len(n) >= 2}
@@ -332,10 +339,17 @@ def neighbours(removed: dict, wanted: list, entries: dict, watched: list) -> lis
     out = []
     for number in sorted(chosen, key=lambda n: (-scores.get(n, 0), int(n))):
         record = list_record(parties[number][2])
-        shared, same = shared_numbers(wanted, record)
-        blocks = (["SAME_NUMBER"] if same else []) + (["SAME_NAME_AND_DATE"] if number in same_name and dates(removed) & dates(record) else [])
+        shared, same = shared_numbers(wanted, record, removed["type"])
+        blocks = (["SAME_NUMBER"] if same else []) + (["SAME_NAME_AND_DATE"] if number in same_name and record["type"] == removed["type"] and dates(removed) & dates(record) else [])
         out.append({"number": number, "score": scores.get(number, 0), "shared": shared, "blocks": blocks, "record": record})
     return out
+
+
+def listed(number: str, date: str, entries: dict) -> dict:
+    """What a reading says about an entry number that the whole list has."""
+    if entries[number][0] not in PARTIES:
+        return {"state": "OTHER_TYPE", "list_date": date}
+    return {"state": "LISTED", "list_date": date, "entries": len(entries), "record": list_record(entries[number][2])}
 
 
 def look_up(load, number: str) -> dict:
@@ -345,17 +359,13 @@ def look_up(load, number: str) -> dict:
         return {"state": "FETCH"}
     try:
         date, entries = read_list(text)
-        if number not in entries:
-            return {"state": "NOT_ON_LIST", "list_date": date}
-        if entries[number][0] not in PARTIES:
-            return {"state": "OTHER_TYPE", "list_date": date}
-        return {"state": "LISTED", "list_date": date, "entries": len(entries), "record": list_record(entries[number][2])}
+        return listed(number, date, entries) if number in entries else {"state": "NOT_ON_LIST", "list_date": date}
     except ValueError:
         return {"state": "LAYOUT"}
 
 
 def look_at_removal(load, number: str, publication: str, watched: list) -> dict:
-    """One node's whole reading for read_removal()."""
+    """One node's whole reading for read_removal(): REMOVED, or LISTED when the whole list still has the entry or has it again."""
     status, text = load(CHANGE_FILE + publication)
     if status != 200:
         return {"state": "NO_FILE" if status == 400 else "FETCH"}
@@ -375,7 +385,7 @@ def look_at_removal(load, number: str, publication: str, watched: list) -> dict:
         if date < published:
             return {"state": "OLD_LIST"}
         if number in entries:
-            return {"state": "STILL_LISTED"}
+            return listed(number, date, entries)
         near = neighbours(removed, wanted, entries, watched)
     except ValueError:
         return {"state": "LAYOUT"}
@@ -505,25 +515,31 @@ RULES = {
     "files": "Both files come from " + HOST + ": the change file changes/<publication number>, and the whole SDN List api/PublicationPreview/exports/SDN.XML. The whole list is used only when it is complete: "
              "its own count of the entries must be right.",
     "listed": "check stores LISTED, or LISTED_CYBER when a program of the entry begins with CYBER, with the names, programs, dates and places of birth, nationalities, citizenships, addresses, titles, "
-              "remarks and identification rows of the entry. (Not stored: whether an alias is weak, and the dates of issue and expiry.) Only persons and companies (the types Individual and Entity).",
-    "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number.",
+              "remarks and identification rows of the entry. (Not stored: the kind of an alias, such as weak or former; which of several dates, places or countries is the main one; and who issued a paper, and "
+              "when.) Only persons and companies (the types Individual and Entity).",
+    "removed": "read_removal stores REMOVED when the change file has this entry number once, with the action remove, from the SDN List, and the whole list, dated on that day or later, no longer has the number. "
+               "When the whole list still has the number, or has it again, it stores LISTED or LISTED_CYBER instead. Then all readings of a removal before it no longer count. A change file that removed the entry "
+               "earlier than the last one read here is refused, and so is a list that is older than one already read here, or dated later than tomorrow.",
     "neighbours": "Each reading of a removal stores the five persons or companies on the list with the nearest names, and also every one that shares a number, has the same name and the same date, or was once called "
-                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'.",
-    "nearest": "Every name of the removed entry is compared with every name on the list, word by word, in any order, without capitals, accents and signs. The same word counts 100; words of three letters or more count "
+                  "SAME by the model for this entry number while it is on the list. There is no answer 'nobody'. Nothing is stored with more than 40 neighbours, or when fewer than five entries have anything in common with the name, as with a name in "
+                  "another alphabet only.",
+    "nearest": "Every name of the removed entry is compared with every name on the list, word by word, in any order, without capitals and accents. Apostrophes, and a point between two single letters, are left out (S.A. is SA); "
+               "every other sign divides words. The same word counts 100; words of three letters or more count "
                "50 to 100 when their pairs of letters, and the consonants that sound alike, are alike. A word weighs the number of binary digits of (persons and companies on the list) / (entries that have the word). "
                "A word that is not on the list weighs as much as the rarest listed word that is like it. Score = 2 x the sum of (likeness x the smaller weight) of the matched words / (all weights of both names + the weight of a word "
-               "that one entry has). A name is also tried with two neighbouring words joined or one word divided, where that gives words of the list. An entry is looked at when it has a word like the rarest word of the "
-               "name (of its words that are like any on the list), or any like word that fewer than one in 40 entries have.",
+               "that one entry has). Every word is matched once, the pair with the largest product first. A name is also tried with two neighbouring words joined or one word divided, where that gives words of the list. An entry is looked at when it has a word like the rarest word of the "
+               "name (of its words that are like any on the list), or any like word that fewer than one in 40 entries have. When that gives fewer than five entries, the rest of the five are the nearest of all others, and for them all words and all likenesses from 1 count. With equal scores the lower entry number comes first.",
     "numbers": "Code looks for the numbers of the identity documents of the removed entry, its digital currency addresses, websites, email addresses and phone numbers, when they have five letters and digits or more, "
                "in all identification fields of the list. Only letters and digits count.",
-    "SAME_NUMBER": "The neighbour has the number of an identity document or a digital currency address of the removed entry, unless the Treasury prints two different countries for them. This forbids a release.",
-    "SAME_NAME_AND_DATE": "The neighbour has a name of two words or more with the same words, and a date of birth or of founding that is printed the same. This forbids a release.",
+    "SAME_NUMBER": "The neighbour has a digital currency address of the removed entry; or it has the number of an identity document of it, both are persons or both are companies, and the Treasury does not print two "
+                   "different countries for that number. This forbids a release.",
+    "SAME_NAME_AND_DATE": "Both are persons or both are companies, and the neighbour has a name of two words or more with the same words, and a date of birth or of founding that is printed the same. This forbids a release.",
     "model": "Every validator asks its own model about the removed record and each neighbour. A first reply DIFFERENT is OPEN. Otherwise it asks until two replies say SAME, or two do not. OPEN means only that the model "
              "did not say SAME twice. "
              "SAME forbids a release as long as that neighbour is on the list. An answer is final for exactly these two records.",
     "release": "Only the person named in the hold can release, and only when: the entry was read as removed twice, 24 hours or more apart, and not read as listed after the first of these; the last reading was made after the "
                "hold was opened and at most 24 hours ago; no neighbour in it is SAME_NUMBER or SAME_NAME_AND_DATE; the model has answered about every one and never SAME; and the person types the entry numbers of all of them.",
-    "payment": "RELEASED only while the release is valid: 24 hours, and until a later fact shows the entry as listed, a SAME, or a new neighbour or changed record.",
+    "payment": "RELEASED only while the release is valid: 24 hours, and until a later fact shows the entry as listed, or a SAME, or a neighbour or a record that the reading before it did not have.",
     "limits": "One country's list, and only the SDN List. A party that comes back under a name that is not alike, with other numbers, is not found. The five nearest names are not a finding. The model can be wrong, and the "
               "named person decides. A removal can only be read when the Treasury has a change file for it. This is not legal advice."}
 # ==== engine: end ====
@@ -618,8 +634,9 @@ class CyberSanctionsCheck(gl.Contract):
 
     def _state(self, number: str) -> dict:
         """What the facts say about one entry number: listed is the newest LISTED fact, first and last are the first and the last REMOVED fact
-        since then, and same are the neighbours that the model once called the same party, each with the number of that fact."""
-        return json.loads(self.entries[number]) if number in self.entries else {"listed": None, "first": None, "last": None, "same": {}}
+        since then, changed is the number of the last one that has a neighbour or a record which the reading before it did not have, and same are
+        the neighbours that the model once called the same party, each with the number of that fact."""
+        return json.loads(self.entries[number]) if number in self.entries else {"listed": None, "first": None, "last": None, "changed": 0, "same": {}}
 
     def _add(self, number: str, outcome: str, fields: dict) -> int:
         """Append one fact. Facts are numbered from 1 in the order they were stored, and nothing ever changes them."""
@@ -631,14 +648,24 @@ class CyberSanctionsCheck(gl.Contract):
         return n
 
     def _read(self, read) -> dict:
-        """What the validators agreed on. A file that could not be used, and a list that is older than one already read here, store nothing."""
+        """What the validators agreed on. A file that could not be used, a list that is older than one already read here, and a list of a later day than tomorrow store nothing."""
         f = agreed(read)
         if f["state"] in WHY_NOT:
             refuse(f"{f['state']}: {WHY_NOT[f['state']]}" + (f" (list of {f['list_date']})" if "list_date" in f else "") + "; nothing was stored")
+        if f["list_date"] > stamp_after(self._now(), 86400)[:10]:
+            refuse(f"FUTURE_LIST: this list is dated {f['list_date']}, which is not yet; nothing was stored")
         if f["list_date"] < self.newest_list:
             refuse(f"OLD_LIST: this list is of {f['list_date']}, and one of {self.newest_list} was already read here; nothing was stored")
         self.newest_list = f["list_date"]
         return f
+
+    def _listed(self, number: str, f: dict) -> dict:
+        """Store that the list has this entry. Every reading of a removal before it no longer counts."""
+        outcome = "LISTED_CYBER" if any(p.startswith("CYBER") for p in f["record"]["programs"]) else "LISTED"
+        n = self._add(number, outcome, {"list_date": f["list_date"], "entries": f["entries"], "record": f["record"]})
+        same = self._state(number)["same"]
+        self.entries[number] = json.dumps({"listed": {"fact": n, "at": self._now(), "list_date": f["list_date"]}, "first": None, "last": None, "changed": 0, "same": same})
+        return {"fact_id": n, "outcome": outcome, "name": f["record"]["names"][0], "programs": f["record"]["programs"], "list_date": f["list_date"]}
 
     def _compared(self, state: dict) -> list:
         """The neighbours of the last reading: number, name, score, shared, blocks, key, and the model's answer ('' when it was not asked)."""
@@ -658,27 +685,30 @@ class CyberSanctionsCheck(gl.Contract):
         """Store the entry with this number, if the whole SDN List has it now."""
         if not number_ok(entry_number, 7):
             refuse("entry_number is 1 to 7 digits, as text, with no leading zero")
-        f = self._read(lambda: look_up(load, entry_number))
-        outcome = "LISTED_CYBER" if any(p.startswith("CYBER") for p in f["record"]["programs"]) else "LISTED"
-        n = self._add(entry_number, outcome, {"list_date": f["list_date"], "entries": f["entries"], "record": f["record"]})
-        state = self._state(entry_number)
-        self.entries[entry_number] = json.dumps({"listed": {"fact": n, "at": self._now(), "list_date": f["list_date"]}, "first": None, "last": None, "same": state["same"]})
-        return {"fact_id": n, "outcome": outcome, "name": f["record"]["names"][0], "programs": f["record"]["programs"], "list_date": f["list_date"]}
+        return self._listed(entry_number, self._read(lambda: look_up(load, entry_number)))
 
     @gl.public.write
     def read_removal(self, entry_number: str, publication: str) -> dict:
-        """Store that this change file removed the entry and that the whole list no longer has it, with the entries that are nearest to it now."""
+        """Store that this change file removed the entry and that the whole list no longer has it, with the entries that are nearest to it now.
+        When the whole list still has the entry, or has it again, that is stored instead, as check() does."""
         if not number_ok(entry_number, 7) or not number_ok(publication, 6):
             refuse("entry_number is 1 to 7 digits and publication 1 to 6 digits, as text, with no leading zero")
         state = self._state(entry_number)
         watched = sorted(state["same"])
         f = self._read(lambda: look_at_removal(load, entry_number, publication, watched))
+        if f["state"] == "LISTED":
+            return self._listed(entry_number, f)
         if state["listed"] and f["published"] < state["listed"]["list_date"]:
             refuse(f"this change file is of {f['published']}, but the list of {state['listed']['list_date']} still had the entry: look for a later change file; nothing was stored")
+        if state["last"] and (f["published"], int(publication)) < (state["last"]["published"], int(state["last"]["publication"])):
+            refuse(f"change file {state['last']['publication']} removed this entry later than this one, and it was already read here; nothing was stored")
+        before = {x["number"]: x["key"] for x in self._compared(state)}
         n = self._add(entry_number, "REMOVED", {"publication": publication, "published": f["published"], "list_date": f["list_date"], "entries": f["entries"],
                                                 "removed": f["removed"], "searched": f["searched"], "neighbours": f["neighbours"]})
-        state["last"] = {"fact": n, "at": self._now(), "seconds": seconds_of(self._now())}
+        state["last"] = {"fact": n, "at": self._now(), "seconds": seconds_of(self._now()), "publication": publication, "published": f["published"]}
         state["first"] = state["first"] or state["last"]
+        if any(before.get(x["number"]) != x["key"] for x in self._compared(state)):
+            state["changed"] = n
         self.entries[entry_number] = json.dumps(state)
         return {"fact_id": n, "outcome": "REMOVED", "name": f["removed"]["names"][0], "published": f["published"], "list_date": f["list_date"],
                 "neighbours": [{"number": x["number"], "name": x["record"]["names"][0], "score": x["score"], "shared": x["shared"], "blocks": x["blocks"]} for x in f["neighbours"]]}
@@ -718,7 +748,7 @@ class CyberSanctionsCheck(gl.Contract):
         f = self._fact(fact_id)
         record = f.get("record") or f.get("removed") or refuse("a hold needs a LISTED, LISTED_CYBER or REMOVED fact")
         typed = words(name) if isinstance(name, str) and len(name) <= MAX_NAME else ()
-        known = next((x for x in record["names"] if typed and words(x) == typed), "") or refuse("this is not one of the names in that fact")
+        known = next((x for x in record["names"] if typed and "".join(words(x)) == "".join(typed)), "") or refuse("this is not one of the names in that fact")
         me, who = self._me(), self._address(person)
         if who == me:
             refuse("the person who decides must be another account than the one that opens the hold")
@@ -776,7 +806,7 @@ class CyberSanctionsCheck(gl.Contract):
             why = "LISTED_AGAIN"
         elif any(fact > last["after"] for fact in state["same"].values()):
             why = "SAME_SINCE"
-        elif any(last["compared"].get(x["number"]) != x["key"] for x in self._compared(state)):
+        elif state["changed"] > last["after"]:
             why = "NEW_NEIGHBOUR"
         elif seconds_of(self._now()) > seconds_of(last["valid_until"]):
             why = "EXPIRED"

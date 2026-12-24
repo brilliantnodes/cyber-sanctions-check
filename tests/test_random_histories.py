@@ -64,8 +64,12 @@ class Book:
         for kind, _t, d in self.events[i:]:
             if kind == "listed" or (kind == "model" and "SAME" in d["answers"].values()):
                 return "HOLD"
-        if any(near not in data["near"] or near[0] == "70003" for near in self.since_listed()[-1][1][2]["near"]):
-            return "HOLD"
+        seen = data["near"]
+        for kind, _t, d in self.events[i:]:                                              # one reading after the other: nothing that the one before it did not have
+            if kind == "removed":
+                if d["near"] - seen:
+                    return "HOLD"
+                seen = d["near"]
         return "HOLD" if t - at > timedelta(hours=24) else "RELEASED"
 
 
@@ -90,7 +94,7 @@ def test_history(desk, seed):
         elif move == "removal":
             file = change_file(ORBITAL, date=t.strftime("%Y-%m-%d"))
             if on_list:
-                refused(lambda: desk.removal(whole, file), "STILL_LISTED")
+                book.add("listed", t, fact=desk.removal(whole, file)["fact_id"])
             else:
                 r = desk.removal(whole, file)
                 book.add("removed", t, near={(n["number"], next((p.city for p in twins if p.number == n["number"]), "")) for n in r["neighbours"]}, fact=r["fact_id"])
