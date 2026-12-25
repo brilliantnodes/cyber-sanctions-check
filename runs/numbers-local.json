@@ -1,0 +1,113 @@
+{
+ "list": "2026-12-18",
+ "parties": 54,
+ "persons": 5,
+ "companies": 49,
+ "fields_taken_as_papers": [
+  "Business Registration Number",
+  "C.I.F.",
+  "C.U.I.",
+  "C.U.I.P.",
+  "C.U.I.T.",
+  "C.U.R.P.",
+  "Cartilla de Servicio Militar Nacional",
+  "Cedula No.",
+  "Central Registration System Number",
+  "Chamber of Commerce Number",
+  "Commercial Registry Number",
+  "Company Number",
+  "Credencial electoral",
+  "D.N.I.",
+  "Diplomatic Passport",
+  "Driver's License No.",
+  "Economic Register Number (CBLS)",
+  "Electoral Registry No.",
+  "Folio Mercantil No.",
+  "Government Gazette Number",
+  "Identification Number",
+  "LE Number",
+  "Legal Entity Number",
+  "License",
+  "MMSI",
+  "Matricula Mercantil No",
+  "NIT #",
+  "National Foreign ID Number",
+  "National ID No.",
+  "Numero Unico de Identificacao Tributaria (NUIT)",
+  "Numero de Identidad",
+  "Paraguayan tax identification number",
+  "Passport",
+  "Personal ID Card",
+  "R.F.C.",
+  "RFC",
+  "RTN",
+  "RUC #",
+  "Registered Charity No.",
+  "Registration ID",
+  "Registration Number",
+  "SSN",
+  "Tax ID No.",
+  "Trade License No.",
+  "UAE Identification",
+  "Unified Social Credit Code (USCC)",
+  "V.A.T. Number",
+  "Vessel Registration Identification",
+  "VisaNumberID"
+ ],
+ "pairs": [
+  [ "11794", "GRUPO MBS LIMITADA", "11795", "GRUPO MBS - KAYUM CENTRE", "Entity", [ "Numero Unico de Identificacao Tributaria (NUIT) 300000436" ]
+  ],
+  [ "16885", "JOINT STOCK COMPANY SCIENTIFIC AND PRODUCTION CORPORATION URALVAGONZAVOD NAMED AFTER F E DZERZHINSKY", "48877", "JOINT STOCK COMPANY MUROM SPECIAL DESIGN BUREAU", "Entity", [ "Registration Number 1086623002190" ]
+  ],
+  [ "17015", "STATE CORPORATION BANK FOR DEVELOPMENT AND FOREIGN ECONOMIC AFFAIRS VNESHECONOMBANK", "18291", "BANK BELVEB OJSC", "Entity", [ "Tax ID No. 7750004150" ]
+  ],
+  [ "18094", "INTERCORP LEGOCA, S.A. DE C.V.", "18095", "LA FIRMA MIRANDA, S.A. DE C.V.", "Entity", [ "Folio Mercantil No. 65256" ]
+  ],
+  [ "19583", "KOREA ZUZAGBONG MARITIME LTD", "23723", "TONGHUNG SHIPPING & TRADING CO", "Entity", [ "Company Number IMO 1991835", "Vessel Registration Identification IMO 1991835" ]
+  ],
+  [ "24303", "RENOVA GROUP", "36999", "LIMITED LIABILITY COMPANY PROMTEKHNOLOGIYA", "Entity", [ "Government Gazette Number 772701001" ]
+  ],
+  [ "24537", "RASHED EXCHANGE", "24538", "JOINT PARTNERSHIP OF MOHAMMADREZA KHEDMATI AND ASSOCIATES", "Entity", [ "National ID No. 14006467155", "Registration ID 503586" ]
+  ],
+  [ "26796", "STAR MARKET MELANYE", "26797", "JC CAR AUDIO", "Entity", [ "NIT # 844191-K" ]
+  ],
+  [ "30518", "SECONDEYE SOLUTION", "30520", "RAZA, Mujtaba Ali", "Entity", [ "Digital Currency Address - LTC LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6" ]
+  ],
+  [ "35864", "JOINT STOCK COMPANY CONCERN GRANIT-ELECTRON", "35865", "AKTSIONERNOE OBSHCHESTVO PETROVSKII ELEKTROMEKHANICHESKII ZAVOD MOLOT", "Entity", [ "Registration Number 5067847016782" ]
+  ],
+  [ "35895", "JOINT STOCK COMPANY RESEARCH AND DESIGN INSTITUTE SEA THERMAL ENGINEERING", "35896", "AKTSIONERNOE OBSHCHESTVO VERKHNEUFALEISKII ZAVOD URALELEMENT", "Entity", [ "Registration Number 1047401500046" ]
+  ],
+  [ "36596", "OOO INZHINIRING.RF", "36616", "OOO INNOVATSII SVETA", "Entity", [ "Tax ID No. 9709058222" ]
+  ],
+  [ "37021", "DVE STOLITSY OOO", "37022", "BELINVESTSTROI OOO", "Entity", [ "Tax ID No. 9715263396" ]
+  ],
+  [ "37683", "AVIAAVTOMATIKA NAMED AFTER V. TARASOV JSC", "51212", "LIMITED LIABILITY COMPANY OPITNO KONSTRUKTORSKOE BUREAU AVIAAVTOMATIKA", "Entity", [ "Registration Number 1064632050152", "Tax ID No. 4632071042" ]
+  ],
+  [ "37797", "AKTSIONERNOE OBSHCHESTVO NAUCHNO ISSLEDOVATELSKII INSTITUT PROMYSHLENNOGO TELEVIDENIYA RASTR", "37798", "AKTSIONERNOE OBSHCHESTVO NAUCHNO ISSLEDOVATELSKII INSTITUT SREDSTV VYCHISLITELNOI TEKHNIKI", "Entity", [ "Registration Number 1114345026784", "Tax ID No. 4345309407" ]
+  ],
+  [ "38419", "KHATIBI AGHADA, Ahmad", "38420", "NIKAEEN RAVARI, Amir Hossein", "Individual", [ "Digital Currency Address - XBT 1H939dom7i4WDLCKyGbXUp3fs9CSTNRzgL" ]
+  ],
+  [ "38939", "IMPORTADORA JIREH", "44227", "CONSTRUHOGAR", "Entity", [ "NIT # 59536969" ]
+  ],
+  [ "42313", "SITTI GENERAL TRADING LLC", "42314", "KISMAYO GENERAL TRADING LLC", "Entity", [ "License 533917" ]
+  ],
+  [ "44267", "JOINT STOCK COMPANY LOCKO BANK", "44336", "JOINT STOCK COMPANY PETERSBURG SOCIAL COMMERCIAL BANK", "Entity", [ "Identification Number 3QL4V4.99999.SL.643" ]
+  ],
+  [ "45376", "PROMYSHLENNAYA GRUPPA VEKPROM LIMITED LIABILITY COMPANY", "45377", "STANKI.RU LIMITED LIABILITY COMPANY", "Entity", [ "Government Gazette Number 92660626" ]
+  ],
+  [ "45789", "OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU VIDIS GRUPP", "45790", "AKTSIONERNOE OBSHCHESTVO OPTRON", "Entity", [ "Tax ID No. 7719019691" ]
+  ],
+  [ "46751", "JOINT STOCK COMPANY FORTIANA", "46752", "LIMITED LIABILITY COMPANY FORTIANA INVEST", "Entity", [ "Registration Number 1227700488003" ]
+  ],
+  [ "47001", "AL-MARKAZIYA LI-SIARAFA", "47002", "ARAB CHINA TRADING COMPANY", "Entity", [ "Commercial Registry Number 563157932" ]
+  ],
+  [ "47561", "AKTSIONERNOE OBSHCHESTVO NAVIS ELEKTRONIKA", "47565", "NVS NAVIGATION TECHNOLOGIES LTD", "Entity", [ "Registration Number 1147746193891" ]
+  ],
+  [ "49706", "SUESIAN CO., LIMITED", "49709", "SAISAIPEN CO., LTD", "Entity", [ "Company Number 2880358" ]
+  ],
+  [ "56772", "NIKAN PEZHVAK ARIA KISH COMPANY", "57148", "KHAVAR TEJARAT ARKA KISH COMPANY", "Entity", [ "National ID No. 14009960537" ]
+  ],
+  [ "58886", "BOYKOV, Ilya Aleksandrovich", "58889", "OBERTAS, Vitold Viktorovich", "Individual", [ "Digital Currency Address - ETH 0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510" ]
+  ]
+ ]
+}
