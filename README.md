@@ -10,7 +10,7 @@ This is research on a test network. It is not legal advice and not a full sancti
 
 ## Live contract
 
-GenLayer Studio (studionet): `0xc71732e9489e56D9b2B8A08D33D196BEB8913daD`, deployed on 24 December 2026 with transaction `0x1c740357b9c51668f56416b09fe94e5774736a9ab3441e31578e1b04c8a54c92`. It has exactly the code of `contracts/cyber_sanctions_check.py`. Its first 15 facts and 3 holds are the recorded run `runs/easy-d7a.json`. [ATTACKS.md](ATTACKS.md) says how it was tested before it was published, and what failed on the way.
+GenLayer Studio (studionet): `0xc71732e9489e56D9b2B8A08D33D196BEB8913daD`, deployed on 24 December 2026 (UTC) with transaction `0x1c740357b9c51668f56416b09fe94e5774736a9ab3441e31578e1b04c8a54c92`. It has exactly the code of `contracts/cyber_sanctions_check.py`. Its first 15 facts and 3 holds are the recorded run `runs/easy-d7a.json`. [ATTACKS.md](ATTACKS.md) says how it was tested before it was published, and what failed on the way.
 
 ## Try it
 
