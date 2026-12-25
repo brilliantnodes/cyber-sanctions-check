@@ -1,0 +1,21 @@
+# Independent live attacks
+
+Before anything was published, this contract was attacked on GenLayer Studio by independent testers who had not written it. For each attack the tester wrote the plan and the expected answers before the first transaction, sent each case once, and never sent one again to get a better answer. One wrong stored result was enough to fail a build.
+
+Six designs were tested. The first five failed and were given up. This repository's history begins with the fifth.
+
+| Design 6 | Transactions | Result |
+|---|---|---|
+| First attack | 433 | **Failed.** One wrong stored result, an answer of the validators' models: a man and his registered business were called the same party. Two planned cases ended without a majority. |
+| Second attack | 510 | **Failed.** The models compared 230 pairs of records. 7 of the 213 stored answers were wrong, and 17 pairs got no majority. After one wrong answer, with made-up records, a test payment was released although the man was still listed in another spelling. |
+| Third attack: this build, without a model | 387 | **No wrong stored result, no wrong answer of a view, and no release that the rules forbid.** No transaction was without a majority. 18 releases were given and 21 refused, each as the README says. |
+
+After the second attack the question to the models was taken out. Five fixed rules in code now block a release, and a named person decides about the rest. `runs/with-a-model.json` has all questions of the second attack.
+
+## What did not go as planned in the third attack
+
+- 373 of the 380 easy cases ended as planned on their one send. The other seven are a mistake of the tester: a copy of the contract with a shortened list had lost the wrong five entries. One case was sent to that copy and got the right answer for the list that the copy really had. The other six were not sent. On a repaired copy all eight cases of this group ended as planned, once each. They are counted as extras.
+- The tester found five sentences in the README that said too much or too little. They are corrected. The contract was not changed after the attack.
+- Not tested: a real wait of 24 hours between two readings (copies with 60, 40 and 20 seconds were used), a change of the Treasury's list during the test, and a refusal by the Treasury's site.
+
+All transactions of the third attack are in `runs/independent-test.json`.
