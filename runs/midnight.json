@@ -1,0 +1,963 @@
+{
+ "about": "A check by the author around 00:00 UTC on 28 December 2026, on the live contract. Cases and expected answers were written down before the first transaction, and each was sent once. 'by': payer and person are two test accounts. Votes: 'idle' is a validator that was not needed.",
+ "contract": "0xc71732e9489e56D9b2B8A08D33D196BEB8913daD",
+ "steps": [
+  {
+   "at": "2026-12-27 22:36:18",
+   "by": "payer",
+   "call": "read_removal",
+   "args": [
+    "6863",
+    "929"
+   ],
+   "tx": "0x62cd469c2169cbe6c5b5070312224770d1408ad6d16375dd4988b6d4d6786816",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 16,
+    "list_date": "2026-12-18",
+    "name": "HIGUERA GUERRERO, Ismael",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   }
+  },
+  {
+   "at": "2026-12-27 22:37:07",
+   "view": "hold_file",
+   "args": [
+    2
+   ],
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:15:15Z",
+     "fact": 5,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154115
+    },
+    "hold": {
+     "after": 15,
+     "at": "2026-12-24T23:21:11Z",
+     "entry_number": "6863",
+     "fact": 5,
+     "id": 2,
+     "kept": null,
+     "name": "HIGUERA GUERRERO, Ismael",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "invoice 2",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-27T22:36:20Z",
+     "fact": 16,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798410980
+    },
+    "listed": null,
+    "missing": [],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "at": "2026-12-27 22:37:07",
+   "by": "person",
+   "call": "release",
+   "args": [
+    2,
+    "8801, 15655, 51392, 32498, 33452",
+    "compared all five"
+   ],
+   "tx": "0x155993815f154ea7b66531797c0d42a4904a435ac5dc3af5599d2d307b57497f",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "result": {
+    "hold_id": 2,
+    "status": "RELEASED",
+    "valid_until": "2026-12-28T22:37:09Z"
+   }
+  },
+  {
+   "at": "2026-12-27 22:37:24",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 2"
+   ],
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 2,
+    "valid_until": "2026-12-28T22:37:09Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "at": "2026-12-27 22:37:24",
+   "by": "payer",
+   "call": "read_removal",
+   "args": [
+    "12487",
+    "1116"
+   ],
+   "tx": "0x821a0dfae6b369d1d908ae94d462e72b5d5ec4caed8e68fa0cb201c97db60f28",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 17,
+    "list_date": "2026-12-18",
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   }
+  },
+  {
+   "at": "2026-12-27 22:37:51",
+   "by": "payer",
+   "call": "open_hold",
+   "args": [
+    17,
+    "RODRIGUEZ OLIVERA, Miguel",
+    "midnight 1",
+    "0x4eA30b1cAce4B6bfc0c0A600a4f4e627CD95b1aA"
+   ],
+   "tx": "0x073d1101da5b377346b00253bcfa0ba382c11bd9dc30c822cbaf3a11b007b728",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "hold_id": 4,
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "status": "OPEN"
+   }
+  },
+  {
+   "at": "2026-12-27 22:38:09",
+   "view": "hold_file",
+   "args": [
+    4
+   ],
+   "result": {
+    "first_reading": {
+     "at": "2026-12-27T22:37:26Z",
+     "fact": 17,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798411046
+    },
+    "hold": {
+     "after": 17,
+     "at": "2026-12-27T22:37:53Z",
+     "entry_number": "12487",
+     "fact": 17,
+     "id": 4,
+     "kept": null,
+     "name": "RODRIGUEZ OLIVERA, Miguel",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "midnight 1",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-27T22:37:26Z",
+     "fact": 17,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798411046
+    },
+    "listed": null,
+    "missing": [
+     "NOT_READ_TWICE_24_HOURS_APART",
+     "NOT_READ_SINCE_THE_HOLD"
+    ],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "at": "2026-12-28 00:02:41",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 2"
+   ],
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 2,
+    "valid_until": "2026-12-28T22:37:09Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "at": "2026-12-28 00:02:41",
+   "by": "payer",
+   "call": "read_removal",
+   "args": [
+    "12487",
+    "1116"
+   ],
+   "tx": "0x3f1b21ab687b7fa9a0a0f285a891e4d11b9081fae7c45185e0b4a0dece338486",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 18,
+    "list_date": "2026-12-18",
+    "name": "RODRIGUEZ OLIVERA, Miguel",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-12-07"
+   }
+  },
+  {
+   "at": "2026-12-28 00:04:10",
+   "view": "hold_file",
+   "args": [
+    4
+   ],
+   "result": {
+    "first_reading": {
+     "at": "2026-12-27T22:37:26Z",
+     "fact": 17,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798411046
+    },
+    "hold": {
+     "after": 17,
+     "at": "2026-12-27T22:37:53Z",
+     "entry_number": "12487",
+     "fact": 17,
+     "id": 4,
+     "kept": null,
+     "name": "RODRIGUEZ OLIVERA, Miguel",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "midnight 1",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-28T00:02:43Z",
+     "fact": 18,
+     "publication": "1116",
+     "published": "2026-12-07",
+     "seconds": 1798416163
+    },
+    "listed": null,
+    "missing": [
+     "NOT_READ_TWICE_24_HOURS_APART"
+    ],
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico",
+       "address: Vereda del Canario 1, Guadalajara, Jalisco, Mexico",
+       "address: Sendero Las Acacias 92, Guadalajara, Jalisco, Mexico",
+       "address: Puerto de Hierro, Zapopan, Jalisco, Mexico"
+      ],
+      "name": "RODRIGUEZ OLIVERA, Daniel",
+      "number": "12486",
+      "score": 56,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOS GUEROS",
+      "number": "12483",
+      "score": 55,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OLIVERA, Rosalina",
+      "number": "15678",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "place of birth: Jalisco, Mexico",
+       "nationality: Mexico",
+       "citizenship: Mexico"
+      ],
+      "name": "BELLOSO RODRIGUEZ, Miguel Angel",
+      "number": "12784",
+      "score": 41,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "RODRIGUEZ OREJUELA, Miguel Angel",
+      "number": "4108",
+      "score": 40,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "at": "2026-12-28 00:04:10",
+   "by": "person",
+   "call": "release",
+   "args": [
+    4,
+    "12486, 12483, 15678, 12784, 4108",
+    "too early"
+   ],
+   "tx": "0xd044da0cc60868b7c9d694d35cac28e30983ada5b5e1151aa61bebc2da7a20bd",
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+   ],
+   "result": "not released: NOT_READ_TWICE_24_HOURS_APART"
+  },
+  {
+   "at": "2026-12-28 00:06:21",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "midnight 1"
+   ],
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 4,
+    "valid_until": "",
+    "why": "OPEN"
+   }
+  },
+  {
+   "at": "2026-12-28 00:06:21",
+   "by": "payer",
+   "call": "check",
+   "args": [
+    "31212"
+   ],
+   "tx": "0x6f9df193f3f537bb149473f2bc595cc673dc3ace2d64a8029b890010d25945db",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 19,
+    "list_date": "2026-12-18",
+    "name": "SOUTHFRONT",
+    "outcome": "LISTED_CYBER",
+    "programs": [
+     "CYBER2",
+     "ELECTION-EO13848",
+     "NPWMD"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-28 00:07:17",
+   "by": "payer",
+   "call": "read_removal",
+   "args": [
+    "6863",
+    "929"
+   ],
+   "tx": "0x6822cc4e274402b4337a50a62654b094ca517c13ad8a647f78bb1bafc3c612f2",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 20,
+    "list_date": "2026-12-18",
+    "name": "HIGUERA GUERRERO, Ismael",
+    "neighbours": [
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HIGUERA GUERRERO, Gilberto",
+      "number": "8801",
+      "score": 57,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "LOPEZ GUERRERO, Ismael",
+      "number": "15655",
+      "score": 53,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GUERRA SALINAS, Ismael",
+      "number": "51392",
+      "score": 49,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "GONZALEZ HIGUERA, Jaime",
+      "number": "32498",
+      "score": 32,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "HERNANDEZ SALAS, Ofelia",
+      "number": "33452",
+      "score": 32,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   },
+   "note": "the script was stopped by its time limit before it wrote this answer down; it is read from the transaction, which was sent once"
+  },
+  {
+   "at": "2026-12-28 00:08:02",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 2"
+   ],
+   "result": {
+    "answer": "RELEASED",
+    "hold_id": 2,
+    "valid_until": "2026-12-28T22:37:09Z",
+    "why": "RELEASED"
+   }
+  },
+  {
+   "at": "2026-12-28 00:08:02",
+   "by": "payer",
+   "call": "read_removal",
+   "args": [
+    "36397",
+    "929"
+   ],
+   "tx": "0x2071be4cd0e7bfa17e0cdccc74ae1c9b3d85036e3ad3b848cd9e20f9b9c50e7b",
+   "status": "ACCEPTED",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": {
+    "fact_id": 21,
+    "list_date": "2026-12-18",
+    "name": "USTINOV, Vladimir Vasilyevich",
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME",
+       "SAME_BIRTH_DATE",
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: 25 Feb 1953",
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "USTINOV, Vladimir Vasilyevich",
+      "number": "24143",
+      "score": 81,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KONSTANTINOV, Vladimir Andreyevich",
+      "number": "16648",
+      "score": 50,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "SHAMANOV, Vladimir Anatolievich",
+      "number": "37392",
+      "score": 47,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "BOGDANOV, Vladimir Mikhaylovich",
+      "number": "32754",
+      "score": 46,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "IVANOV, Vladimir Valeryevich",
+      "number": "35621",
+      "score": 46,
+      "shared": []
+     }
+    ],
+    "outcome": "REMOVED",
+    "published": "2026-07-27"
+   }
+  },
+  {
+   "at": "2026-12-28 00:08:48",
+   "view": "hold_file",
+   "args": [
+    3
+   ],
+   "result": {
+    "first_reading": {
+     "at": "2026-12-24T23:14:50Z",
+     "fact": 4,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798154090
+    },
+    "hold": {
+     "after": 15,
+     "at": "2026-12-24T23:21:26Z",
+     "entry_number": "36397",
+     "fact": 4,
+     "id": 3,
+     "kept": null,
+     "name": "USTINOV, Vladimir Vasilyevich",
+     "opener": "0xba9502f82866eaa00a619c6a41e40724689920a8",
+     "payment_ref": "invoice 3",
+     "person": "0x4ea30b1cace4b6bfc0c0a600a4f4e627cd95b1aa",
+     "releases": [],
+     "status": "OPEN"
+    },
+    "last_reading": {
+     "at": "2026-12-28T00:08:04Z",
+     "fact": 21,
+     "publication": "929",
+     "published": "2026-07-27",
+     "seconds": 1798416484
+    },
+    "listed": null,
+    "missing": [
+     "SAME_NAME:24143",
+     "SAME_BIRTH_DATE:24143",
+     "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:24143"
+    ],
+    "neighbours": [
+     {
+      "blocks": [
+       "SAME_NAME",
+       "SAME_BIRTH_DATE",
+       "SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME"
+      ],
+      "fits": [
+       "born: 25 Feb 1953",
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "USTINOV, Vladimir Vasilyevich",
+      "number": "24143",
+      "score": 81,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [],
+      "name": "KONSTANTINOV, Vladimir Andreyevich",
+      "number": "16648",
+      "score": 50,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "SHAMANOV, Vladimir Anatolievich",
+      "number": "37392",
+      "score": 47,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia"
+      ],
+      "name": "BOGDANOV, Vladimir Mikhaylovich",
+      "number": "32754",
+      "score": 46,
+      "shared": []
+     },
+     {
+      "blocks": [],
+      "fits": [
+       "nationality: Russia",
+       "address: Russia"
+      ],
+      "name": "IVANOV, Vladimir Valeryevich",
+      "number": "35621",
+      "score": 46,
+      "shared": []
+     }
+    ]
+   }
+  },
+  {
+   "at": "2026-12-28 00:08:48",
+   "by": "person",
+   "call": "release",
+   "args": [
+    3,
+    "24143, 16648, 37392, 32754, 35621",
+    "has a block"
+   ],
+   "tx": "0xab3064bdf0edd88b2bff1dcc7a9213de116a6dcbd68bb1c0b04c91656b78367e",
+   "status": "ACCEPTED",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "result": "not released: SAME_NAME:24143, SAME_BIRTH_DATE:24143, SAME_BIRTH_YEAR_AND_NAME_WITHIN_NAME:24143"
+  },
+  {
+   "at": "2026-12-28 00:08:59",
+   "view": "payment",
+   "args": [
+    "0xbA9502f82866eAA00A619c6a41e40724689920a8",
+    "invoice 3"
+   ],
+   "result": {
+    "answer": "HOLD",
+    "hold_id": 3,
+    "valid_until": "",
+    "why": "OPEN"
+   }
+  },
+  {
+   "at": "2026-12-28 00:09:00",
+   "view": "totals",
+   "args": [],
+   "result": {
+    "by_outcome": {
+     "LISTED": 1,
+     "LISTED_CYBER": 3,
+     "REMOVED": 17
+    },
+    "facts": 21,
+    "holds": 4,
+    "newest_list": "2026-12-18"
+   }
+  }
+ ]
+}
